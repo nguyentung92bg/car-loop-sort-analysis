@@ -1,0 +1,2344 @@
+[
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281079,
+    "eventData": {}
+  },
+  {
+    "eventName": "RewardedAdFound",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281103,
+    "sessionTime": 26,
+    "eventData": {
+      "ecpm": 7.75275,
+      "networkName": "APPLOVIN_EXCHANGE",
+      "placement": "",
+      "dspName": "moloco.com",
+      "isFirst": false
+    }
+  },
+  {
+    "eventName": "InterstitialAdFound",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281105,
+    "sessionTime": 27,
+    "eventData": {
+      "ecpm": 7.940000000000001,
+      "networkName": "Google Ad Manager",
+      "placement": "",
+      "dspName": "",
+      "isFirst": false
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281120,
+    "sessionTime": 42,
+    "eventData": {
+      "level": 1,
+      "originalLevel": 1
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281120,
+    "sessionTime": 43,
+    "eventData": {
+      "level": 1,
+      "originalLevel": 1
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281147,
+    "sessionTime": 70,
+    "eventData": {
+      "level": 2,
+      "originalLevel": 2
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281193,
+    "sessionTime": 116,
+    "eventData": {
+      "level": 2,
+      "originalLevel": 2
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281220,
+    "sessionTime": 142,
+    "eventData": {
+      "level": 3,
+      "originalLevel": 3
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281229,
+    "sessionTime": 151,
+    "eventData": {
+      "level": 3,
+      "originalLevel": 3
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281236,
+    "sessionTime": 158,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281266,
+    "sessionTime": 188,
+    "eventData": {
+      "level": 4,
+      "originalLevel": 4
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281271,
+    "sessionTime": 194,
+    "eventData": {
+      "level": 4,
+      "originalLevel": 4
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281313,
+    "sessionTime": 236,
+    "eventData": {
+      "level": 5,
+      "originalLevel": 5
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281340,
+    "sessionTime": 262,
+    "eventData": {
+      "level": 5,
+      "originalLevel": 5
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281373,
+    "sessionTime": 295,
+    "eventData": {
+      "level": 6,
+      "originalLevel": 6
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281386,
+    "sessionTime": 309,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281399,
+    "sessionTime": 321,
+    "eventData": {
+      "level": 6,
+      "originalLevel": 6
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281411,
+    "sessionTime": 334,
+    "eventData": {
+      "level": 7,
+      "originalLevel": 7
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281446,
+    "sessionTime": 369,
+    "eventData": {
+      "level": 7,
+      "originalLevel": 7
+    }
+  },
+  {
+    "eventName": "GamePaused",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281471,
+    "sessionTime": 394,
+    "eventData": {
+      "level": 8,
+      "originalLevel": 8
+    }
+  },
+  {
+    "eventName": "GameResumed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281474,
+    "sessionTime": 396,
+    "eventData": {
+      "level": 8,
+      "originalLevel": 8
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281479,
+    "sessionTime": 402,
+    "eventData": {
+      "level": 8,
+      "originalLevel": 8
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281509,
+    "sessionTime": 431,
+    "eventData": {
+      "level": 8,
+      "originalLevel": 8
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281537,
+    "sessionTime": 460,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281559,
+    "sessionTime": 482,
+    "eventData": {
+      "level": 9,
+      "originalLevel": 9
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281599,
+    "sessionTime": 521,
+    "eventData": {
+      "level": 9,
+      "originalLevel": 9
+    }
+  },
+  {
+    "eventName": "GamePaused",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281611,
+    "sessionTime": 530,
+    "eventData": {
+      "level": 10,
+      "originalLevel": 10
+    }
+  },
+  {
+    "eventName": "GameResumed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281612,
+    "sessionTime": 531,
+    "eventData": {
+      "level": 10,
+      "originalLevel": 10
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281619,
+    "sessionTime": 538,
+    "eventData": {
+      "level": 10,
+      "originalLevel": 10
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281674,
+    "sessionTime": 593,
+    "eventData": {
+      "level": 10,
+      "originalLevel": 10
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281687,
+    "sessionTime": 607,
+    "eventData": {
+      "level": 11,
+      "originalLevel": 11
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281691,
+    "sessionTime": 610,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281729,
+    "sessionTime": 649,
+    "eventData": {
+      "level": 11,
+      "originalLevel": 11
+    }
+  },
+  {
+    "eventName": "GamePaused",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281739,
+    "sessionTime": 659,
+    "eventData": {
+      "level": 12,
+      "originalLevel": 12
+    }
+  },
+  {
+    "eventName": "GameResumed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281741,
+    "sessionTime": 661,
+    "eventData": {
+      "level": 12,
+      "originalLevel": 12
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281745,
+    "sessionTime": 665,
+    "eventData": {
+      "level": 12,
+      "originalLevel": 12
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281785,
+    "sessionTime": 704,
+    "eventData": {
+      "level": 12,
+      "originalLevel": 12
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281797,
+    "sessionTime": 716,
+    "eventData": {
+      "level": 13,
+      "originalLevel": 13
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281841,
+    "sessionTime": 760,
+    "eventData": {
+      "level": 13,
+      "originalLevel": 13
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281841,
+    "sessionTime": 760,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281859,
+    "sessionTime": 779,
+    "eventData": {
+      "level": 14,
+      "originalLevel": 14
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281901,
+    "sessionTime": 820,
+    "eventData": {
+      "level": 14,
+      "originalLevel": 14
+    }
+  },
+  {
+    "eventName": "GamePaused",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281914,
+    "sessionTime": 833,
+    "eventData": {
+      "level": 15,
+      "originalLevel": 15
+    }
+  },
+  {
+    "eventName": "GameResumed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281915,
+    "sessionTime": 834,
+    "eventData": {
+      "level": 15,
+      "originalLevel": 15
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281917,
+    "sessionTime": 836,
+    "eventData": {
+      "level": 15,
+      "originalLevel": 15
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281949,
+    "sessionTime": 869,
+    "eventData": {
+      "level": 15,
+      "originalLevel": 15
+    }
+  },
+  {
+    "eventName": "StoreOpened",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281982,
+    "sessionTime": 901,
+    "eventData": {
+      "source": 10
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281992,
+    "sessionTime": 911,
+    "eventData": {}
+  },
+  {
+    "eventName": "StoreClosed",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796281997,
+    "sessionTime": 917,
+    "eventData": {
+      "source": 10,
+      "duration": 15
+    }
+  },
+  {
+    "eventName": "StoreOpened",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282008,
+    "sessionTime": 927,
+    "eventData": {
+      "source": 10
+    }
+  },
+  {
+    "eventName": "StoreClosed",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282047,
+    "sessionTime": 967,
+    "eventData": {
+      "source": 10,
+      "duration": 39
+    }
+  },
+  {
+    "eventName": "StoreOpened",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282067,
+    "sessionTime": 986,
+    "eventData": {
+      "source": 10
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282142,
+    "sessionTime": 1061,
+    "eventData": {}
+  },
+  {
+    "eventName": "StoreClosed",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282228,
+    "sessionTime": 1147,
+    "eventData": {
+      "source": 10,
+      "duration": 161
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282292,
+    "sessionTime": 1211,
+    "eventData": {}
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282442,
+    "sessionTime": 1361,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282516,
+    "sessionTime": 1435,
+    "eventData": {
+      "level": 16,
+      "originalLevel": 16
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282574,
+    "sessionTime": 1493,
+    "eventData": {
+      "level": 16,
+      "originalLevel": 16
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282586,
+    "sessionTime": 1505,
+    "eventData": {
+      "level": 17,
+      "originalLevel": 17
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282593,
+    "sessionTime": 1512,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282640,
+    "sessionTime": 1560,
+    "eventData": {
+      "level": 17,
+      "originalLevel": 17
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282661,
+    "sessionTime": 1580,
+    "eventData": {
+      "level": 18,
+      "originalLevel": 18
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282709,
+    "sessionTime": 1628,
+    "eventData": {
+      "level": 18,
+      "originalLevel": 18
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282722,
+    "sessionTime": 1642,
+    "eventData": {
+      "level": 19,
+      "originalLevel": 19
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282744,
+    "sessionTime": 1663,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282807,
+    "sessionTime": 1727,
+    "eventData": {
+      "level": 19,
+      "originalLevel": 19
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282840,
+    "sessionTime": 1759,
+    "eventData": {
+      "level": 20,
+      "originalLevel": 20
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282854,
+    "sessionTime": 1773,
+    "eventData": {
+      "level": 20,
+      "originalLevel": 20
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282877,
+    "sessionTime": 1796,
+    "eventData": {
+      "level": 21,
+      "originalLevel": 21
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282895,
+    "sessionTime": 1814,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282902,
+    "sessionTime": 1821,
+    "eventData": {
+      "level": 21,
+      "originalLevel": 21
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282914,
+    "sessionTime": 1833,
+    "eventData": {
+      "level": 22,
+      "originalLevel": 22
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796282957,
+    "sessionTime": 1876,
+    "eventData": {
+      "level": 22,
+      "originalLevel": 22
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283046,
+    "sessionTime": 1965,
+    "eventData": {}
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283196,
+    "sessionTime": 2115,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283296,
+    "sessionTime": 2215,
+    "eventData": {
+      "level": 23,
+      "originalLevel": 23
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283327,
+    "sessionTime": 2246,
+    "eventData": {
+      "level": 23,
+      "originalLevel": 23
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283347,
+    "sessionTime": 2266,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283350,
+    "sessionTime": 2269,
+    "eventData": {
+      "level": 24,
+      "originalLevel": 24
+    }
+  },
+  {
+    "eventName": "LevelFailed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283363,
+    "sessionTime": 2282,
+    "eventData": {
+      "level": 24,
+      "originalLevel": 24,
+      "failReason": 1,
+      "levelRemainingRatio": 0.875
+    }
+  },
+  {
+    "eventName": "EndGameOfferRejected",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283369,
+    "sessionTime": 2288,
+    "eventData": {
+      "level": 24,
+      "originalLevel": 24
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283376,
+    "sessionTime": 2295,
+    "eventData": {
+      "level": 24,
+      "originalLevel": 24
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283461,
+    "sessionTime": 2381,
+    "eventData": {
+      "level": 24,
+      "originalLevel": 24
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283497,
+    "sessionTime": 2416,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283514,
+    "sessionTime": 2433,
+    "eventData": {
+      "level": 25,
+      "originalLevel": 25
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283558,
+    "sessionTime": 2477,
+    "eventData": {
+      "level": 25,
+      "originalLevel": 25
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283570,
+    "sessionTime": 2489,
+    "eventData": {
+      "level": 26,
+      "originalLevel": 26
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283601,
+    "sessionTime": 2520,
+    "eventData": {
+      "level": 26,
+      "originalLevel": 26
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283614,
+    "sessionTime": 2533,
+    "eventData": {
+      "level": 27,
+      "originalLevel": 27
+    }
+  },
+  {
+    "eventName": "LevelFailed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283637,
+    "sessionTime": 2557,
+    "eventData": {
+      "level": 27,
+      "originalLevel": 27,
+      "failReason": 1,
+      "levelRemainingRatio": 1.0
+    }
+  },
+  {
+    "eventName": "EndGameOfferRejected",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283640,
+    "sessionTime": 2560,
+    "eventData": {
+      "level": 27,
+      "originalLevel": 27
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283645,
+    "sessionTime": 2565,
+    "eventData": {
+      "level": 27,
+      "originalLevel": 27
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283648,
+    "sessionTime": 2568,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283725,
+    "sessionTime": 2644,
+    "eventData": {
+      "level": 27,
+      "originalLevel": 27
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283740,
+    "sessionTime": 2659,
+    "eventData": {
+      "level": 28,
+      "originalLevel": 28
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283799,
+    "sessionTime": 2718,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283801,
+    "sessionTime": 2720,
+    "eventData": {
+      "level": 28,
+      "originalLevel": 28
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283815,
+    "sessionTime": 2735,
+    "eventData": {
+      "level": 29,
+      "originalLevel": 29
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283870,
+    "sessionTime": 2789,
+    "eventData": {
+      "level": 29,
+      "originalLevel": 29
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283927,
+    "sessionTime": 2846,
+    "eventData": {
+      "level": 30,
+      "originalLevel": 30
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283950,
+    "sessionTime": 2869,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796283972,
+    "sessionTime": 2891,
+    "eventData": {
+      "level": 30,
+      "originalLevel": 30
+    }
+  },
+  {
+    "eventName": "StoreOpened",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284067,
+    "sessionTime": 2986,
+    "eventData": {
+      "source": 10
+    }
+  },
+  {
+    "eventName": "StoreClosed",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284068,
+    "sessionTime": 2987,
+    "eventData": {
+      "source": 10,
+      "duration": 1
+    }
+  },
+  {
+    "eventName": "GamePaused",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284074,
+    "sessionTime": 2993,
+    "eventData": {
+      "level": 31,
+      "originalLevel": 31
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284100,
+    "sessionTime": 3020,
+    "eventData": {}
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284250,
+    "sessionTime": 3170,
+    "eventData": {}
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284400,
+    "sessionTime": 3320,
+    "eventData": {}
+  },
+  {
+    "eventName": "GamePaused",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284485,
+    "sessionTime": 3404,
+    "eventData": {
+      "level": 31,
+      "originalLevel": 31
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284551,
+    "sessionTime": 3470,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284591,
+    "sessionTime": 3510,
+    "eventData": {
+      "level": 31,
+      "originalLevel": 31
+    }
+  },
+  {
+    "eventName": "LevelFailed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284628,
+    "sessionTime": 3548,
+    "eventData": {
+      "level": 31,
+      "originalLevel": 31,
+      "failReason": 1,
+      "levelRemainingRatio": 1.0
+    }
+  },
+  {
+    "eventName": "EndGameOfferRejected",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284633,
+    "sessionTime": 3552,
+    "eventData": {
+      "level": 31,
+      "originalLevel": 31
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284701,
+    "sessionTime": 3621,
+    "eventData": {}
+  },
+  {
+    "eventName": "GamePaused",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284725,
+    "sessionTime": 3644,
+    "eventData": {
+      "level": 31,
+      "originalLevel": 31
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284852,
+    "sessionTime": 3771,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284910,
+    "sessionTime": 3829,
+    "eventData": {
+      "level": 31,
+      "originalLevel": 31
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796284998,
+    "sessionTime": 3917,
+    "eventData": {
+      "level": 31,
+      "originalLevel": 31
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285002,
+    "sessionTime": 3921,
+    "eventData": {}
+  },
+  {
+    "eventName": "StoreOpened",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285058,
+    "sessionTime": 3978,
+    "eventData": {
+      "source": 10
+    }
+  },
+  {
+    "eventName": "StoreClosed",
+    "eventType": "BusinessEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285060,
+    "sessionTime": 3980,
+    "eventData": {
+      "source": 10,
+      "duration": 2
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285094,
+    "sessionTime": 4014,
+    "eventData": {
+      "level": 32,
+      "originalLevel": 32
+    }
+  },
+  {
+    "eventName": "LevelFailed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285142,
+    "sessionTime": 4061,
+    "eventData": {
+      "level": 32,
+      "originalLevel": 32,
+      "failReason": 1,
+      "levelRemainingRatio": 0.875
+    }
+  },
+  {
+    "eventName": "EndGameOfferClicked",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285145,
+    "sessionTime": 4064,
+    "eventData": {
+      "level": 32,
+      "originalLevel": 32
+    }
+  },
+  {
+    "eventName": "EndGameOfferPurchased",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285145,
+    "sessionTime": 4064,
+    "eventData": {
+      "level": 32,
+      "originalLevel": 32,
+      "levelRemainingRatio": 0.875
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285153,
+    "sessionTime": 4072,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285175,
+    "sessionTime": 4094,
+    "eventData": {
+      "level": 32,
+      "originalLevel": 32
+    }
+  },
+  {
+    "eventName": "TutorialStepStarted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285191,
+    "sessionTime": 4110,
+    "eventData": {
+      "tutorialName": "SeasonalPassTutorial",
+      "stepName": "HighlightButton",
+      "stepIndex": 0
+    }
+  },
+  {
+    "eventName": "TutorialStepStarted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285193,
+    "sessionTime": 4113,
+    "eventData": {
+      "tutorialName": "SeasonalPassTutorial",
+      "stepName": "ShowInfoPanel",
+      "stepIndex": 1
+    }
+  },
+  {
+    "eventName": "TutorialStepStarted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285207,
+    "sessionTime": 4126,
+    "eventData": {
+      "tutorialName": "SeasonalPassTutorial",
+      "stepName": "ScrollStages",
+      "stepIndex": 2
+    }
+  },
+  {
+    "eventName": "TutorialStepStarted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285210,
+    "sessionTime": 4129,
+    "eventData": {
+      "tutorialName": "SeasonalPassTutorial",
+      "stepName": "HighlightGift",
+      "stepIndex": 3
+    }
+  },
+  {
+    "eventName": "TutorialCompleted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285210,
+    "sessionTime": 4129,
+    "eventData": {
+      "tutorialName": "SeasonalPassTutorial"
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285229,
+    "sessionTime": 4148,
+    "eventData": {
+      "level": 33,
+      "originalLevel": 33
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285303,
+    "sessionTime": 4223,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285310,
+    "sessionTime": 4230,
+    "eventData": {
+      "level": 33,
+      "originalLevel": 33
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285454,
+    "sessionTime": 4373,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285533,
+    "sessionTime": 4452,
+    "eventData": {
+      "level": 34,
+      "originalLevel": 34
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285604,
+    "sessionTime": 4523,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285645,
+    "sessionTime": 4565,
+    "eventData": {
+      "level": 34,
+      "originalLevel": 34
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285754,
+    "sessionTime": 4674,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285860,
+    "sessionTime": 4779,
+    "eventData": {
+      "level": 35,
+      "originalLevel": 35
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285905,
+    "sessionTime": 4824,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelFailed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285924,
+    "sessionTime": 4843,
+    "eventData": {
+      "level": 35,
+      "originalLevel": 35,
+      "failReason": 1,
+      "levelRemainingRatio": 0.8888889
+    }
+  },
+  {
+    "eventName": "EndGameOfferClicked",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285926,
+    "sessionTime": 4846,
+    "eventData": {
+      "level": 35,
+      "originalLevel": 35
+    }
+  },
+  {
+    "eventName": "EndGameOfferPurchased",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285926,
+    "sessionTime": 4846,
+    "eventData": {
+      "level": 35,
+      "originalLevel": 35,
+      "levelRemainingRatio": 0.8888889
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796285958,
+    "sessionTime": 4878,
+    "eventData": {
+      "level": 35,
+      "originalLevel": 35
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286055,
+    "sessionTime": 4975,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286061,
+    "sessionTime": 4981,
+    "eventData": {
+      "level": 36,
+      "originalLevel": 36
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286170,
+    "sessionTime": 5089,
+    "eventData": {
+      "level": 36,
+      "originalLevel": 36
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286192,
+    "sessionTime": 5112,
+    "eventData": {
+      "level": 37,
+      "originalLevel": 37
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286206,
+    "sessionTime": 5125,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286255,
+    "sessionTime": 5174,
+    "eventData": {
+      "level": 37,
+      "originalLevel": 37
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286356,
+    "sessionTime": 5275,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286386,
+    "sessionTime": 5305,
+    "eventData": {
+      "level": 38,
+      "originalLevel": 38
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286493,
+    "sessionTime": 5413,
+    "eventData": {
+      "level": 38,
+      "originalLevel": 38
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286507,
+    "sessionTime": 5426,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286507,
+    "sessionTime": 5427,
+    "eventData": {
+      "level": 39,
+      "originalLevel": 39
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286558,
+    "sessionTime": 5478,
+    "eventData": {
+      "level": 39,
+      "originalLevel": 39
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286581,
+    "sessionTime": 5500,
+    "eventData": {
+      "level": 40,
+      "originalLevel": 40
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286658,
+    "sessionTime": 5577,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286662,
+    "sessionTime": 5581,
+    "eventData": {
+      "level": 40,
+      "originalLevel": 40
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286808,
+    "sessionTime": 5727,
+    "eventData": {}
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286958,
+    "sessionTime": 5877,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796286994,
+    "sessionTime": 5913,
+    "eventData": {
+      "level": 41,
+      "originalLevel": 41
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287014,
+    "sessionTime": 5934,
+    "eventData": {
+      "level": 41,
+      "originalLevel": 41
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287028,
+    "sessionTime": 5948,
+    "eventData": {
+      "level": 42,
+      "originalLevel": 42
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287085,
+    "sessionTime": 6004,
+    "eventData": {
+      "level": 42,
+      "originalLevel": 42
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287109,
+    "sessionTime": 6028,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287171,
+    "sessionTime": 6090,
+    "eventData": {
+      "level": 43,
+      "originalLevel": 43
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287260,
+    "sessionTime": 6179,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287273,
+    "sessionTime": 6192,
+    "eventData": {
+      "level": 43,
+      "originalLevel": 43
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287295,
+    "sessionTime": 6215,
+    "eventData": {
+      "level": 44,
+      "originalLevel": 44
+    }
+  },
+  {
+    "eventName": "LevelFailed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287362,
+    "sessionTime": 6282,
+    "eventData": {
+      "level": 44,
+      "originalLevel": 44,
+      "failReason": 1,
+      "levelRemainingRatio": 0.8
+    }
+  },
+  {
+    "eventName": "EndGameOfferRejected",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287370,
+    "sessionTime": 6290,
+    "eventData": {
+      "level": 44,
+      "originalLevel": 44
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287375,
+    "sessionTime": 6295,
+    "eventData": {
+      "level": 44,
+      "originalLevel": 44
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287410,
+    "sessionTime": 6330,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287479,
+    "sessionTime": 6398,
+    "eventData": {
+      "level": 44,
+      "originalLevel": 44
+    }
+  },
+  {
+    "eventName": "TutorialStepStarted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287537,
+    "sessionTime": 6456,
+    "eventData": {
+      "tutorialName": "CollectAndWinTutorial",
+      "stepName": "HighlightButton",
+      "stepIndex": 0
+    }
+  },
+  {
+    "eventName": "TutorialStepStarted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287538,
+    "sessionTime": 6458,
+    "eventData": {
+      "tutorialName": "CollectAndWinTutorial",
+      "stepName": "ShowInfoPanel",
+      "stepIndex": 1
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287561,
+    "sessionTime": 6480,
+    "eventData": {}
+  },
+  {
+    "eventName": "TutorialStepStarted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287634,
+    "sessionTime": 6553,
+    "eventData": {
+      "tutorialName": "CollectAndWinTutorial",
+      "stepName": "ScrollStages",
+      "stepIndex": 2
+    }
+  },
+  {
+    "eventName": "TutorialCompleted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287635,
+    "sessionTime": 6555,
+    "eventData": {
+      "tutorialName": "CollectAndWinTutorial"
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287711,
+    "sessionTime": 6630,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287800,
+    "sessionTime": 6719,
+    "eventData": {
+      "level": 45,
+      "originalLevel": 45
+    }
+  },
+  {
+    "eventName": "LevelFailed",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287849,
+    "sessionTime": 6768,
+    "eventData": {
+      "level": 45,
+      "originalLevel": 45,
+      "failReason": 1,
+      "levelRemainingRatio": 0.8888889
+    }
+  },
+  {
+    "eventName": "EndGameOfferRejected",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287852,
+    "sessionTime": 6772,
+    "eventData": {
+      "level": 45,
+      "originalLevel": 45
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287856,
+    "sessionTime": 6776,
+    "eventData": {
+      "level": 45,
+      "originalLevel": 45
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287862,
+    "sessionTime": 6781,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287946,
+    "sessionTime": 6866,
+    "eventData": {
+      "level": 45,
+      "originalLevel": 45
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796287981,
+    "sessionTime": 6900,
+    "eventData": {
+      "level": 46,
+      "originalLevel": 46
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288012,
+    "sessionTime": 6931,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288030,
+    "sessionTime": 6949,
+    "eventData": {
+      "level": 46,
+      "originalLevel": 46
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288059,
+    "sessionTime": 6978,
+    "eventData": {
+      "level": 47,
+      "originalLevel": 47
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288162,
+    "sessionTime": 7081,
+    "eventData": {
+      "level": 47,
+      "originalLevel": 47
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288163,
+    "sessionTime": 7082,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288177,
+    "sessionTime": 7097,
+    "eventData": {
+      "level": 48,
+      "originalLevel": 48
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288240,
+    "sessionTime": 7160,
+    "eventData": {
+      "level": 48,
+      "originalLevel": 48
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288263,
+    "sessionTime": 7182,
+    "eventData": {
+      "level": 49,
+      "originalLevel": 49
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288314,
+    "sessionTime": 7233,
+    "eventData": {}
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288373,
+    "sessionTime": 7292,
+    "eventData": {
+      "level": 49,
+      "originalLevel": 49
+    }
+  },
+  {
+    "eventName": "LevelStarted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288395,
+    "sessionTime": 7314,
+    "eventData": {
+      "level": 50,
+      "originalLevel": 50
+    }
+  },
+  {
+    "eventName": "LevelCompleted",
+    "eventType": "ProgressionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288455,
+    "sessionTime": 7374,
+    "eventData": {
+      "level": 50,
+      "originalLevel": 50
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288465,
+    "sessionTime": 7384,
+    "eventData": {}
+  },
+  {
+    "eventName": "TutorialStepStarted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288536,
+    "sessionTime": 7456,
+    "eventData": {
+      "tutorialName": "StreakPathTutorial",
+      "stepName": "HighlightButton",
+      "stepIndex": 0
+    }
+  },
+  {
+    "eventName": "TutorialStepStarted",
+    "eventType": "TutorialEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288537,
+    "sessionTime": 7457,
+    "eventData": {
+      "tutorialName": "StreakPathTutorial",
+      "stepName": "ShowInfoPanel",
+      "stepIndex": 1
+    }
+  },
+  {
+    "eventName": "SessionActive",
+    "eventType": "SessionEvent",
+    "appVersion": "1.4.3",
+    "buildNo": 148,
+    "eventTimestamp": 1796288615,
+    "sessionTime": 7534,
+    "eventData": {}
+  }
+]

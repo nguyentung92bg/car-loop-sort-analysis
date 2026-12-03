@@ -1,0 +1,66 @@
+{
+  "fileCount": 21,
+  "eventCount": 206,
+  "eventCounts": {
+    "SessionActive": 51,
+    "RewardedAdFound": 1,
+    "InterstitialAdFound": 1,
+    "LevelStarted": 55,
+    "LevelCompleted": 50,
+    "GamePaused": 7,
+    "GameResumed": 4,
+    "StoreOpened": 5,
+    "StoreClosed": 5,
+    "LevelFailed": 7,
+    "EndGameOfferRejected": 5,
+    "EndGameOfferClicked": 2,
+    "EndGameOfferPurchased": 2,
+    "TutorialStepStarted": 9,
+    "TutorialCompleted": 2
+  },
+  "eventTypes": {
+    "SessionEvent": 51,
+    "BusinessEvent": 12,
+    "ProgressionEvent": 132,
+    "TutorialEvent": 11
+  },
+  "versions": {
+    "1.4.3": 206
+  },
+  "retainedEnvelopeFields": [
+    "eventName",
+    "eventType",
+    "appVersion",
+    "buildNo",
+    "eventTimestamp",
+    "eventData"
+  ],
+  "removedFields": [
+    "advertisingId",
+    "connectionType",
+    "eventId",
+    "eventVersion",
+    "previousEventId",
+    "sessionId",
+    "userId",
+    "userMeta"
+  ],
+  "eventDataWhitelist": [
+    "dspName",
+    "duration",
+    "ecpm",
+    "failReason",
+    "isFirst",
+    "level",
+    "levelRemainingRatio",
+    "networkName",
+    "originalLevel",
+    "placement",
+    "source",
+    "stepIndex",
+    "stepName",
+    "tutorialName"
+  ],
+  "deliveryConfirmed": false,
+  "scope": "Only currently retained local EventLogs files; not a complete session/network trace"
+}

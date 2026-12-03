@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-03",
+  "appVersion": "1.4.3",
+  "homeLevel": 41,
+  "levelIndex": 40,
+  "unlocked": true,
+  "config": {
+    "isActive": true,
+    "leaderboardID": 2,
+    "minimumRequiredLevel": 40
+  },
+  "players": {
+    "categoriesObserved": [
+      "Global",
+      "Local"
+    ],
+    "globalTop5": [
+      [
+        1,
+        1101,
+        885
+      ],
+      [
+        2,
+        1101,
+        590
+      ],
+      [
+        3,
+        1101,
+        587
+      ],
+      [
+        4,
+        1101,
+        542
+      ],
+      [
+        5,
+        1101,
+        495
+      ]
+    ],
+    "localTop5": [
+      [
+        1,
+        1101,
+        191
+      ],
+      [
+        2,
+        1101,
+        129
+      ],
+      [
+        3,
+        1101,
+        122
+      ],
+      [
+        4,
+        1101,
+        52
+      ],
+      [
+        5,
+        1101,
+        50
+      ]
+    ],
+    "ownRankLabel": "1000+",
+    "ownLevel": 41
+  },
+  "teams": {
+    "scopeSelectorVisible": false,
+    "top6Score": [
+      56545,
+      56505,
+      54615,
+      54503,
+      53971,
+      53940
+    ],
+    "top6Capacity": [
+      "50/50",
+      "50/50",
+      "50/50",
+      "50/50",
+      "50/50",
+      "50/50"
+    ],
+    "ownRankLabel": "100+",
+    "ownCapacity": "49/50",
+    "ownScore": 6805,
+    "ownPinnedRowTap": "scroll moved to bottom range, rows93-98 visible"
+  },
+  "profile": {
+    "route": "Player row → View Profile → Profile",
+    "observedFields": [
+      "Avatar",
+      "Badge",
+      "Nickname",
+      "Team",
+      "Level",
+      "Join month/year",
+      "Total Cup",
+      "Highest Cup",
+      "Tournaments Won",
+      "First Try Wins",
+      "Highest Win Streak",
+      "Active Win Streak",
+      "Helps Made"
+    ],
+    "sampleNumbers": {
+      "level": 1101,
+      "totalCup": 17625,
+      "highestCup": 3321,
+      "tournamentsWon": 7,
+      "firstTryWins": 6312,
+      "highestWinStreak": 280,
+      "activeWinStreak": 29,
+      "helpsMade": 785
+    }
+  },
+  "limits": [
+    "Local country not confirmed from request/response",
+    "No exact own rank beyond 1000+/100+",
+    "Team Info route reached loading; final team detail not verified in this attempt",
+    "No rewards/season timer/claim seen on Home leaderboard",
+    "Leaderboard rows were not persisted in playerprefs under board-related keys"
+  ],
+  "source": "UI screenshots + private save LevelIndex; native evidence remains version1.4.2",
+  "rawCaptureIncluded": false,
+  "accountOrMemberIDsIncluded": false
+}

@@ -1,0 +1,769 @@
+{
+  "useSortingAlgorithmsForStore": true,
+  "products": [
+    {
+      "definition": {
+        "universalID": "bundle1",
+        "androidID": "com.carconveyortransfer.bundle1.v1",
+        "iosID": "com.carconveyortransfer.bundle1.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Mini Bundle"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 6000
+        },
+        {
+          "itemType": 1,
+          "itemConsumeType": 1,
+          "amount": 3600
+        }
+      ],
+      "fallbackPrice": 9.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": true,
+      "Category": 2,
+      "name": "Bundle-1"
+    },
+    {
+      "definition": {
+        "universalID": "bundle2",
+        "androidID": "com.carconveyortransfer.bundle2.v1",
+        "iosID": "com.carconveyortransfer.bundle2.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Large Bundle"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 10000
+        },
+        {
+          "itemType": 1,
+          "itemConsumeType": 1,
+          "amount": 10800
+        },
+        {
+          "itemType": 2,
+          "amount": 3
+        },
+        {
+          "itemType": 3,
+          "amount": 3
+        },
+        {
+          "itemType": 4,
+          "amount": 3
+        },
+        {
+          "itemType": 6,
+          "amount": 3
+        }
+      ],
+      "fallbackPrice": 19.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": true,
+      "Category": 2,
+      "name": "Bundle-2"
+    },
+    {
+      "definition": {
+        "universalID": "bundle3",
+        "androidID": "com.carconveyortransfer.bundle3.v1",
+        "iosID": "com.carconveyortransfer.bundle3.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Super Bundle"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 16000
+        },
+        {
+          "itemType": 1,
+          "itemConsumeType": 1,
+          "amount": 21600
+        },
+        {
+          "itemType": 2,
+          "amount": 6
+        },
+        {
+          "itemType": 3,
+          "amount": 6
+        },
+        {
+          "itemType": 4,
+          "amount": 6
+        },
+        {
+          "itemType": 6,
+          "amount": 6
+        }
+      ],
+      "fallbackPrice": 29.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": true,
+      "Category": 2,
+      "name": "Bundle-3"
+    },
+    {
+      "definition": {
+        "universalID": "coinpack1",
+        "androidID": "com.carconveyortransfer.coinpack1.v1",
+        "iosID": "com.carconveyortransfer.coinpack1.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 1000
+        }
+      ],
+      "fallbackPrice": 1.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": true,
+      "Category": 1,
+      "name": "HardCurrency-1"
+    },
+    {
+      "definition": {
+        "universalID": "coinpack2",
+        "androidID": "com.carconveyortransfer.coinpack2.v1",
+        "iosID": "com.carconveyortransfer.coinpack2.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 5000
+        }
+      ],
+      "fallbackPrice": 7.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": true,
+      "Category": 1,
+      "name": "HardCurrency-2"
+    },
+    {
+      "definition": {
+        "universalID": "coinpack3",
+        "androidID": "com.carconveyortransfer.coinpack3.v1",
+        "iosID": "com.carconveyortransfer.coinpack3.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 10000
+        }
+      ],
+      "fallbackPrice": 14.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": true,
+      "Category": 1,
+      "name": "HardCurrency-3"
+    },
+    {
+      "definition": {
+        "universalID": "coinpack4",
+        "androidID": "com.carconveyortransfer.coinpack4.v1",
+        "iosID": "com.carconveyortransfer.coinpack4.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 25000
+        }
+      ],
+      "fallbackPrice": 29.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": true,
+      "Category": 1,
+      "name": "HardCurrency-4"
+    },
+    {
+      "definition": {
+        "universalID": "coinpack5",
+        "androidID": "com.carconveyortransfer.coinpack5.v1",
+        "iosID": "com.carconveyortransfer.coinpack5.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 50000
+        }
+      ],
+      "fallbackPrice": 54.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": true,
+      "Category": 1,
+      "name": "HardCurrency-5"
+    },
+    {
+      "definition": {
+        "universalID": "coinpack6",
+        "androidID": "com.carconveyortransfer.coinpack6.v1",
+        "iosID": "com.carconveyortransfer.coinpack6.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 100000
+        }
+      ],
+      "fallbackPrice": 99.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": true,
+      "Category": 1,
+      "name": "HardCurrency-6"
+    },
+    {
+      "definition": {
+        "universalID": "endgameoffer1",
+        "androidID": "com.carconveyortransfer.endgameoffer.v1",
+        "iosID": "com.carconveyortransfer.endgameoffer.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "Special Offer"
+          }
+        ]
+      },
+      "items": [
+        {
+          "amount": 2400
+        },
+        {
+          "itemType": 2,
+          "amount": 1
+        },
+        {
+          "itemType": 4,
+          "amount": 1
+        },
+        {
+          "itemType": 3,
+          "amount": 1
+        }
+      ],
+      "fallbackPrice": 4.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 2,
+      "Tag": 2,
+      "name": "EndGameOfferBundle-1"
+    },
+    {
+      "definition": {
+        "universalID": "No Ads",
+        "androidID": "com.carconveyortransfer.noads.v1",
+        "iosID": "com.carconveyortransfer.noads.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "No Ads"
+          }
+        ]
+      },
+      "items": [],
+      "containsNoAds": true,
+      "fallbackPrice": 7.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": 1,
+      "fetchOnStart": true,
+      "Category": 4,
+      "Type": 1,
+      "name": "NoAds"
+    },
+    {
+      "definition": {
+        "universalID": "No Ads Bundle",
+        "androidID": "com.carconveyortransfer.noadsbundle1.v2",
+        "iosID": "com.carconveyortransfer.noadsbundle1.v2"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "No Ads Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 2,
+          "amount": 3
+        },
+        {
+          "itemType": 3,
+          "amount": 3
+        },
+        {
+          "itemType": 4,
+          "amount": 3
+        },
+        {
+          "itemType": 6,
+          "amount": 3
+        },
+        {
+          "amount": 2000
+        }
+      ],
+      "containsNoAds": true,
+      "fallbackPrice": 11.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": 1,
+      "fetchOnStart": true,
+      "Category": 6,
+      "Type": 1,
+      "name": "NoAdsBundle"
+    },
+    {
+      "definition": {
+        "universalID": "vippassmonthly",
+        "androidID": "com.carconveyortransfer.vippass.monthly.v1",
+        "iosID": "com.carconveyortransfer.vippass.monthly.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "VIP Pass"
+          }
+        ]
+      },
+      "items": [],
+      "fallbackPrice": 9.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 160,
+      "name": "SeasonalPassPremiumMonthly"
+    },
+    {
+      "definition": {
+        "universalID": "vippassweekly",
+        "androidID": "com.carconveyortransfer.vippass.weekly.v1",
+        "iosID": "com.carconveyortransfer.vippass.weekly.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "value": "VIP Pass"
+          }
+        ]
+      },
+      "items": [],
+      "fallbackPrice": 4.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 160,
+      "name": "SeasonalPassPremiumWeekly"
+    },
+    {
+      "definition": {
+        "universalID": "coinrush1",
+        "androidID": "com.carconveyortransfer.coinrush1.v1",
+        "iosID": "com.carconveyortransfer.coinrush1.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "fallbackPrice": 0.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 96,
+      "name": "CoinRushProductInfo1"
+    },
+    {
+      "definition": {
+        "universalID": "coinrush2",
+        "androidID": "com.carconveyortransfer.coinrush2.v1",
+        "iosID": "com.carconveyortransfer.coinrush2.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "fallbackPrice": 2.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 96,
+      "name": "CoinRushProductInfo2"
+    },
+    {
+      "definition": {
+        "universalID": "coinrush3",
+        "androidID": "com.carconveyortransfer.coinrush3.v1",
+        "iosID": "com.carconveyortransfer.coinrush3.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "fallbackPrice": 4.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 96,
+      "name": "CoinRushProductInfo3"
+    },
+    {
+      "definition": {
+        "universalID": "coinrush4",
+        "androidID": "com.carconveyortransfer.coinrush4.v1",
+        "iosID": "com.carconveyortransfer.coinrush4.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "fallbackPrice": 9.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 96,
+      "name": "CoinRushProductInfo4"
+    },
+    {
+      "definition": {
+        "universalID": "coinrush5",
+        "androidID": "com.carconveyortransfer.coinrush5.v1",
+        "iosID": "com.carconveyortransfer.coinrush5.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "fallbackPrice": 14.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 96,
+      "name": "CoinRushProductInfo5"
+    },
+    {
+      "definition": {
+        "universalID": "coinrush6",
+        "androidID": "com.carconveyortransfer.coinrush6.v1",
+        "iosID": "com.carconveyortransfer.coinrush6.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "fallbackPrice": 19.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 96,
+      "name": "CoinRushProductInfo6"
+    },
+    {
+      "definition": {
+        "universalID": "coinrush7",
+        "androidID": "com.carconveyortransfer.coinrush7.v1",
+        "iosID": "com.carconveyortransfer.coinrush7.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "fallbackPrice": 29.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 96,
+      "name": "CoinRushProductInfo7"
+    },
+    {
+      "definition": {
+        "universalID": "coinrush1_v2",
+        "androidID": "com.carconveyortransfer.coinrush1.v2",
+        "iosID": "com.carconveyortransfer.coinrush1.v3"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "fallbackPrice": 1.99,
+      "maxCoefficientLimitToPurchase": -1,
+      "purchaseCountLimit": -1,
+      "Category": 96,
+      "name": "CoinRushProductInfo1_v2"
+    }
+  ],
+  "name": "IAPDefaultConfig"
+}

@@ -1,0 +1,1323 @@
+{
+  "CachedScore": 34,
+  "Config": {
+    "Active": true,
+    "OldUserRewards": [
+      {
+        "minLevel": 20,
+        "maxLevel": 29,
+        "currencyPack": {
+          "items": [
+            {
+              "amount": 50
+            },
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "minLevel": 30,
+        "maxLevel": 99,
+        "currencyPack": {
+          "items": [
+            {
+              "amount": 50
+            },
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            },
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "minLevel": 100,
+        "maxLevel": 199,
+        "currencyPack": {
+          "items": [
+            {
+              "amount": 50
+            },
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            },
+            {
+              "itemType": 2,
+              "amount": 1
+            },
+            {
+              "itemType": 4,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "minLevel": 200,
+        "maxLevel": 299,
+        "currencyPack": {
+          "items": [
+            {
+              "amount": 75
+            },
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1200
+            },
+            {
+              "itemType": 3,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "minLevel": 300,
+        "maxLevel": 399,
+        "currencyPack": {
+          "items": [
+            {
+              "amount": 75
+            },
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1200
+            },
+            {
+              "itemType": 3,
+              "amount": 1
+            },
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "minLevel": 400,
+        "maxLevel": 499,
+        "currencyPack": {
+          "items": [
+            {
+              "amount": 75
+            },
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1800
+            },
+            {
+              "itemType": 3,
+              "amount": 1
+            },
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "minLevel": 500,
+        "maxLevel": 599,
+        "currencyPack": {
+          "items": [
+            {
+              "amount": 100
+            },
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1800
+            },
+            {
+              "itemType": 3,
+              "amount": 1
+            },
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "minLevel": 600,
+        "maxLevel": 700,
+        "currencyPack": {
+          "items": [
+            {
+              "amount": 100
+            },
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1800
+            },
+            {
+              "itemType": 6,
+              "amount": 1
+            },
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      }
+    ],
+    "Stages": [
+      {
+        "Milestone": {
+          "MilestoneID": "milestone1"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        },
+        "IsClaimed": true
+      },
+      {
+        "Score": 15,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "amount": 50
+            }
+          ]
+        },
+        "IsClaimed": true
+      },
+      {
+        "Score": 4,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        },
+        "IsClaimed": true
+      },
+      {
+        "Score": 5,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        },
+        "IsClaimed": true
+      },
+      {
+        "Score": 6,
+        "Milestone": {
+          "MilestoneID": "milestone2"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        },
+        "IsClaimed": true
+      },
+      {
+        "Score": 4,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 4,
+              "amount": 1
+            }
+          ]
+        },
+        "IsClaimed": true
+      },
+      {
+        "Score": 5,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "Score": 5,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "amount": 75
+            }
+          ]
+        }
+      },
+      {
+        "Score": 6,
+        "Milestone": {
+          "MilestoneID": "milestone3"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 9,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 9,
+              "itemConsumeType": 2,
+              "customDetails": {
+                "id": "U004",
+                "type": 9,
+                "name": "avatar-player-U004"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Score": 11,
+        "Milestone": {
+          "MilestoneID": "milestone4"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 9,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "Score": 10,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 11,
+        "Milestone": {
+          "MilestoneID": "milestone5"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 9,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 3,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 10,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 4,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 10,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1200
+            }
+          ]
+        }
+      },
+      {
+        "Score": 10,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 4,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 11,
+        "Milestone": {
+          "MilestoneID": "milestone6"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 9,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "Score": 10,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "amount": 100
+            }
+          ]
+        }
+      },
+      {
+        "Score": 10,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 9,
+              "itemConsumeType": 2,
+              "customDetails": {
+                "id": "U005",
+                "type": 9,
+                "name": "avatar-player-U005"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Score": 10,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 11,
+        "Milestone": {
+          "MilestoneID": "milestone7"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 19,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1200
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 3,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 4,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 21,
+        "Milestone": {
+          "MilestoneID": "milestone8"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 19,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 9,
+              "itemConsumeType": 2,
+              "customDetails": {
+                "id": "U006",
+                "type": 9,
+                "name": "avatar-player-U006"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 6,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "Score": 21,
+        "Milestone": {
+          "MilestoneID": "milestone9"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 19,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "amount": 150
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 6,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1200
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 3,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 21,
+        "Milestone": {
+          "MilestoneID": "milestone10"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 19,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 4,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 21,
+        "Milestone": {
+          "MilestoneID": "milestone11"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 19,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 6,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 9,
+              "itemConsumeType": 2,
+              "customDetails": {
+                "id": "U007",
+                "type": 9,
+                "name": "avatar-player-U007"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1200
+            }
+          ]
+        }
+      },
+      {
+        "Score": 21,
+        "Milestone": {
+          "MilestoneID": "milestone12"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 19,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "amount": 175
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 4,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 21,
+        "Milestone": {
+          "MilestoneID": "milestone13"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 19,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 4,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 9,
+              "itemConsumeType": 2,
+              "customDetails": {
+                "id": "U008",
+                "type": 9,
+                "name": "avatar-player-U008"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 21,
+        "Milestone": {
+          "MilestoneID": "milestone14"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 19,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 1200
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 4,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 3,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 21,
+        "Milestone": {
+          "MilestoneID": "milestone15"
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": []
+        }
+      },
+      {
+        "Score": 19,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 1,
+              "itemConsumeType": 1,
+              "amount": 600
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 9,
+              "itemConsumeType": 2,
+              "customDetails": {
+                "id": "U009",
+                "type": 9,
+                "name": "avatar-player-U009"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Score": 20,
+        "Milestone": {
+          "MilestoneID": ""
+        },
+        "CurrencyPack": {
+          "collectionInfo": {
+            "name": "UnpackedInfo"
+          },
+          "items": [
+            {
+              "itemType": 2,
+              "amount": 1
+            }
+          ]
+        }
+      },
+      {
+        "Score": 21,
+        "Milestone": {},
+        "IsGrandLeague": true
+      }
+    ],
+    "name": "JourneyConfig"
+  },
+  "CurrentStage": 6,
+  "CachedStage": 6,
+  "CurrentScore": 34,
+  "MilestoneID": "milestone2",
+  "IsOldUser": false
+}

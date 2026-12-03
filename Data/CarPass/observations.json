@@ -1,0 +1,23 @@
+{
+  "captureUTC": "2026-12-03T08:00:42.139238+00:00",
+  "homeLevel": 31,
+  "unlockLevelObserved": 33,
+  "popupTitle": "Car Pass",
+  "popupMessage": "Reach level 33 to unlock Car Pass and win rewards!",
+  "buttons": [
+    "Play",
+    "Close"
+  ],
+  "source": "UI and allowlisted LiveEventsData fields",
+  "noAccountIDs": true,
+  "savedEvents": [
+    {
+      "Type": 3,
+      "State": 1,
+      "SeenState": 1,
+      "startDate": "2026-12-01T08:00:00Z",
+      "finishDate": "2026-12-01T08:00:00Z",
+      "CurrentStage": 1
+    }
+  ]
+}

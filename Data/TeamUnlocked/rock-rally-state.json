@@ -1,0 +1,24 @@
+{
+  "startDate": "2026-11-30T08:00:00Z",
+  "finishDate": "2026-12-07T08:00:00Z",
+  "Type": 11,
+  "TokenData": {
+    "eventType": 11,
+    "itemType": 7,
+    "lastSeenAmountType": 0,
+    "count": 1099
+  },
+  "CachedStage": 0,
+  "UnsyncedClaimedRewardIDs": [],
+  "CoopEventID": 1,
+  "CoopGroupID": 2,
+  "CoopScheduleID": 1796025600,
+  "IsInfoPanelShown": true,
+  "State": 2,
+  "SeenState": 2,
+  "CurrentScore": 1099,
+  "CachedScore": 1099,
+  "captureUTC": "2026-12-03T07:52:55.333285+00:00",
+  "source": "LiveEventsData, private playerprefs; allowlisted event fields only",
+  "noAccountIDs": true
+}

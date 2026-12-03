@@ -1,0 +1,7 @@
+{
+  "isEnabled": false,
+  "apiURL": "https://conveyor-api-586485102404.europe-central2.run.app/api/level-end",
+  "maxSnapshotsPerLevel": 200,
+  "maxLevelInfoBatchSize": 20,
+  "maxStoredLevelLogFileCount": 40
+}

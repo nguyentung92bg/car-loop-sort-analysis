@@ -1,0 +1,26 @@
+{
+  "captureUTC": "2026-12-03T08:16:11.718408+00:00",
+  "appVersion": "1.4.3",
+  "source": "UI + shared_prefs/v2.playerprefs.xml key LevelJourney (gzip/base64)",
+  "title": "Adventure Rewards",
+  "homeLevel": 35,
+  "visibleReward": {
+    "itemType": 4,
+    "amount": 1,
+    "name": "Undo"
+  },
+  "currentScore": 34,
+  "matchingStageIndex": 5,
+  "matchingCumulativeScore": 34,
+  "effectiveJourneyActive": true,
+  "stageCount": 69,
+  "itemRewardStageCount": 53,
+  "milestoneStageCount": 15,
+  "grandLeagueStageCount": 1,
+  "rawCaptureIncluded": false,
+  "inventoryGrantTimingMeasured": false,
+  "noAccountIDs": true,
+  "claimedFlagInStudySnapshot": true,
+  "imagePhase": "Home after popup dismissed; popup title/reward observed through desktop screenshot earlier",
+  "savedImage": "Images/AdventureRewards/home-level35.png"
+}

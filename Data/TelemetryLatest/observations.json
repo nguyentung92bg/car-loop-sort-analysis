@@ -1,0 +1,741 @@
+{
+  "AdsHistory": {
+    "bannerAdsHistory": {},
+    "interstitialAdsHistory": {},
+    "rewardedAdsHistory": {
+      "history": []
+    }
+  },
+  "GameplayHistory": [
+    {
+      "visibleLevel": 6,
+      "originalLevelIndex": 5,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:02:53.234749Z",
+          "duration": 26.16156,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 7,
+      "originalLevelIndex": 6,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:03:31.912556Z",
+          "duration": 34.8204956,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 8,
+      "originalLevelIndex": 7,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:04:39.910157Z",
+          "duration": 29.1318665,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 9,
+      "originalLevelIndex": 8,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:05:59.718519Z",
+          "duration": 39.736908,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 10,
+      "originalLevelIndex": 9,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:06:59.286644Z",
+          "duration": 54.83844,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 11,
+      "originalLevelIndex": 10,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:08:07.790778Z",
+          "duration": 41.98871,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 12,
+      "originalLevelIndex": 11,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:09:05.851189Z",
+          "duration": 39.6064453,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 13,
+      "originalLevelIndex": 12,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:09:57.05007Z",
+          "duration": 44.4714355,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 14,
+      "originalLevelIndex": 13,
+      "levelRank": 1,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:10:59.991164Z",
+          "duration": 41.2669067,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 15,
+      "originalLevelIndex": 14,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:11:57.563254Z",
+          "duration": 32.3599243,
+          "inGameInventoryGains": {
+            "Coin": 90
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 16,
+      "originalLevelIndex": 15,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:21:56.057423Z",
+          "duration": 58.026123,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 17,
+      "originalLevelIndex": 16,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:23:06.311948Z",
+          "duration": 54.5367432,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 18,
+      "originalLevelIndex": 17,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:24:20.993793Z",
+          "duration": 47.99414,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 19,
+      "originalLevelIndex": 18,
+      "levelRank": 2,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:25:22.945967Z",
+          "duration": 84.7320557,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 20,
+      "originalLevelIndex": 19,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:27:20.491903Z",
+          "duration": 13.5380859,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 21,
+      "originalLevelIndex": 20,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:27:57.279892Z",
+          "duration": 24.6928711,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 22,
+      "originalLevelIndex": 21,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:28:34.037749Z",
+          "duration": 43.49878,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 23,
+      "originalLevelIndex": 22,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:34:56.612369Z",
+          "duration": 30.7492676,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 24,
+      "originalLevelIndex": 23,
+      "levelRank": 1,
+      "attempts": [
+        {
+          "state": 3,
+          "attemptStartDate": "2026-12-03T07:35:50.577867Z",
+          "duration": 18.4526367,
+          "failReason": 1
+        },
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:36:16.024497Z",
+          "duration": 85.671875,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "Shuffle": 1
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 25,
+      "originalLevelIndex": 24,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:38:34.43841Z",
+          "duration": 43.69995,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 26,
+      "originalLevelIndex": 25,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:39:30.133906Z",
+          "duration": 31.5039063,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 27,
+      "originalLevelIndex": 26,
+      "attempts": [
+        {
+          "state": 3,
+          "attemptStartDate": "2026-12-03T07:40:14.167608Z",
+          "duration": 26.7229,
+          "failReason": 1,
+          "inGameInventoryUsages": {
+            "Life": -1
+          }
+        },
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:40:45.940828Z",
+          "duration": 79.61572,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 28,
+      "originalLevelIndex": 27,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:42:20.587861Z",
+          "duration": 60.42456,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 29,
+      "originalLevelIndex": 28,
+      "levelRank": 2,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:43:35.875278Z",
+          "duration": 54.637207,
+          "inGameInventoryGains": {
+            "Coin": 40
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 30,
+      "originalLevelIndex": 29,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T07:45:27.380227Z",
+          "duration": 44.840332,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 1099
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 31,
+      "originalLevelIndex": 30,
+      "attempts": [
+        {
+          "state": 3,
+          "attemptStartDate": "2026-12-03T07:56:31.267552Z",
+          "duration": 42.29077,
+          "failReason": 1,
+          "inGameInventoryUsages": {
+            "Life": -1
+          }
+        },
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:01:50.347036Z",
+          "duration": 88.17114,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 7
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 32,
+      "originalLevelIndex": 31,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:04:54.691848Z",
+          "duration": 80.6223145,
+          "inGameInventoryUsages": {
+            "Coin": -900
+          },
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 1
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 33,
+      "originalLevelIndex": 32,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:07:09.481281Z",
+          "duration": 81.34375,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 2,
+            "Life": 1
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 34,
+      "originalLevelIndex": 33,
+      "levelRank": 1,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:12:13.332535Z",
+          "duration": 112.478516,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 6,
+            "Undo": 1
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 35,
+      "originalLevelIndex": 34,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:17:40.117087Z",
+          "duration": 98.75635,
+          "inGameInventoryUsages": {
+            "Coin": -900
+          },
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 2
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 36,
+      "originalLevelIndex": 35,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:21:01.922614Z",
+          "duration": 108.52002,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 2
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 37,
+      "originalLevelIndex": 36,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:23:12.792649Z",
+          "duration": 62.30371,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 2
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 38,
+      "originalLevelIndex": 37,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:26:26.38997Z",
+          "duration": 107.546875,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 2
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 39,
+      "originalLevelIndex": 38,
+      "levelRank": 2,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:28:27.658924Z",
+          "duration": 51.26465,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 10
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 40,
+      "originalLevelIndex": 39,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:29:41.553393Z",
+          "duration": 80.5551758,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 2
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 41,
+      "originalLevelIndex": 40,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:36:34.579476Z",
+          "duration": 20.3320313,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 2
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 42,
+      "originalLevelIndex": 41,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:37:08.784794Z",
+          "duration": 56.4990234,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 2
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 43,
+      "originalLevelIndex": 42,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:39:31.040408Z",
+          "duration": 102.363281,
+          "inGameInventoryGains": {
+            "Life": 1,
+            "Coin": 40,
+            "EventToken": 2
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 44,
+      "originalLevelIndex": 43,
+      "levelRank": 1,
+      "attempts": [
+        {
+          "state": 3,
+          "attemptStartDate": "2026-12-03T08:41:35.914297Z",
+          "duration": 74.8847656,
+          "failReason": 1,
+          "inGameInventoryUsages": {
+            "Life": -1
+          }
+        },
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:42:55.816595Z",
+          "duration": 103.520508,
+          "inGameInventoryGains": {
+            "Coin": 115,
+            "EventToken": 6
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 45,
+      "originalLevelIndex": 44,
+      "attempts": [
+        {
+          "state": 3,
+          "attemptStartDate": "2026-12-03T08:50:00.600432Z",
+          "duration": 52.3393555,
+          "failReason": 1,
+          "inGameInventoryUsages": {
+            "Life": -1
+          }
+        },
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:50:56.69675Z",
+          "duration": 90.0332,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 3
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 46,
+      "originalLevelIndex": 45,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:53:01.639011Z",
+          "duration": 48.5986328,
+          "inGameInventoryGains": {
+            "Coin": 140,
+            "EventToken": 7
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 47,
+      "originalLevelIndex": 46,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:54:18.991034Z",
+          "duration": 103.05127,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 12
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 48,
+      "originalLevelIndex": 47,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:56:17.944638Z",
+          "duration": 62.99121,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 27
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 49,
+      "originalLevelIndex": 48,
+      "levelRank": 2,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:57:43.481587Z",
+          "duration": 109.660156,
+          "inGameInventoryGains": {
+            "Coin": 190,
+            "EventToken": 110
+          }
+        }
+      ]
+    },
+    {
+      "visibleLevel": 50,
+      "originalLevelIndex": 49,
+      "attempts": [
+        {
+          "state": 2,
+          "attemptStartDate": "2026-12-03T08:59:55.587067Z",
+          "duration": 60.0556641,
+          "inGameInventoryGains": {
+            "Coin": 40,
+            "EventToken": 102
+          }
+        }
+      ]
+    }
+  ],
+  "EventTrackingProperties": [
+    {
+      "key": "firstInterstitialAdRevenue",
+      "value": 7.940000000000001
+    },
+    {
+      "key": "firstRewardedAdRevenue",
+      "value": 1.0442698001861572
+    }
+  ],
+  "LevelIndex": 50,
+  "UniqueLevelID": 51,
+  "LastCompletedUniqueLevelID": 50,
+  "FirstSessionTime": "2026-12-03T06:56:37Z",
+  "SessionData": {
+    "sessionCount": 1,
+    "totalSessionTime": 0,
+    "time": 524
+  }
+}

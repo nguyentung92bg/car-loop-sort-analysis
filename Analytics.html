@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Analytics · Car Loop Sort</title><link rel="stylesheet" href="report.css"></head><body><nav><img class="appicon" src="Images/icon.png" alt="Car Sort"><b>Car Loop Sort</b><small>APK 1.4.2 · Runtime 1.4.3</small><a class="" href="index.html">Tổng quan</a><a class="" href="Home.html">Home</a><a class="" href="IAP.html">Shop ở Home</a><a class="" href="Team.html">Team</a><a class="" href="Collection.html">Collection</a><a class="" href="Leaderboard.html">Leaderboard</a><a class="" href="Levels.html">Chi tiết level</a><a class="" href="Items.html">Vật thể & cơ chế</a><a class="" href="Boosters.html">Boosters</a><a class="" href="Economy.html">Kinh tế</a><a class="" href="Ads.html">Quảng cáo</a><a class="" href="Events.html">Events</a><a class="" href="Daily.html">Daily & lịch</a><a class="active" href="Analytics.html">Analytics</a><a class="" href="Progression.html">Khu vực & tiến trình</a></nav><main><header><div class="eyebrow">Phân tích từ APK · 03/12/2026</div><h1>Analytics</h1><p>com.duykanbakay.carconveyortransfer · Unity 2022.3.62f2 · ARM64 / IL2CPP</p></header><div class="gallery report-curated-gallery"><figure><img loading="lazy" src="Images/level6-corrected.png" alt="Bàn khởi tạo · minh họa ngữ cảnh board snapshot, không phải payload analytics"><figcaption>Bàn khởi tạo · minh họa ngữ cảnh board snapshot, không phải payload analytics</figcaption></figure></div><div class="stats"><article><b>226</b>Method logging đã đối chiếu</article><article><b>200</b>Board snapshots / level</article><article><b>20</b>Level / batch</article><article><b>OFF</b>Board logging runtime</article></div><aside><b>Hai lớp bằng chứng:</b> cấu hình và save thu trên <b>1.4.3/code178</b>; code/native đối chiếu từ <b>1.4.2/code165</b>. Chưa dump lại toàn bộ native 1.4.3. Lịch sử lưu trên client không chứng minh request đã tới server. Không coi các ví dụ payload là log mạng thực đã bắt.</aside><h2>Các luồng analytics</h2><div class="tablewrap"><table><thead><tr><th>Luồng</th><th>Vai trò</th><th>Mức độ xác nhận</th></tr></thead><tbody><tr><td>ElephantSDK.Params / Elephant APIs</td><td>Event gameplay, ad, IAP, inventory và live ops có context</td><td>Native 1.4.2 gọi API; không đồng nhất với payload thực gửi trên 1.4.3.</td></tr><tr><td>Firebase Analytics</td><td>Có nhánh FirebaseLog với tên/case và parameter riêng</td><td>Native + stringliteral; không gộp tên CamelCase và snake_case thành một event.</td></tr><tr><td>EventTrackingService</td><td>LogProgressionEvent và các model Parameter nội bộ</td><td>Có luồng code riêng; chưa bắt request để xác nhận retry/batch thực.</td></tr><tr><td>BoardStateLogger</td><td>Snapshot bàn chơi, booster và continuation theo level</td><td>Config runtime isEnabled=false; có schema nhưng chưa xác nhận upload đang bật.</td></tr><tr><td>Save / GameplayHistory</td><td>Level, attempts, state, duration và inventory gains đã lưu</td><td>Đã dump client; đây là bằng chứng trạng thái, không phải bằng chứng backend đã nhận analytics.</td></tr></tbody></table></div><h2>Danh mục event chính và field</h2><div class="tablewrap"><table><thead><tr><th>Method / trigger theo code</th><th>Tên / họ event</th><th>Field / context cần giữ</th><th>Nguồn</th></tr></thead><tbody><tr><td>LogLevelStarted<br>Bắt đầu lượt chơi</td><td>Elephant LevelStarted API; Firebase literal LevelStarted</td><td>level, originalLevel, coin, life, winStreak; Elephant thêm level_difficulty / level_try_count / last_fail_reason</td><td><a href="Evidence/AnnotatedNative/02a3a1c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelStarted_293a1c4.c">Native + string đã giải</a></td></tr><tr><td>LogLevelCompleted<br>Hoàn tất màn</td><td>LevelCompleted</td><td>level, originalLevel, life; maxCapacity / totalCapacity và các field context tùy nhánh</td><td><a href="Evidence/AnnotatedNative/02a3a8d8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelCompleted_293a8d8.c">Native + string đã giải</a></td></tr><tr><td>LogLevelFailed<br>Thất bại</td><td>LevelFailed</td><td>fail_reason / failReason, failCount, remaining_level_percentage / levelRemainingRatio, level_retry/go_home theo nhánh</td><td><a href="Evidence/AnnotatedNative/02a3aefc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelFailed_293aefc.c">Native + string đã giải</a></td></tr><tr><td>LogLevelPaused<br>Pause màn</td><td>Xem literal trong native</td><td>level / context theo handler</td><td><a href="Evidence/AnnotatedNative/02a3b850__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelPaused_293b850.c">Native + string đã giải</a></td></tr><tr><td>LogLevelResumed<br>Resume màn</td><td>Xem literal trong native</td><td>level / context theo handler</td><td><a href="Evidence/AnnotatedNative/02a3badc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelResumed_293badc.c">Native + string đã giải</a></td></tr><tr><td>LogBoosterUsed<br>Dùng booster</td><td>BoosterUsed / booster_used</td><td>booster_type, level, originalLevel, level_try_count, win_streak, remaining_level_percentage</td><td><a href="Evidence/AnnotatedNative/02a332ec__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterUsed_29332ec.c">Native + string đã giải</a></td></tr><tr><td>LogBoosterPurchased<br>Mua booster bằng luồng inventory</td><td>Xem native</td><td>type/source và context inventory; khác IAP tiền thật</td><td><a href="Evidence/AnnotatedNative/02a34020__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterPurchased_2934020.c">Native + string đã giải</a></td></tr><tr><td>Transaction<br>Thay đổi inventory / Life</td><td>heart_changed trong nhánh Life</td><td>change_source, change_count, final_count, is_inf_life, next_life_renew_time...</td><td><a href="Evidence/AnnotatedNative/02a32a70__GameCore_Scripts_EventTracking_EventLogger_EventLogger__Transaction_2932a70.c">Native + string đã giải</a></td></tr><tr><td>LogInAppPurchaseStart<br>Bắt đầu mua IAP</td><td>InAppPurchaseStart / iap_item_tapped</td><td>source, item_name, level, originalLevel</td><td><a href="Evidence/AnnotatedNative/02a38440__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseStart_2938440.c">Native + string đã giải</a></td></tr><tr><td>LogInAppPurchaseComplete<br>Mua IAP hoàn tất</td><td>InAppPurchaseComplete / iap_item_purchased</td><td>source, item_name, is_fallback và context product</td><td><a href="Evidence/AnnotatedNative/02a388b4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseComplete_29388b4.c">Native + string đã giải</a></td></tr><tr><td>LogInAppPurchaseFail<br>Mua IAP thất bại/hủy</td><td>InAppPurchaseFail / iap_item_failed</td><td>reason (có UserCancelled/Other), source, item_name</td><td><a href="Evidence/AnnotatedNative/02a38fd4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseFail_2938fd4.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdImpression<br>Rewarded impression</td><td>RewardedAdImpression / rw_ad_tapped</td><td>rewardedAdType, source, ecpm, counters session/day/allTime</td><td><a href="Evidence/AnnotatedNative/02a2f7fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdImpression_292f7fc.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdCompleted<br>Rewarded hoàn tất</td><td>RewardedAdCompleted / rw_ad_completed</td><td>rewardedAdReward, limits, completed counters, remaining_daily_limit</td><td><a href="Evidence/AnnotatedNative/02a30930__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdCompleted_2930930.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdNotCompleted<br>Rewarded không hoàn tất</td><td>RewardedAdNotCompleted / rw_ad_failed</td><td>source, rewardedAdType, level_difficulty</td><td><a href="Evidence/AnnotatedNative/02a31ae4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotCompleted_2931ae4.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdNotFound<br>Rewarded thiếu fill</td><td>RewardedAdNotFound</td><td>rewardedAdType, displayed counters</td><td><a href="Evidence/AnnotatedNative/02a31e24__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotFound_2931e24.c">Native + string đã giải</a></td></tr><tr><td>LogInterstitialAdImpression<br>Interstitial impression</td><td>InterstitialAdImpression</td><td>ecpm, displayedAdCount</td><td><a href="Evidence/AnnotatedNative/02a2e8e4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdImpression_292e8e4.c">Native + string đã giải</a></td></tr><tr><td>LogInterstitialAdCompleted<br>Interstitial kết thúc</td><td>InterstitialAdCompleted</td><td>ecpm, completedAdCount, displayedAdCount</td><td><a href="Evidence/AnnotatedNative/02a2ebd8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdCompleted_292ebd8.c">Native + string đã giải</a></td></tr></tbody></table></div><aside>Một method có thể phát nhiều provider và nhiều tên event. Danh sách field phía trên là tổng hợp các nhánh trong method, không phải mọi provider đều có toàn bộ field đó. Nguồn annotated native hiển thị literal đã giải tại từng vị trí để đối chiếu tên/case chính xác.</aside><h2>Kịch bản analytics theo hành trình</h2><div class="tablewrap"><table><thead><tr><th>Kịch bản</th><th>Chuỗi cần kiểm tra</th><th>Điều kiện nghiệm thu / giới hạn</th></tr></thead><tbody><tr><td>AN-01 · thắng một màn</td><td>LevelStarted → tương tác/booster nếu có → LevelCompleted</td><td>Giữ ID nguồn, số level hiển thị và try count riêng; kiểm tra duration và inventory reward; không tự coi Save state=2 là một network event.</td></tr><tr><td>AN-02 · thua / retry</td><td>LevelStarted → LevelFailed → lựa chọn retry/quit → lượt mới</td><td>fail reason và remaining ratio phải có ngữ cảnh; không gộp lần thử vào một lượt.</td></tr><tr><td>AN-03 · rewarded</td><td>Offered/tapped → Impression → Completed hoặc NotCompleted/NotFound</td><td>Tách request, impression và grant; payout chỉ xác nhận bằng callback + inventory delta.</td></tr><tr><td>AN-04 · IAP</td><td>Start → Complete hoặc Fail/UserCancelled</td><td>Giữ platformID/product/source và cờ fallback; không thực hiện giao dịch để kiểm tra trong phiên này.</td></tr><tr><td>AN-05 · live ops</td><td>EventStarted → StageCompleted → RewardClaimed / EventFinished</td><td>Có method theo từng module. Config tải về không có nghĩa EventStarted đã được gọi trên tài khoản.</td></tr><tr><td>AN-06 · board snapshot</td><td>Collect snapshots → LevelInfoEntry → batch/upload nếu enabled</td><td>Config hiện false; không kết luận bug khi không có request /api/level-end.</td></tr></tbody></table></div><h2>Ví dụ payload để đọc schema</h2><pre>{
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Analytics · Car Loop Sort</title><link rel="stylesheet" href="report.css"></head><body><nav><img class="appicon" src="Images/icon.png" alt="Car Sort"><b>Car Loop Sort</b><small>APK 1.4.2 · Runtime 1.4.3</small><a class="" href="index.html">Tổng quan</a><a class="" href="Home.html">Home</a><a class="" href="IAP.html">Shop ở Home</a><a class="" href="Team.html">Team</a><a class="" href="Collection.html">Collection</a><a class="" href="Leaderboard.html">Leaderboard</a><a class="" href="Levels.html">Chi tiết level</a><a class="" href="Items.html">Vật thể & cơ chế</a><a class="" href="Boosters.html">Boosters</a><a class="" href="Economy.html">Kinh tế</a><a class="" href="Ads.html">Quảng cáo</a><a class="" href="Events.html">Events</a><a class="" href="Daily.html">Daily & lịch</a><a class="active" href="Analytics.html">Analytics</a><a class="" href="Progression.html">Khu vực & tiến trình</a></nav><main><header><div class="eyebrow">Phân tích từ APK · 03/12/2026</div><h1>Analytics</h1><p>com.duykanbakay.carconveyortransfer · Unity 2022.3.62f2 · ARM64 / IL2CPP</p></header><div class="gallery report-curated-gallery"><figure><img loading="lazy" src="Images/level6-corrected.png" alt="Bàn khởi tạo · minh họa ngữ cảnh board snapshot, không phải payload analytics"><figcaption>Bàn khởi tạo · minh họa ngữ cảnh board snapshot, không phải payload analytics</figcaption></figure></div><aside><b>Dump mới nhất: 2026-12-03T09:13:15.281984+00:00 ·1.4.3/code178 · LevelIndex50 (Home level51).</b> Native đối chiếu1.4.2/code165; log file local không phải xác nhận server đã nhận. Đã loại userId, advertisingId, eventId, sessionId, userMeta và networkPlacement khỏi dữ liệu xuất bản.</aside><h2>Log thực tế đã khôi phục</h2><div class="tablewrap"><table><thead><tr><th>Chỉ số</th><th>Kết quả</th></tr></thead><tbody><tr><td>File EventLogs</td><td>21</td></tr><tr><td>Số event đang giữ</td><td>206</td></tr><tr><td>Phiên bản trong log</td><td>{'1.4.3': 206}</td></tr><tr><td>Các loại envelope</td><td>{'SessionEvent': 51, 'BusinessEvent': 12, 'ProgressionEvent': 132, 'TutorialEvent': 11}</td></tr><tr><td>Định danh</td><td>Đã loại khỏi bản xuất; không xuất raw file hoặc userMeta.</td></tr></tbody></table></div><div class="tablewrap"><table><thead><tr><th>Event thực trong cache</th><th>Số bản ghi</th><th>EventData field đã thấy</th></tr></thead><tbody><tr><td>EndGameOfferClicked</td><td>2</td><td>level, originalLevel</td></tr><tr><td>EndGameOfferPurchased</td><td>2</td><td>level, levelRemainingRatio, originalLevel</td></tr><tr><td>EndGameOfferRejected</td><td>5</td><td>level, originalLevel</td></tr><tr><td>GamePaused</td><td>7</td><td>level, originalLevel</td></tr><tr><td>GameResumed</td><td>4</td><td>level, originalLevel</td></tr><tr><td>InterstitialAdFound</td><td>1</td><td>dspName, ecpm, isFirst, networkName, placement</td></tr><tr><td>LevelCompleted</td><td>50</td><td>level, originalLevel</td></tr><tr><td>LevelFailed</td><td>7</td><td>failReason, level, levelRemainingRatio, originalLevel</td></tr><tr><td>LevelStarted</td><td>55</td><td>level, originalLevel</td></tr><tr><td>RewardedAdFound</td><td>1</td><td>dspName, ecpm, isFirst, networkName, placement</td></tr><tr><td>SessionActive</td><td>51</td><td>—</td></tr><tr><td>StoreClosed</td><td>5</td><td>duration, source</td></tr><tr><td>StoreOpened</td><td>5</td><td>source</td></tr><tr><td>TutorialCompleted</td><td>2</td><td>tutorialName</td></tr><tr><td>TutorialStepStarted</td><td>9</td><td>stepIndex, stepName, tutorialName</td></tr></tbody></table></div><p>Đây là cửa sổ log file còn giữ, không phải toàn bộ đời tài khoản. Không tính conversion rate từ counts thiếu cùng cohort/attemptID và không coi cache file là ACK của backend.</p><a href="Data/TelemetryLatest/event-summary.json">event-summary · dump mới</a> · <a href="Data/TelemetryLatest/event-records.json">event-records · dump mới</a><h2>Các điểm dễ đọc sai dữ liệu</h2><div class="tablewrap"><table><thead><tr><th>Quan sát</th><th>Phân tích</th></tr></thead><tbody><tr><td>LevelStarted55 / Completed50 / Failed7</td><td>Các số có thể không khép thành funnel vì cache window, active attempt, retry và rotation. Không gán tất cả thành50người chơi hay55level riêng.</td></tr><tr><td>EndGameOfferPurchased×2</td><td>Tên event không chứng minh2giao dịch tiền thật. Có continuation mua bằng coin/item; cần SKU/receipt/billing event trước khi ghi IAP revenue.</td></tr><tr><td>StoreOpened/Closed×5</td><td>Có source và duration trong log; không đồng nghĩa5lần mua. Store dynamic offer có thể xuất hiện theo unlock.</td></tr><tr><td>AdFound×2</td><td>Hai format load/found; không phải2impression/paid ad.</td></tr><tr><td>Không có live-ops literal trong EventLogs này</td><td>Native Elephant/Firebase có luồng khác; không coi thiếu streak_tower_* trong cache ProgressionEvent là thiếu instrumentation toàn hệ thống.</td></tr></tbody></table></div><h2>GameplayHistory và đối chiếu attempt</h2><div class="tablewrap"><table><thead><tr><th>Trường</th><th>Kết quả</th></tr></thead><tbody><tr><td>Bản ghi level còn giữ</td><td>45</td></tr><tr><td>Khoảng visibleLevel</td><td>6–50</td></tr><tr><td>Attempt states</td><td>{'Completed': 45, 'Failed': 5}</td></tr><tr><td>Vai trò</td><td>Save attempt/duration/failReason/inventory khác event network. Không merge các attempt cùng visibleLevel thành một lần chơi.</td></tr></tbody></table></div><div class="tablewrap"><table><thead><tr><th>Level</th><th>State</th><th>Duration giây</th><th>Fail reason</th><th>Inventory gains ghi trong attempt</th></tr></thead><tbody><tr><td>24</td><td>Failed</td><td>18.4526367</td><td>BoardOverflow</td><td>{}</td></tr><tr><td>24</td><td>Completed</td><td>85.671875</td><td>—</td><td>{&quot;Coin&quot;: 40, &quot;Shuffle&quot;: 1}</td></tr><tr><td>27</td><td>Failed</td><td>26.7229</td><td>BoardOverflow</td><td>{}</td></tr><tr><td>27</td><td>Completed</td><td>79.61572</td><td>—</td><td>{&quot;Coin&quot;: 40}</td></tr><tr><td>31</td><td>Failed</td><td>42.29077</td><td>BoardOverflow</td><td>{}</td></tr><tr><td>31</td><td>Completed</td><td>88.17114</td><td>—</td><td>{&quot;Coin&quot;: 40, &quot;EventToken&quot;: 7}</td></tr><tr><td>44</td><td>Failed</td><td>74.8847656</td><td>BoardOverflow</td><td>{}</td></tr><tr><td>44</td><td>Completed</td><td>103.520508</td><td>—</td><td>{&quot;Coin&quot;: 115, &quot;EventToken&quot;: 6}</td></tr><tr><td>45</td><td>Failed</td><td>52.3393555</td><td>BoardOverflow</td><td>{}</td></tr><tr><td>45</td><td>Completed</td><td>90.0332</td><td>—</td><td>{&quot;Coin&quot;: 40, &quot;EventToken&quot;: 3}</td></tr></tbody></table></div><h2>Ba hệ analytics cần kiểm tra độc lập</h2><div class="tablewrap"><table><thead><tr><th>Hệ</th><th>Bằng chứng</th><th>Giới hạn</th></tr></thead><tbody><tr><td>EventTrackingService / EventLogs</td><td>206envelope thực: Progression/Session/Business/Tutorial</td><td>Có user/advertising/session IDs trong raw, đã loại khỏi bản xuất. Chưa biết upload/ACK/retry nào đã hoàn tất.</td></tr><tr><td>ElephantSDK / Firebase</td><td>259method logging/ads đã giải native/literal từ1.4.2</td><td>Method có thể phát nhiều provider và tên/case khác nhau; không dùng cùng một payload mẫu cho mọi provider.</td></tr><tr><td>BoardStateLogger</td><td>isEnabled=false; maxSnapshots200, batch20, storedFiles40</td><td>Không thấy upload không tự là lỗi; khác EventLogs vẫn đang ghi gameplay. Endpoint/schema chỉ là config/code.</td></tr></tbody></table></div><h2>Ma trận event cho các tính năng đã mở</h2><div class="tablewrap"><table><thead><tr><th>Tính năng</th><th>Họ event theo native</th><th>Cần giữ</th></tr></thead><tbody><tr><td>Drive-In Cinema</td><td>drive_in_cinema_started/progress/step_completed/reward_claimed/event_streak_changed</td><td>event_id, step, amount/final_amount, previous/current_multiplier; phân biệt stage complete và claim.</td></tr><tr><td>Streak Tower</td><td>streak_tower_started/step_changed/stage_completed/reward_claimed</td><td>checkpoint, rank nội bộ, score, claim; chưa mặc định rank là bảng người chơi.</td></tr><tr><td>Adventure Rewards</td><td>journey_reward_claimed / journey unlocked</td><td>stageIndex, milestone và IsClaimed; không gộp thưởng vùng với coin level.</td></tr><tr><td>Car Pass</td><td>pass offer/purchase/claim methods</td><td>passType, SKU, purchaseSource, stage free/premium; không coi offer tap là grant.</td></tr><tr><td>Team / Leaderboard</td><td>TeamCoop log và board load/profile route</td><td>Tách TeamCoop contribution/rank với Home TeamScore; dữ liệu board không tự là tournament reward.</td></tr></tbody></table></div><p><a href="Home.html">Phân tích tính năng Home</a> · <a href="Data/telemetry-evidence.json">Danh mục method/literal đầy đủ</a></p><div class="stats"><article><b>226</b>Method logging đã đối chiếu</article><article><b>200</b>Board snapshots / level</article><article><b>20</b>Level / batch</article><article><b>OFF</b>Board logging runtime</article></div><aside><b>Hai lớp bằng chứng:</b> cấu hình và save thu trên <b>1.4.3/code178</b>; code/native đối chiếu từ <b>1.4.2/code165</b>. Chưa dump lại toàn bộ native 1.4.3. Lịch sử lưu trên client không chứng minh request đã tới server. Không coi các ví dụ payload là log mạng thực đã bắt.</aside><h2>Các luồng analytics</h2><div class="tablewrap"><table><thead><tr><th>Luồng</th><th>Vai trò</th><th>Mức độ xác nhận</th></tr></thead><tbody><tr><td>ElephantSDK.Params / Elephant APIs</td><td>Event gameplay, ad, IAP, inventory và live ops có context</td><td>Native 1.4.2 gọi API; không đồng nhất với payload thực gửi trên 1.4.3.</td></tr><tr><td>Firebase Analytics</td><td>Có nhánh FirebaseLog với tên/case và parameter riêng</td><td>Native + stringliteral; không gộp tên CamelCase và snake_case thành một event.</td></tr><tr><td>EventTrackingService</td><td>LogProgressionEvent và các model Parameter nội bộ</td><td>Có luồng code riêng; chưa bắt request để xác nhận retry/batch thực.</td></tr><tr><td>BoardStateLogger</td><td>Snapshot bàn chơi, booster và continuation theo level</td><td>Config runtime isEnabled=false; có schema nhưng chưa xác nhận upload đang bật.</td></tr><tr><td>Save / GameplayHistory</td><td>Level, attempts, state, duration và inventory gains đã lưu</td><td>Đã dump client; đây là bằng chứng trạng thái, không phải bằng chứng backend đã nhận analytics.</td></tr></tbody></table></div><h2>Danh mục event chính và field</h2><div class="tablewrap"><table><thead><tr><th>Method / trigger theo code</th><th>Tên / họ event</th><th>Field / context cần giữ</th><th>Nguồn</th></tr></thead><tbody><tr><td>LogLevelStarted<br>Bắt đầu lượt chơi</td><td>Elephant LevelStarted API; Firebase literal LevelStarted</td><td>level, originalLevel, coin, life, winStreak; Elephant thêm level_difficulty / level_try_count / last_fail_reason</td><td><a href="Evidence/AnnotatedNative/02a3a1c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelStarted_293a1c4.c">Native + string đã giải</a></td></tr><tr><td>LogLevelCompleted<br>Hoàn tất màn</td><td>LevelCompleted</td><td>level, originalLevel, life; maxCapacity / totalCapacity và các field context tùy nhánh</td><td><a href="Evidence/AnnotatedNative/02a3a8d8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelCompleted_293a8d8.c">Native + string đã giải</a></td></tr><tr><td>LogLevelFailed<br>Thất bại</td><td>LevelFailed</td><td>fail_reason / failReason, failCount, remaining_level_percentage / levelRemainingRatio, level_retry/go_home theo nhánh</td><td><a href="Evidence/AnnotatedNative/02a3aefc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelFailed_293aefc.c">Native + string đã giải</a></td></tr><tr><td>LogLevelPaused<br>Pause màn</td><td>Xem literal trong native</td><td>level / context theo handler</td><td><a href="Evidence/AnnotatedNative/02a3b850__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelPaused_293b850.c">Native + string đã giải</a></td></tr><tr><td>LogLevelResumed<br>Resume màn</td><td>Xem literal trong native</td><td>level / context theo handler</td><td><a href="Evidence/AnnotatedNative/02a3badc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelResumed_293badc.c">Native + string đã giải</a></td></tr><tr><td>LogBoosterUsed<br>Dùng booster</td><td>BoosterUsed / booster_used</td><td>booster_type, level, originalLevel, level_try_count, win_streak, remaining_level_percentage</td><td><a href="Evidence/AnnotatedNative/02a332ec__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterUsed_29332ec.c">Native + string đã giải</a></td></tr><tr><td>LogBoosterPurchased<br>Mua booster bằng luồng inventory</td><td>Xem native</td><td>type/source và context inventory; khác IAP tiền thật</td><td><a href="Evidence/AnnotatedNative/02a34020__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterPurchased_2934020.c">Native + string đã giải</a></td></tr><tr><td>Transaction<br>Thay đổi inventory / Life</td><td>heart_changed trong nhánh Life</td><td>change_source, change_count, final_count, is_inf_life, next_life_renew_time...</td><td><a href="Evidence/AnnotatedNative/02a32a70__GameCore_Scripts_EventTracking_EventLogger_EventLogger__Transaction_2932a70.c">Native + string đã giải</a></td></tr><tr><td>LogInAppPurchaseStart<br>Bắt đầu mua IAP</td><td>InAppPurchaseStart / iap_item_tapped</td><td>source, item_name, level, originalLevel</td><td><a href="Evidence/AnnotatedNative/02a38440__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseStart_2938440.c">Native + string đã giải</a></td></tr><tr><td>LogInAppPurchaseComplete<br>Mua IAP hoàn tất</td><td>InAppPurchaseComplete / iap_item_purchased</td><td>source, item_name, is_fallback và context product</td><td><a href="Evidence/AnnotatedNative/02a388b4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseComplete_29388b4.c">Native + string đã giải</a></td></tr><tr><td>LogInAppPurchaseFail<br>Mua IAP thất bại/hủy</td><td>InAppPurchaseFail / iap_item_failed</td><td>reason (có UserCancelled/Other), source, item_name</td><td><a href="Evidence/AnnotatedNative/02a38fd4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseFail_2938fd4.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdImpression<br>Rewarded impression</td><td>RewardedAdImpression / rw_ad_tapped</td><td>rewardedAdType, source, ecpm, counters session/day/allTime</td><td><a href="Evidence/AnnotatedNative/02a2f7fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdImpression_292f7fc.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdCompleted<br>Rewarded hoàn tất</td><td>RewardedAdCompleted / rw_ad_completed</td><td>rewardedAdReward, limits, completed counters, remaining_daily_limit</td><td><a href="Evidence/AnnotatedNative/02a30930__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdCompleted_2930930.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdNotCompleted<br>Rewarded không hoàn tất</td><td>RewardedAdNotCompleted / rw_ad_failed</td><td>source, rewardedAdType, level_difficulty</td><td><a href="Evidence/AnnotatedNative/02a31ae4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotCompleted_2931ae4.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdNotFound<br>Rewarded thiếu fill</td><td>RewardedAdNotFound</td><td>rewardedAdType, displayed counters</td><td><a href="Evidence/AnnotatedNative/02a31e24__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotFound_2931e24.c">Native + string đã giải</a></td></tr><tr><td>LogInterstitialAdImpression<br>Interstitial impression</td><td>InterstitialAdImpression</td><td>ecpm, displayedAdCount</td><td><a href="Evidence/AnnotatedNative/02a2e8e4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdImpression_292e8e4.c">Native + string đã giải</a></td></tr><tr><td>LogInterstitialAdCompleted<br>Interstitial kết thúc</td><td>InterstitialAdCompleted</td><td>ecpm, completedAdCount, displayedAdCount</td><td><a href="Evidence/AnnotatedNative/02a2ebd8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdCompleted_292ebd8.c">Native + string đã giải</a></td></tr></tbody></table></div><aside>Một method có thể phát nhiều provider và nhiều tên event. Danh sách field phía trên là tổng hợp các nhánh trong method, không phải mọi provider đều có toàn bộ field đó. Nguồn annotated native hiển thị literal đã giải tại từng vị trí để đối chiếu tên/case chính xác.</aside><h2>Kịch bản analytics theo hành trình</h2><div class="tablewrap"><table><thead><tr><th>Kịch bản</th><th>Chuỗi cần kiểm tra</th><th>Điều kiện nghiệm thu / giới hạn</th></tr></thead><tbody><tr><td>AN-01 · thắng một màn</td><td>LevelStarted → tương tác/booster nếu có → LevelCompleted</td><td>Giữ ID nguồn, số level hiển thị và try count riêng; kiểm tra duration và inventory reward; không tự coi Save state=2 là một network event.</td></tr><tr><td>AN-02 · thua / retry</td><td>LevelStarted → LevelFailed → lựa chọn retry/quit → lượt mới</td><td>fail reason và remaining ratio phải có ngữ cảnh; không gộp lần thử vào một lượt.</td></tr><tr><td>AN-03 · rewarded</td><td>Offered/tapped → Impression → Completed hoặc NotCompleted/NotFound</td><td>Tách request, impression và grant; payout chỉ xác nhận bằng callback + inventory delta.</td></tr><tr><td>AN-04 · IAP</td><td>Start → Complete hoặc Fail/UserCancelled</td><td>Giữ platformID/product/source và cờ fallback; không thực hiện giao dịch để kiểm tra trong phiên này.</td></tr><tr><td>AN-05 · live ops</td><td>EventStarted → StageCompleted → RewardClaimed / EventFinished</td><td>Có method theo từng module. Config tải về không có nghĩa EventStarted đã được gọi trên tài khoản.</td></tr><tr><td>AN-06 · board snapshot</td><td>Collect snapshots → LevelInfoEntry → batch/upload nếu enabled</td><td>Config hiện false; không kết luận bug khi không có request /api/level-end.</td></tr></tbody></table></div><h2>Ví dụ payload để đọc schema</h2><pre>{
   &quot;provider&quot;: &quot;Firebase (minh họa theo code, KHÔNG phải request đã bắt)&quot;,
   &quot;event&quot;: &quot;LevelStarted&quot;,
   &quot;parameters&quot;: {
@@ -8,69 +8,7 @@
     &quot;life&quot;: 5,
     &quot;winStreak&quot;: 6
   }
-}</pre><p>Các giá trị trong ví dụ là minh họa. Elephant gọi LevelStarted bằng các tham số/context riêng; không dùng wrapper minh họa này làm đặc tả wire format hoặc endpoint.</p><h2>BoardStateLogging · cấu hình thực nhận</h2><div class="tablewrap"><table><thead><tr><th>Trường</th><th>Giá trị runtime</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>isEnabled</td><td>False</td><td>False: không coi việc có lớp logger là đã bật gửi snapshot.</td></tr><tr><td>maxSnapshotsPerLevel</td><td>200</td><td>Ngưỡng config; không đảm bảo mỗi màn tạo đủ số snapshot này.</td></tr><tr><td>maxLevelInfoBatchSize</td><td>20</td><td>Kích thước batch level info tối đa.</td></tr><tr><td>maxStoredLevelLogFileCount</td><td>40</td><td>Giới hạn số file log level local.</td></tr><tr><td>apiURL</td><td>/api/level-end</td><td>Đường dẫn trong config; chưa gửi request thủ công hoặc kiểm chứng delivery.</td></tr></tbody></table></div><p><a href="Data/Runtime143/BoardStateLoggingConfig.json">JSON runtime</a></p><div class="tablewrap"><table><thead><tr><th>JSON key</th><th>Field code</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>LI</td><td>levelId</td><td>ID của level entry</td></tr><tr><td>OC</td><td>outcome</td><td>Kết quả</td></tr><tr><td>TS</td><td>startTimestamp</td><td>Timestamp bắt đầu</td></tr><tr><td>DUR</td><td>durationSeconds</td><td>Thời lượng</td></tr><tr><td>SNPS</td><td>snapshots</td><td>Snapshot được mã hóa/serialize thành chuỗi</td></tr><tr><td>UBN</td><td>usedBoosterName</td><td>Snapshot dùng booster</td></tr><tr><td>UOI</td><td>usedOfferItems</td><td>Danh sách item continuation đã dùng</td></tr></tbody></table></div><h2>Dữ liệu client quan sát được</h2><p>Snapshot 2026-12-03T07:28:11.379363+00:00 lưu LevelIndex=20, UniqueLevelID=21, LastCompletedUniqueLevelID=20. GameplayHistory dưới đây giữ trạng thái attempt/duration/gain nhưng không chứa ID tài khoản. Không suy một state code thành tên network event khi chưa đối chiếu enum/callback.</p><pre>[
-  {
-    &quot;visibleLevel&quot;: 1,
-    &quot;attempts&quot;: [
-      {
-        &quot;state&quot;: 2,
-        &quot;attemptStartDate&quot;: &quot;2026-12-03T06:58:40.009345Z&quot;
-      }
-    ]
-  },
-  {
-    &quot;visibleLevel&quot;: 2,
-    &quot;originalLevelIndex&quot;: 1,
-    &quot;attempts&quot;: [
-      {
-        &quot;state&quot;: 2,
-        &quot;attemptStartDate&quot;: &quot;2026-12-03T06:59:07.756433Z&quot;,
-        &quot;duration&quot;: 46.19767
-      }
-    ]
-  },
-  {
-    &quot;visibleLevel&quot;: 3,
-    &quot;originalLevelIndex&quot;: 2,
-    &quot;attempts&quot;: [
-      {
-        &quot;state&quot;: 2,
-        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:00:20.502184Z&quot;,
-        &quot;duration&quot;: 9.195892,
-        &quot;inGameInventoryGains&quot;: {
-          &quot;Coin&quot;: 40
-        }
-      }
-    ]
-  },
-  {
-    &quot;visibleLevel&quot;: 4,
-    &quot;originalLevelIndex&quot;: 3,
-    &quot;attempts&quot;: [
-      {
-        &quot;state&quot;: 2,
-        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:01:06.675217Z&quot;,
-        &quot;duration&quot;: 5.08461,
-        &quot;inGameInventoryGains&quot;: {
-          &quot;Coin&quot;: 40
-        }
-      }
-    ]
-  },
-  {
-    &quot;visibleLevel&quot;: 5,
-    &quot;originalLevelIndex&quot;: 4,
-    &quot;attempts&quot;: [
-      {
-        &quot;state&quot;: 2,
-        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:01:53.882032Z&quot;,
-        &quot;duration&quot;: 26.5140076,
-        &quot;inGameInventoryGains&quot;: {
-          &quot;Coin&quot;: 40
-        }
-      }
-    ]
-  },
+}</pre><p>Các giá trị trong ví dụ là minh họa. Elephant gọi LevelStarted bằng các tham số/context riêng; không dùng wrapper minh họa này làm đặc tả wire format hoặc endpoint.</p><h2>BoardStateLogging · cấu hình thực nhận</h2><div class="tablewrap"><table><thead><tr><th>Trường</th><th>Giá trị runtime</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>isEnabled</td><td>False</td><td>False: không coi việc có lớp logger là đã bật gửi snapshot.</td></tr><tr><td>maxSnapshotsPerLevel</td><td>200</td><td>Ngưỡng config; không đảm bảo mỗi màn tạo đủ số snapshot này.</td></tr><tr><td>maxLevelInfoBatchSize</td><td>20</td><td>Kích thước batch level info tối đa.</td></tr><tr><td>maxStoredLevelLogFileCount</td><td>40</td><td>Giới hạn số file log level local.</td></tr><tr><td>apiURL</td><td>/api/level-end</td><td>Đường dẫn trong config; chưa gửi request thủ công hoặc kiểm chứng delivery.</td></tr></tbody></table></div><p><a href="Data/TelemetryLatest/BoardStateLoggingConfig.json">JSON runtime</a></p><div class="tablewrap"><table><thead><tr><th>JSON key</th><th>Field code</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>LI</td><td>levelId</td><td>ID của level entry</td></tr><tr><td>OC</td><td>outcome</td><td>Kết quả</td></tr><tr><td>TS</td><td>startTimestamp</td><td>Timestamp bắt đầu</td></tr><tr><td>DUR</td><td>durationSeconds</td><td>Thời lượng</td></tr><tr><td>SNPS</td><td>snapshots</td><td>Snapshot được mã hóa/serialize thành chuỗi</td></tr><tr><td>UBN</td><td>usedBoosterName</td><td>Snapshot dùng booster</td></tr><tr><td>UOI</td><td>usedOfferItems</td><td>Danh sách item continuation đã dùng</td></tr></tbody></table></div><h2>Dữ liệu client quan sát được</h2><p>Snapshot 2026-12-03T09:13:15.281984+00:00 lưu LevelIndex=50, UniqueLevelID=51, LastCompletedUniqueLevelID=50. GameplayHistory dưới đây giữ trạng thái attempt/duration/gain nhưng không chứa ID tài khoản. Không suy một state code thành tên network event khi chưa đối chiếu enum/callback.</p><pre>[
   {
     &quot;visibleLevel&quot;: 6,
     &quot;originalLevelIndex&quot;: 5,
@@ -288,12 +226,501 @@
     &quot;originalLevelIndex&quot;: 20,
     &quot;attempts&quot;: [
       {
-        &quot;state&quot;: 1,
-        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:27:57.279892Z&quot;
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:27:57.279892Z&quot;,
+        &quot;duration&quot;: 24.6928711,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 22,
+    &quot;originalLevelIndex&quot;: 21,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:28:34.037749Z&quot;,
+        &quot;duration&quot;: 43.49878,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 23,
+    &quot;originalLevelIndex&quot;: 22,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:34:56.612369Z&quot;,
+        &quot;duration&quot;: 30.7492676,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 24,
+    &quot;originalLevelIndex&quot;: 23,
+    &quot;levelRank&quot;: 1,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 3,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:35:50.577867Z&quot;,
+        &quot;duration&quot;: 18.4526367,
+        &quot;failReason&quot;: 1
+      },
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:36:16.024497Z&quot;,
+        &quot;duration&quot;: 85.671875,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;Shuffle&quot;: 1
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 25,
+    &quot;originalLevelIndex&quot;: 24,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:38:34.43841Z&quot;,
+        &quot;duration&quot;: 43.69995,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 26,
+    &quot;originalLevelIndex&quot;: 25,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:39:30.133906Z&quot;,
+        &quot;duration&quot;: 31.5039063,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 27,
+    &quot;originalLevelIndex&quot;: 26,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 3,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:40:14.167608Z&quot;,
+        &quot;duration&quot;: 26.7229,
+        &quot;failReason&quot;: 1,
+        &quot;inGameInventoryUsages&quot;: {
+          &quot;Life&quot;: -1
+        }
+      },
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:40:45.940828Z&quot;,
+        &quot;duration&quot;: 79.61572,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 28,
+    &quot;originalLevelIndex&quot;: 27,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:42:20.587861Z&quot;,
+        &quot;duration&quot;: 60.42456,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 29,
+    &quot;originalLevelIndex&quot;: 28,
+    &quot;levelRank&quot;: 2,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:43:35.875278Z&quot;,
+        &quot;duration&quot;: 54.637207,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 30,
+    &quot;originalLevelIndex&quot;: 29,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:45:27.380227Z&quot;,
+        &quot;duration&quot;: 44.840332,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 1099
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 31,
+    &quot;originalLevelIndex&quot;: 30,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 3,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:56:31.267552Z&quot;,
+        &quot;duration&quot;: 42.29077,
+        &quot;failReason&quot;: 1,
+        &quot;inGameInventoryUsages&quot;: {
+          &quot;Life&quot;: -1
+        }
+      },
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:01:50.347036Z&quot;,
+        &quot;duration&quot;: 88.17114,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 7
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 32,
+    &quot;originalLevelIndex&quot;: 31,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:04:54.691848Z&quot;,
+        &quot;duration&quot;: 80.6223145,
+        &quot;inGameInventoryUsages&quot;: {
+          &quot;Coin&quot;: -900
+        },
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 1
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 33,
+    &quot;originalLevelIndex&quot;: 32,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:07:09.481281Z&quot;,
+        &quot;duration&quot;: 81.34375,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 2,
+          &quot;Life&quot;: 1
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 34,
+    &quot;originalLevelIndex&quot;: 33,
+    &quot;levelRank&quot;: 1,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:12:13.332535Z&quot;,
+        &quot;duration&quot;: 112.478516,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 6,
+          &quot;Undo&quot;: 1
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 35,
+    &quot;originalLevelIndex&quot;: 34,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:17:40.117087Z&quot;,
+        &quot;duration&quot;: 98.75635,
+        &quot;inGameInventoryUsages&quot;: {
+          &quot;Coin&quot;: -900
+        },
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 2
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 36,
+    &quot;originalLevelIndex&quot;: 35,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:21:01.922614Z&quot;,
+        &quot;duration&quot;: 108.52002,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 2
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 37,
+    &quot;originalLevelIndex&quot;: 36,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:23:12.792649Z&quot;,
+        &quot;duration&quot;: 62.30371,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 2
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 38,
+    &quot;originalLevelIndex&quot;: 37,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:26:26.38997Z&quot;,
+        &quot;duration&quot;: 107.546875,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 2
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 39,
+    &quot;originalLevelIndex&quot;: 38,
+    &quot;levelRank&quot;: 2,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:28:27.658924Z&quot;,
+        &quot;duration&quot;: 51.26465,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 10
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 40,
+    &quot;originalLevelIndex&quot;: 39,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:29:41.553393Z&quot;,
+        &quot;duration&quot;: 80.5551758,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 2
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 41,
+    &quot;originalLevelIndex&quot;: 40,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:36:34.579476Z&quot;,
+        &quot;duration&quot;: 20.3320313,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 2
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 42,
+    &quot;originalLevelIndex&quot;: 41,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:37:08.784794Z&quot;,
+        &quot;duration&quot;: 56.4990234,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 2
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 43,
+    &quot;originalLevelIndex&quot;: 42,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:39:31.040408Z&quot;,
+        &quot;duration&quot;: 102.363281,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Life&quot;: 1,
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 2
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 44,
+    &quot;originalLevelIndex&quot;: 43,
+    &quot;levelRank&quot;: 1,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 3,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:41:35.914297Z&quot;,
+        &quot;duration&quot;: 74.8847656,
+        &quot;failReason&quot;: 1,
+        &quot;inGameInventoryUsages&quot;: {
+          &quot;Life&quot;: -1
+        }
+      },
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:42:55.816595Z&quot;,
+        &quot;duration&quot;: 103.520508,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 115,
+          &quot;EventToken&quot;: 6
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 45,
+    &quot;originalLevelIndex&quot;: 44,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 3,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:50:00.600432Z&quot;,
+        &quot;duration&quot;: 52.3393555,
+        &quot;failReason&quot;: 1,
+        &quot;inGameInventoryUsages&quot;: {
+          &quot;Life&quot;: -1
+        }
+      },
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:50:56.69675Z&quot;,
+        &quot;duration&quot;: 90.0332,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 3
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 46,
+    &quot;originalLevelIndex&quot;: 45,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:53:01.639011Z&quot;,
+        &quot;duration&quot;: 48.5986328,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 140,
+          &quot;EventToken&quot;: 7
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 47,
+    &quot;originalLevelIndex&quot;: 46,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:54:18.991034Z&quot;,
+        &quot;duration&quot;: 103.05127,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 12
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 48,
+    &quot;originalLevelIndex&quot;: 47,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:56:17.944638Z&quot;,
+        &quot;duration&quot;: 62.99121,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 27
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 49,
+    &quot;originalLevelIndex&quot;: 48,
+    &quot;levelRank&quot;: 2,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:57:43.481587Z&quot;,
+        &quot;duration&quot;: 109.660156,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 190,
+          &quot;EventToken&quot;: 110
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 50,
+    &quot;originalLevelIndex&quot;: 49,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T08:59:55.587067Z&quot;,
+        &quot;duration&quot;: 60.0556641,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40,
+          &quot;EventToken&quot;: 102
+        }
       }
     ]
   }
-]</pre><p><a href="Data/Runtime143/observations.json">Observations đã lọc định danh</a></p><h2>Tra cứu đầy đủ · Ads</h2><details><summary>LogRevenue</summary><a href="Evidence/AnnotatedNative/02a2e038__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRevenue_292e038.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+]</pre><p><a href="Data/TelemetryLatest/observations.json">Observations đã lọc định danh</a></p><h2>Tra cứu đầy đủ · Ads</h2><details><summary>LogRevenue</summary><a href="Evidence/AnnotatedNative/02a2e038__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRevenue_292e038.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
   &quot;ad_unit_name&quot;,
   &quot;ad_format&quot;,
   &quot;AppLovin&quot;,
@@ -1955,4 +2382,4 @@
   &quot;removecolor_booster&quot;,
   &quot;extraslot_booster&quot;,
   &quot;undo_booster&quot;
-]</pre></details><h2>Phương pháp đối chiếu literal</h2><p>Giải PTR_DAT qua ELF relocation R_AARCH64_RELATIVE, hiệu chỉnh Ghidra base +0x100000, rồi tra stringliteral.json. Đã kiểm tra ánh xạ level_difficulty và LevelStarted. Đây là bằng chứng code 1.4.2, chưa thay thế việc bắt payload thật trên 1.4.3.</p><a href="Data/telemetry-evidence.json">Chỉ mục method / literal / bằng chứng</a><footer>Dữ liệu nền từ APK 1.4.2; snapshot runtime 1.4.3 được đánh dấu trong từng mục. Giá trị local, mặc định code và dữ liệu đã nhận được ghi riêng. Báo cáo hoạt động offline; liên kết bằng chứng mở file trong cùng thư mục.</footer></main></body></html>
+]</pre></details><h2>Phương pháp đối chiếu literal</h2><p>Giải PTR_DAT qua ELF relocation R_AARCH64_RELATIVE, hiệu chỉnh Ghidra base +0x100000, rồi tra stringliteral.json. Đã kiểm tra ánh xạ level_difficulty và LevelStarted. Đây là bằng chứng code 1.4.2, chưa thay thế việc bắt payload thật trên 1.4.3.</p><a href="Data/telemetry-evidence.json">Chỉ mục method / literal / bằng chứng</a><h2>Adventure Rewards / Journey · bổ sung sau quan sát UI</h2><p>Adventure Rewards thuộc Journey; đã nối literal tiêu đề với ShowGiftsPanel và async claim flow. IsClaimed được lưu trong LevelJourney; logger có journey_reward_claimed và nhánh OldUserReward riêng. Không suy popup hay client log là bằng chứng grant/backend đã hoàn tất.</p><a href="Home.html#adventure-rewards">Bằng chứng và luồng Adventure Rewards</a><footer>Dữ liệu nền từ APK 1.4.2; snapshot runtime 1.4.3 được đánh dấu trong từng mục. Giá trị local, mặc định code và dữ liệu đã nhận được ghi riêng. Báo cáo hoạt động offline; liên kết bằng chứng mở file trong cùng thư mục.</footer></main></body></html>
