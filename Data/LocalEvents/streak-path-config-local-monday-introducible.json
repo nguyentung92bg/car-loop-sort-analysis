@@ -1,0 +1,369 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 78584479744
+  },
+  "m_Name": "streak-path-config-local-monday-introducible",
+  "<Id>k__BackingField": "streak-path-config-local-monday-introducible",
+  "<Revision>k__BackingField": 0,
+  "<Version>k__BackingField": {
+    "android": {
+      "min": "1.3.6",
+      "max": "5"
+    },
+    "iOS": {
+      "min": "1.3.6",
+      "max": "5"
+    }
+  },
+  "<Period>k__BackingField": {
+    "periodType": 1,
+    "startDate": {
+      "dateTimeKind": 1,
+      "customRepeatProperties": {
+        "milestone": {
+          "year": 0,
+          "month": 0,
+          "day": 0
+        },
+        "repeatOffset": 0
+      },
+      "day": 1,
+      "hours": 8,
+      "minutes": 0
+    },
+    "duration": 345600
+  },
+  "<RequiredTimeToStart>k__BackingField": 900,
+  "<MinActivationLevel>k__BackingField": 51,
+  "<MaxActivationLevel>k__BackingField": 51,
+  "<MinIntroduceLevel>k__BackingField": 40,
+  "<ConnectionRequiredForActivation>k__BackingField": 1,
+  "<ConnectionRequiredForCompletion>k__BackingField": 1,
+  "<Stages>k__BackingField": [
+    {
+      "<CheckPoint>k__BackingField": 1,
+      "<Score>k__BackingField": 2,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8388
+        },
+        "items": [
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 50,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<CheckPoint>k__BackingField": 1,
+      "<Score>k__BackingField": 2,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8388
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 528,
+              "m_PathID": 1
+            }
+          },
+          {
+            "itemType": 1,
+            "itemConsumeType": 1,
+            "amount": 900,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<CheckPoint>k__BackingField": 0,
+      "<Score>k__BackingField": 2,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8388
+        },
+        "items": [
+          {
+            "itemType": 4,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<CheckPoint>k__BackingField": 1,
+      "<Score>k__BackingField": 2,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8388
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 141,
+              "m_PathID": 1
+            }
+          },
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 100,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<CheckPoint>k__BackingField": 0,
+      "<Score>k__BackingField": 4,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8389
+        },
+        "items": [
+          {
+            "itemType": 2,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "itemType": 1,
+            "itemConsumeType": 1,
+            "amount": 1800,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<CheckPoint>k__BackingField": 1,
+      "<Score>k__BackingField": 4,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8389
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 528,
+              "m_PathID": 1
+            }
+          },
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 200,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<CheckPoint>k__BackingField": 0,
+      "<Score>k__BackingField": 4,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8389
+        },
+        "items": [
+          {
+            "itemType": 1,
+            "itemConsumeType": 1,
+            "amount": 2700,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "itemType": 3,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<CheckPoint>k__BackingField": 1,
+      "<Score>k__BackingField": 5,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8390
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 513,
+              "m_PathID": 1
+            }
+          },
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 300,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<CheckPoint>k__BackingField": 0,
+      "<Score>k__BackingField": 5,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8390
+        },
+        "items": [
+          {
+            "itemType": 6,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "itemType": 1,
+            "itemConsumeType": 1,
+            "amount": 3600,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<CheckPoint>k__BackingField": 0,
+      "<Score>k__BackingField": 10,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8390
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 199,
+              "m_PathID": 1
+            }
+          },
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 900,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "itemType": 2,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "itemType": 4,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "itemType": 6,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "itemType": 3,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "<RankBasedScores>k__BackingField": []
+}

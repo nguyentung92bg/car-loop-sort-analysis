@@ -1,0 +1,20 @@
+/* IL2CPP: _GameCore.Modules.LiveEvents.SpeedRace.Scripts.UI.Panels.RacePanel.ScrollRect.Container.SpeedRaceDangerZoneContainer$$get_IsInThePool
+bool _GameCore_Modules_LiveEvents_SpeedRace_Scripts_UI_Panels_RacePanel_ScrollRect_Container_SpeedRaceDangerZoneContainer__get_IsInThePool (_GameCore_Modules_LiveEvents_SpeedRace_Scripts_UI_Panels_RacePanel_ScrollRect_Container_SpeedRaceDangerZoneContainer_o* __this, const MethodInfo* method);
+Native pseudo-C; inferred types require review. */
+
+
+/* IL2CPP:
+   _GameCore.Modules.LiveEvents.SpeedRace.Scripts.UI.Panels.RacePanel.ScrollRect.Container.SpeedRaceDangerZoneContainer$$get_IsInThePool
+   bool 
+   _GameCore_Modules_LiveEvents_SpeedRace_Scripts_UI_Panels_RacePanel_ScrollRect_Container_SpeedRaceDangerZoneContainer__get_IsInThePool
+   (_GameCore_Modules_LiveEvents_SpeedRace_Scripts_UI_Panels_RacePanel_ScrollRect_Container_SpeedRaceDangerZoneContainer_o*
+   __this, const MethodInfo* method); */
+
+undefined1
+_GameCore_Modules_LiveEvents_SpeedRace_Scripts_UI_Panels_RacePanel_ScrollRect_Container_SpeedRaceDangerZoneContainer__get_IsInThePool_2aa91b8
+          (long param_1)
+
+{
+  return *(undefined1 *)(param_1 + 0x30);
+}
+

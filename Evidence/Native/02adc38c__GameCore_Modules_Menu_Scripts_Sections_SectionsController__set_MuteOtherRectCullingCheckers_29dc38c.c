@@ -1,0 +1,19 @@
+/* IL2CPP: _GameCore.Modules.Menu.Scripts.Sections.SectionsController$$set_MuteOtherRectCullingCheckers
+void _GameCore_Modules_Menu_Scripts_Sections_SectionsController__set_MuteOtherRectCullingCheckers (_GameCore_Modules_Menu_Scripts_Sections_SectionsController_o* __this, bool value, const MethodInfo* method);
+Native pseudo-C; inferred types require review. */
+
+
+/* IL2CPP:
+   _GameCore.Modules.Menu.Scripts.Sections.SectionsController$$set_MuteOtherRectCullingCheckers
+   void _GameCore_Modules_Menu_Scripts_Sections_SectionsController__set_MuteOtherRectCullingCheckers
+   (_GameCore_Modules_Menu_Scripts_Sections_SectionsController_o* __this, bool value, const
+   MethodInfo* method); */
+
+void _GameCore_Modules_Menu_Scripts_Sections_SectionsController__set_MuteOtherRectCullingCheckers_29dc38c
+               (long param_1,byte param_2)
+
+{
+  *(byte *)(param_1 + 0x58) = param_2 & 1;
+  return;
+}
+

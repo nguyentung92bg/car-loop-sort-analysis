@@ -1,0 +1,14 @@
+{
+  "gamekit_ads_enabled": "false",
+  "gamekit_rewarded_enabled": "false",
+  "gamekit_banner_enabled": "false",
+  "gamekit_interstitial_enabled": "true",
+  "gamekit_ads_interstitial_display_interval": "60",
+  "gamekit_ads_interstitial_first_level_to_display": "15",
+  "gamekit_ads_interstitial_level_frequency": "1",
+  "gamekit_ads_display_logic": "level_based",
+  "gamekit_ads_interstitial_first_int_display_after_start": "90",
+  "gamekit_ads_first_banner_delay": "900",
+  "gamekit_ads_first_interstitial_delay": "0",
+  "ad_free_days": "1"
+}

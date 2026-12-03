@@ -1,0 +1,2214 @@
+{
+  "events": [
+    {
+      "productHolders": [
+        {
+          "passType": 2,
+          "FetchProductBySelf": true,
+          "ReferenceProductInfo": {
+            "definition": {
+              "universalID": "vippassmonthly",
+              "androidID": "com.carconveyortransfer.vippass.monthly.v1",
+              "iosID": "com.carconveyortransfer.vippass.monthly.v1"
+            },
+            "version": {
+              "android": {
+                "min": "0",
+                "max": "5"
+              },
+              "iOS": {
+                "min": "0",
+                "max": "5"
+              }
+            },
+            "localizedName": {
+              "phrases": [
+                {
+                  "value": "VIP Pass"
+                }
+              ]
+            },
+            "items": [],
+            "fallbackPrice": 9.99,
+            "maxCoefficientLimitToPurchase": -1.0,
+            "purchaseCountLimit": -1,
+            "Category": 160,
+            "name": "SeasonalPassPremiumMonthly"
+          }
+        }
+      ],
+      "bonusBankDefaultSize": 5000,
+      "bonusBankUpgradedSize": 5000,
+      "bonusStageScore": 40,
+      "bonusStageCoinAmount": 500,
+      "Type": 3,
+      "StylizedContentID": "",
+      "MinIntroduceLevel": 21,
+      "ConnectionRequiredForActivation": true,
+      "ConnectionRequiredForCompletion": true,
+      "Stages": [
+        {
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 900
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 1,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 2,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 3,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "type": 10,
+                  "name": "MediumCardPackDetails"
+                }
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 4,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 200
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 5,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "type": 10,
+                  "name": "MediumCardPackDetails"
+                }
+              },
+              {
+                "itemType": 4,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 1800
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 2,
+              "source": 2,
+              "name": "SilverChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 2700
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 6,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 2
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 7,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 1800
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 8,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 9,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 200
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 10,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 1800
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 2,
+              "source": 2,
+              "name": "SilverChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 2,
+                  "type": 10,
+                  "name": "ExtraLargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 3600
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 15,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 15,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 15,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 300
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 20,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 20,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "type": 10,
+                  "name": "MediumCardPackDetails"
+                }
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 900
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 2,
+              "source": 2,
+              "name": "SilverChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 3600
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 25,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 25,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 25,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 300
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 30,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 30,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 900
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 2,
+              "source": 2,
+              "name": "SilverChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 2,
+                  "type": 10,
+                  "name": "ExtraLargeCardPackDetails"
+                }
+              },
+              {
+                "amount": 500
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 35,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 35,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 3,
+                  "type": 10,
+                  "name": "SpecialCardPackDetails"
+                }
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 4,
+                  "type": 10,
+                  "name": "LegendaryCardPackDetails"
+                }
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 40,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 400
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 5400
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 40,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 45,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 2,
+                  "type": 10,
+                  "name": "ExtraLargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 1,
+              "source": 2,
+              "name": "GoldChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 3,
+                  "type": 10,
+                  "name": "SpecialCardPackDetails"
+                }
+              },
+              {
+                "itemType": 4,
+                "amount": 1
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 50,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 1800
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 55,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 5400
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 60,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 70,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 750
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 85,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 3,
+                  "type": 10,
+                  "name": "SpecialCardPackDetails"
+                }
+              },
+              {
+                "itemType": 6,
+                "amount": 1
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 1,
+              "source": 2,
+              "name": "GoldChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 4,
+                  "type": 10,
+                  "name": "LegendaryCardPackDetails"
+                }
+              },
+              {
+                "itemType": 6,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 7200
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        }
+      ],
+      "SuperPassExtraTokenAmount": 50,
+      "SuperPassTokenMultiplier": 2,
+      "Id": "seasonal-pass-config-local-default-pass-default-introducible",
+      "Version": {
+        "android": {
+          "min": "1.3.6",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.3.6",
+          "max": "5"
+        }
+      },
+      "Period": {
+        "periodType": 2,
+        "startDate": {
+          "dateTimeKind": 1,
+          "customRepeatProperties": {
+            "milestone": {}
+          },
+          "day": 1,
+          "hours": 8
+        },
+        "duration": -1
+      },
+      "RequiredTimeToStart": 3600,
+      "MinActivationLevel": 33,
+      "MaxActivationLevel": 33,
+      "name": "seasonal-pass-config-local-default-pass-default-introducible"
+    },
+    {
+      "productHolders": [
+        {
+          "passType": 2,
+          "FetchProductBySelf": true,
+          "ReferenceProductInfo": {
+            "definition": {
+              "universalID": "vippassmonthly",
+              "androidID": "com.carconveyortransfer.vippass.monthly.v1",
+              "iosID": "com.carconveyortransfer.vippass.monthly.v1"
+            },
+            "version": {
+              "android": {
+                "min": "0",
+                "max": "5"
+              },
+              "iOS": {
+                "min": "0",
+                "max": "5"
+              }
+            },
+            "localizedName": {
+              "phrases": [
+                {
+                  "value": "VIP Pass"
+                }
+              ]
+            },
+            "items": [],
+            "fallbackPrice": 9.99,
+            "maxCoefficientLimitToPurchase": -1.0,
+            "purchaseCountLimit": -1,
+            "Category": 160,
+            "name": "SeasonalPassPremiumMonthly"
+          }
+        }
+      ],
+      "bonusBankDefaultSize": 5000,
+      "bonusBankUpgradedSize": 5000,
+      "bonusStageScore": 40,
+      "bonusStageCoinAmount": 500,
+      "Type": 3,
+      "ConnectionRequiredForActivation": true,
+      "ConnectionRequiredForCompletion": true,
+      "Stages": [
+        {
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 900
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 1,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 2,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 3,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "type": 10,
+                  "name": "MediumCardPackDetails"
+                }
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 4,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 200
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 5,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "type": 10,
+                  "name": "MediumCardPackDetails"
+                }
+              },
+              {
+                "itemType": 4,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 1800
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 2,
+              "source": 2,
+              "name": "SilverChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 2700
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 6,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 2
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 7,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 1800
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 8,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 9,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 200
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 10,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 1800
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 2,
+              "source": 2,
+              "name": "SilverChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 2,
+                  "type": 10,
+                  "name": "ExtraLargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 3600
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 15,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 15,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 15,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 300
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 20,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 20,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "type": 10,
+                  "name": "MediumCardPackDetails"
+                }
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 900
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 2,
+              "source": 2,
+              "name": "SilverChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 3600
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 25,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 25,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 4,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 25,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 300
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 30,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 30,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 900
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 2,
+              "source": 2,
+              "name": "SilverChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 2,
+                  "type": 10,
+                  "name": "ExtraLargeCardPackDetails"
+                }
+              },
+              {
+                "amount": 500
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 35,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 35,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 3,
+                  "type": 10,
+                  "name": "SpecialCardPackDetails"
+                }
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 4,
+                  "type": 10,
+                  "name": "LegendaryCardPackDetails"
+                }
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 40,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 400
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 5400
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 40,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 45,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 2,
+                  "type": 10,
+                  "name": "ExtraLargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 1,
+              "source": 2,
+              "name": "GoldChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 3,
+                  "type": 10,
+                  "name": "SpecialCardPackDetails"
+                }
+              },
+              {
+                "itemType": 4,
+                "amount": 1
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 50,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 1800
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 55,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 5400
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 60,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 6,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 70,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 500
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "amount": 750
+              }
+            ],
+            "UnavailableItems": []
+          }
+        },
+        {
+          "Score": 85,
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 3,
+              "source": 2,
+              "name": "BronzeChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 3,
+                  "type": 10,
+                  "name": "SpecialCardPackDetails"
+                }
+              },
+              {
+                "itemType": 6,
+                "amount": 1
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          },
+          "PremiumCurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 1,
+              "source": 2,
+              "name": "GoldChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 4,
+                  "type": 10,
+                  "name": "LegendaryCardPackDetails"
+                }
+              },
+              {
+                "itemType": 6,
+                "amount": 1
+              },
+              {
+                "itemType": 1,
+                "itemConsumeType": 1,
+                "amount": 7200
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ],
+            "UnavailableItems": []
+          }
+        }
+      ],
+      "SuperPassExtraTokenAmount": 50,
+      "SuperPassTokenMultiplier": 2,
+      "Id": "seasonal-pass-config-remote-default-pass-default",
+      "Version": {
+        "android": {
+          "min": "1.3.6",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.3.6",
+          "max": "5"
+        }
+      },
+      "Period": {
+        "periodType": 2,
+        "startDate": {
+          "dateTimeKind": 1,
+          "customRepeatProperties": {
+            "milestone": {}
+          },
+          "day": 1,
+          "hours": 8
+        },
+        "duration": -1
+      },
+      "RequiredTimeToStart": 3600,
+      "MinActivationLevel": 33,
+      "name": "seasonal-pass-config-remote-default-pass-default"
+    }
+  ],
+  "name": "seasonal-pass-calendar-default-monthly"
+}

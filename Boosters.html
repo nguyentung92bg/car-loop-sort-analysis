@@ -1,0 +1,133 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Boosters · Car Loop Sort</title><link rel="stylesheet" href="report.css"></head><body><nav><img class="appicon" src="Images/icon.png" alt="Car Sort"><b>Car Loop Sort</b><small>APK 1.4.2 · Runtime 1.4.3</small><a class="" href="index.html">Tổng quan</a><a class="" href="Home.html">Home</a><a class="" href="IAP.html">Shop ở Home</a><a class="" href="Team.html">Team</a><a class="" href="Collection.html">Collection</a><a class="" href="Leaderboard.html">Leaderboard</a><a class="" href="Levels.html">Chi tiết level</a><a class="" href="Items.html">Vật thể & cơ chế</a><a class="active" href="Boosters.html">Boosters</a><a class="" href="Economy.html">Kinh tế</a><a class="" href="Ads.html">Quảng cáo</a><a class="" href="Events.html">Events</a><a class="" href="Daily.html">Daily & lịch</a><a class="" href="Analytics.html">Analytics</a><a class="" href="Progression.html">Khu vực & tiến trình</a></nav><main><header><div class="eyebrow">Phân tích từ APK · 03/12/2026</div><h1>Boosters</h1><p>com.duykanbakay.carconveyortransfer · Unity 2022.3.62f2 · ARM64 / IL2CPP</p></header><div class="gallery report-curated-gallery"><figure><img loading="lazy" src="Images/Items/2.png" alt="Shuffle"><figcaption>Shuffle</figcaption></figure><figure><img loading="lazy" src="Images/Items/3.png" alt="ExtraCapacity"><figcaption>ExtraCapacity</figcaption></figure><figure><img loading="lazy" src="Images/Items/4.png" alt="Undo"><figcaption>Undo</figcaption></figure><figure><img loading="lazy" src="Images/Items/5.png" alt="ExtraHolder"><figcaption>ExtraHolder</figcaption></figure><figure><img loading="lazy" src="Images/Items/6.png" alt="RemoveColor"><figcaption>RemoveColor</figcaption></figure></div><aside>unlockLevel được trình bày đúng giá trị trong cấu hình. Chưa quy đổi sang số màn hiển thị tại thời điểm popup tutorial, vì flow mở khóa có kiểm tra runtime riêng.</aside><div class="tablewrap"><table><thead><tr><th>Booster</th><th>Cách xử lý</th><th>Bằng chứng</th></tr></thead><tbody><tr><td><img class="report-inline-icon" src="Images/Items/4.png" alt="Undo" loading="lazy">Undo</td><td>Khôi phục lượt dispatch gần nhất qua SplineElementsManager; có kiểm tra IsAvailable và callback xác nhận.</td><td><a href="Evidence/Classes/311.cs">_Project.Scripts.Gameplay.Boosters.InGameBoosters.Undo.Undo</a> · <a href="Evidence/Native/02a20d14__GameCore_Scripts_Level_ScriptableObjects_SplineElementsManager__IsUndoBoosterAvailable_2920d14.c">IsUndoBoosterAvailable @ 02a20d14</a></td></tr><tr><td><img class="report-inline-icon" src="Images/Items/2.png" alt="Shuffle" loading="lazy">Shuffle</td><td>Chọn bãi hợp lệ, chia LineGroup, giữ pinned line; thử sắp theo ưu tiên rồi mới có nhánh random. Không phải xáo trộn toàn bàn ngẫu nhiên.</td><td><a href="Evidence/Classes/320.cs">_Project.Scripts.Gameplay.Boosters.InGameBoosters.Shuffle.Shuffle</a></td></tr><tr><td><img class="report-inline-icon" src="Images/Items/3.png" alt="ExtraCapacity" loading="lazy">ExtraCapacity</td><td>Local effectValue=2: tăng sức chứa thêm 2 xe, qua TryApplyExtraCapacity. Remote có thể thay Info.</td><td><a href="Evidence/Assets/3f0d0f23d825a42a383af9dc4a56aa2d_1.json">Info asset</a> · <a href="Evidence/Native/02c5bf68__Project_Scripts_Gameplay_Boosters_InGameBoosters_ExtraCapacity_ExtraCapacity__Use_2b5bf68.c">Use @ 02c5bf68</a></td></tr><tr><td><img class="report-inline-icon" src="Images/Items/5.png" alt="ExtraHolder" loading="lazy">ExtraHolder</td><td>Mở bãi phụ tiếp theo qua ExpandNextExtraHolder; phụ thuộc slot runtime.</td><td><a href="Evidence/Classes/337.cs">_Project.Scripts.Gameplay.Boosters.InGameBoosters.ExtraHolder.ExtraHolder</a></td></tr><tr><td><img class="report-inline-icon" src="Images/Items/6.png" alt="RemoveColor" loading="lazy">RemoveColor</td><td>Tạo TargetGroups theo VehicleID; loại các nhóm bị chặn, chấm điểm theo state và chọn nhóm để xóa. Có nhánh reveal Hidden/Surprise và xử lý unlocker/sticky.</td><td><a href="Evidence/Classes/333.cs">_Project.Scripts.Gameplay.Boosters.InGameBoosters.RemoveColor.RemoveColor</a></td></tr></tbody></table></div><h2>Số lượng ban đầu / mốc cấu hình</h2><div class="tablewrap"><table><thead><tr><th>Item</th><th>Ban đầu</th><th>Giới hạn</th><th>unlockLevel raw</th></tr></thead><tbody><tr><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">Coin</td><td>480</td><td>100000</td><td>0</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/1.png" alt="Life" loading="lazy">Life</td><td>5</td><td>5</td><td>0</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/2.png" alt="Shuffle" loading="lazy">Shuffle</td><td>2</td><td>10000</td><td>12</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/3.png" alt="ExtraCapacity" loading="lazy">ExtraCapacity</td><td>2</td><td>10000</td><td>15</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/4.png" alt="Undo" loading="lazy">Undo</td><td>2</td><td>10000</td><td>9</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/5.png" alt="ExtraHolder" loading="lazy">ExtraHolder</td><td>3</td><td>10000</td><td>-1</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/6.png" alt="RemoveColor" loading="lazy">RemoveColor</td><td>2</td><td>10000</td><td>18</td></tr><tr><td>GrandLeagueToken</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div><h2>Giá đổi bằng coin trong local asset</h2><div class="tablewrap"><table><thead><tr><th>Exchange</th><th>Nhận</th><th>Trả</th><th>Nguồn</th></tr></thead><tbody><tr><td>UndoExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/4.png" alt="Undo" loading="lazy">3 × Undo</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">900 × Coin</td><td><a href="Evidence/Assets/0e3093d9ab8674253ad6eac0e6117f4b_1.json">Local asset</a></td></tr><tr><td>ShuffleExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/2.png" alt="Shuffle" loading="lazy">3 × Shuffle</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">1200 × Coin</td><td><a href="Evidence/Assets/1fe3da5370d884021b1c175fd6ef39e5_1.json">Local asset</a></td></tr><tr><td>ExtraCapacityExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/3.png" alt="ExtraCapacity" loading="lazy">2 × ExtraCapacity</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">1400 × Coin</td><td><a href="Evidence/Assets/6f8a55712f56a4d099bd759cbafd64e3_1.json">Local asset</a></td></tr><tr><td>ExtraLifeExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/1.png" alt="Life" loading="lazy">5 × Life</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">900 × Coin</td><td><a href="Evidence/Assets/a7954ed60fd1047f19113c1f3ce0e599_1.json">Local asset</a></td></tr><tr><td>ExtraHolderExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/5.png" alt="ExtraHolder" loading="lazy">3 × ExtraHolder</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">120 × Coin</td><td><a href="Evidence/Assets/bdd4e3288df55446f836c97eec18c257_1.json">Local asset</a></td></tr><tr><td>RemoveColorExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/6.png" alt="RemoveColor" loading="lazy">1 × RemoveColor</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">1200 × Coin</td><td><a href="Evidence/Assets/c4047d824b96e4230ab751a8bc3a4a4a_1.json">Local asset</a></td></tr></tbody></table></div><details><summary>UndoInfo</summary><a href="Evidence/Assets/53c8b7e3643724bba8c1f2431894da1a_1.json">JSON asset</a><pre>{
+  &quot;itemType&quot;: 4,
+  &quot;itemName&quot;: &quot;Undo&quot;,
+  &quot;description&quot;: &quot;Undo your last move&quot;,
+  &quot;exchangePanelDescription&quot;: &quot;Get extra Undo!&quot;,
+  &quot;tooltipText&quot;: &quot;Undo your last move&quot;,
+  &quot;priority&quot;: 2,
+  &quot;fallbacks&quot;: [],
+  &quot;animationObjectType&quot;: 1051,
+  &quot;effectValue&quot;: 1000,
+  &quot;&lt;Icons&gt;k__BackingField&quot;: [
+    {
+      &quot;iconType&quot;: 0,
+      &quot;itemConsumeType&quot;: 0,
+      &quot;icon&quot;: {
+        &quot;m_FileID&quot;: 2,
+        &quot;m_PathID&quot;: 1
+      }
+    },
+    {
+      &quot;iconType&quot;: 0,
+      &quot;itemConsumeType&quot;: 1,
+      &quot;icon&quot;: {
+        &quot;m_FileID&quot;: 2,
+        &quot;m_PathID&quot;: 1
+      }
+    }
+  ]
+}</pre></details><details><summary>ShuffleInfo</summary><a href="Evidence/Assets/ed61bd875b7654edcafd774c7c29059e_1.json">JSON asset</a><pre>{
+  &quot;itemType&quot;: 2,
+  &quot;itemName&quot;: &quot;Shuffle&quot;,
+  &quot;description&quot;: &quot;Shuffle a parking lot&quot;,
+  &quot;exchangePanelDescription&quot;: &quot;Get extra Shuffle!&quot;,
+  &quot;tooltipText&quot;: &quot;Shuffle a parking lot&quot;,
+  &quot;priority&quot;: 2,
+  &quot;fallbacks&quot;: [],
+  &quot;animationObjectType&quot;: 1050,
+  &quot;effectValue&quot;: 1000,
+  &quot;&lt;Icons&gt;k__BackingField&quot;: [
+    {
+      &quot;iconType&quot;: 0,
+      &quot;itemConsumeType&quot;: 0,
+      &quot;icon&quot;: {
+        &quot;m_FileID&quot;: 2,
+        &quot;m_PathID&quot;: 1
+      }
+    },
+    {
+      &quot;iconType&quot;: 0,
+      &quot;itemConsumeType&quot;: 1,
+      &quot;icon&quot;: {
+        &quot;m_FileID&quot;: 2,
+        &quot;m_PathID&quot;: 1
+      }
+    }
+  ]
+}</pre></details><details><summary>ExtraCapacityInfo</summary><a href="Evidence/Assets/3f0d0f23d825a42a383af9dc4a56aa2d_1.json">JSON asset</a><pre>{
+  &quot;itemType&quot;: 3,
+  &quot;itemName&quot;: &quot;Extra Capacity&quot;,
+  &quot;description&quot;: &quot;Increase road capacity by 2 cars&quot;,
+  &quot;exchangePanelDescription&quot;: &quot;Get extra Extra Capacity booster!&quot;,
+  &quot;tooltipText&quot;: &quot;Increase road capacity by 2 cars&quot;,
+  &quot;priority&quot;: 3,
+  &quot;fallbacks&quot;: [],
+  &quot;animationObjectType&quot;: 0,
+  &quot;effectValue&quot;: 2,
+  &quot;&lt;Icons&gt;k__BackingField&quot;: [
+    {
+      &quot;iconType&quot;: 0,
+      &quot;itemConsumeType&quot;: 0,
+      &quot;icon&quot;: {
+        &quot;m_FileID&quot;: 2,
+        &quot;m_PathID&quot;: 1
+      }
+    },
+    {
+      &quot;iconType&quot;: 0,
+      &quot;itemConsumeType&quot;: 1,
+      &quot;icon&quot;: {
+        &quot;m_FileID&quot;: 2,
+        &quot;m_PathID&quot;: 1
+      }
+    }
+  ]
+}</pre></details><details><summary>ExtraHolderInfo</summary><a href="Evidence/Assets/d80114c0eff294c389a504e6b239b96c_1.json">JSON asset</a><pre>{
+  &quot;itemType&quot;: 5,
+  &quot;itemName&quot;: &quot;Extra Holder&quot;,
+  &quot;description&quot;: &quot;Extra Holder  Cars!&quot;,
+  &quot;exchangePanelDescription&quot;: &quot;Get extra Holder!&quot;,
+  &quot;tooltipText&quot;: &quot;Extra Holder Cars!&quot;,
+  &quot;priority&quot;: 2,
+  &quot;fallbacks&quot;: [],
+  &quot;animationObjectType&quot;: 1052,
+  &quot;effectValue&quot;: 1000,
+  &quot;&lt;Icons&gt;k__BackingField&quot;: [
+    {
+      &quot;iconType&quot;: 0,
+      &quot;itemConsumeType&quot;: 0,
+      &quot;icon&quot;: {
+        &quot;m_FileID&quot;: 0,
+        &quot;m_PathID&quot;: 0
+      }
+    }
+  ]
+}</pre></details><details><summary>RemoveColorInfo</summary><a href="Evidence/Assets/d0491ac0058104557b416cd07da30c48_1.json">JSON asset</a><pre>{
+  &quot;itemType&quot;: 6,
+  &quot;itemName&quot;: &quot;Remove Color&quot;,
+  &quot;description&quot;: &quot;Remove all cars of one color from the level&quot;,
+  &quot;exchangePanelDescription&quot;: &quot;Get extra Remove Color!&quot;,
+  &quot;tooltipText&quot;: &quot;Remove all cars of one color from the level&quot;,
+  &quot;priority&quot;: 2,
+  &quot;fallbacks&quot;: [],
+  &quot;animationObjectType&quot;: 1053,
+  &quot;effectValue&quot;: 1000,
+  &quot;&lt;Icons&gt;k__BackingField&quot;: [
+    {
+      &quot;iconType&quot;: 0,
+      &quot;itemConsumeType&quot;: 0,
+      &quot;icon&quot;: {
+        &quot;m_FileID&quot;: 2,
+        &quot;m_PathID&quot;: 1
+      }
+    },
+    {
+      &quot;iconType&quot;: 0,
+      &quot;itemConsumeType&quot;: 1,
+      &quot;icon&quot;: {
+        &quot;m_FileID&quot;: 2,
+        &quot;m_PathID&quot;: 1
+      }
+    }
+  ]
+}</pre></details><footer>Dữ liệu nền từ APK 1.4.2; snapshot runtime 1.4.3 được đánh dấu trong từng mục. Giá trị local, mặc định code và dữ liệu đã nhận được ghi riêng. Báo cáo hoạt động offline; liên kết bằng chứng mở file trong cùng thư mục.</footer></main></body></html>

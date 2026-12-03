@@ -1,0 +1,18 @@
+/* IL2CPP: _GameCore.Modules.UserProfile.Scripts.Badge.BadgePoolObject$$set_Type
+void _GameCore_Modules_UserProfile_Scripts_Badge_BadgePoolObject__set_Type (_GameCore_Modules_UserProfile_Scripts_Badge_BadgePoolObject_o* __this, int32_t value, const MethodInfo* method);
+Native pseudo-C; inferred types require review. */
+
+
+/* IL2CPP: _GameCore.Modules.UserProfile.Scripts.Badge.BadgePoolObject$$set_Type
+   void _GameCore_Modules_UserProfile_Scripts_Badge_BadgePoolObject__set_Type
+   (_GameCore_Modules_UserProfile_Scripts_Badge_BadgePoolObject_o* __this, int32_t value, const
+   MethodInfo* method); */
+
+void _GameCore_Modules_UserProfile_Scripts_Badge_BadgePoolObject__set_Type_29a43f0
+               (long param_1,undefined4 param_2)
+
+{
+  *(undefined4 *)(param_1 + 0x20) = param_2;
+  return;
+}
+

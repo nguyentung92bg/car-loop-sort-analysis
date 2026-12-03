@@ -1,0 +1,150 @@
+{
+  "updateDate": "2026-01-22T15:21:27.049854Z",
+  "isChangeCapacity": true,
+  "capacity": 16,
+  "capacityTextPosition": {
+    "x": 8.5,
+    "y": 22.0
+  },
+  "gridSizeX": 19,
+  "gridSizeY": 19,
+  "IsCloseConveyor": true,
+  "gridData": [
+    {
+      "state": 1,
+      "pathIndex": 10
+    },
+    {
+      "x": 4,
+      "state": 1,
+      "pathIndex": 9
+    },
+    {
+      "x": 12,
+      "state": 1,
+      "pathIndex": 8
+    },
+    {
+      "x": 16,
+      "state": 1,
+      "pathIndex": 7
+    },
+    {
+      "y": 4,
+      "state": 1,
+      "pathIndex": 11
+    },
+    {
+      "x": 16,
+      "y": 4,
+      "state": 1,
+      "pathIndex": 6
+    },
+    {
+      "y": 14,
+      "state": 1,
+      "pathIndex": 12
+    },
+    {
+      "x": 16,
+      "y": 14,
+      "state": 1,
+      "pathIndex": 5
+    },
+    {
+      "y": 18,
+      "state": 1,
+      "pathIndex": 1
+    },
+    {
+      "x": 4,
+      "y": 18,
+      "state": 1,
+      "pathIndex": 2
+    },
+    {
+      "x": 12,
+      "y": 18,
+      "state": 1,
+      "pathIndex": 3
+    },
+    {
+      "x": 16,
+      "y": 18,
+      "state": 1,
+      "pathIndex": 4
+    }
+  ],
+  "holderDataList": [
+    {
+      "x": 5.5,
+      "y": 9.0,
+      "width": 2,
+      "height": 4,
+      "direction": 3,
+      "directionValue": 180.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 10
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 10
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 10
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 10
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 10
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 10
+          },
+          "States": []
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 11.5,
+      "y": 9.0,
+      "width": 2,
+      "height": 4,
+      "direction": 3,
+      "directionValue": 180.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 10
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 10
+          },
+          "States": []
+        }
+      ],
+      "states": []
+    }
+  ]
+}

@@ -1,0 +1,1020 @@
+{
+  "errors": [],
+  "typesCovered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "scenarios": 23,
+  "checks": [
+    {
+      "id": "6",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "source": "JSON capacity",
+        "position": {
+          "x": 0.5,
+          "y": -1
+        },
+        "mode": "initial"
+      },
+      "expected": {},
+      "actual": {},
+      "representations": []
+    },
+    {
+      "id": "6",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "mode": "initial"
+      },
+      "expected": {},
+      "actual": {},
+      "representations": []
+    },
+    {
+      "id": "7",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 24,
+        "source": "JSON capacity",
+        "position": {
+          "x": 9,
+          "y": 40
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "1": 12
+      },
+      "actual": {
+        "1": 12
+      },
+      "representations": [
+        "annotation"
+      ]
+    },
+    {
+      "id": "7",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 24,
+        "mode": "initial"
+      },
+      "expected": {
+        "1": 12
+      },
+      "actual": {
+        "1": 12
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "20",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "source": "JSON capacity",
+        "position": {
+          "x": 10,
+          "y": 3.5
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "3": 3
+      },
+      "actual": {
+        "3": 3
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "20",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "mode": "initial"
+      },
+      "expected": {
+        "3": 3
+      },
+      "actual": {
+        "3": 3
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "41",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "source": "JSON capacity",
+        "position": {
+          "x": 10,
+          "y": 24
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "2": 3
+      },
+      "actual": {
+        "2": 3
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "41",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "mode": "initial"
+      },
+      "expected": {
+        "2": 3
+      },
+      "actual": {
+        "2": 3
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "61",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 14,
+        "source": "JSON capacity",
+        "position": {
+          "x": 9.5,
+          "y": 9.5
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "4": 2
+      },
+      "actual": {
+        "4": 2
+      },
+      "representations": [
+        "original-holder-materials"
+      ]
+    },
+    {
+      "id": "61",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 14,
+        "mode": "initial"
+      },
+      "expected": {
+        "4": 2
+      },
+      "actual": {
+        "4": 2
+      },
+      "representations": [
+        "svg-colored-park"
+      ]
+    },
+    {
+      "id": "131",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "source": "JSON capacity",
+        "position": {
+          "x": 10,
+          "y": 15
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "5": 2,
+        "6": 2
+      },
+      "actual": {
+        "5": 2,
+        "6": 2
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "131",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "mode": "initial"
+      },
+      "expected": {
+        "5": 2,
+        "6": 2
+      },
+      "actual": {
+        "5": 2,
+        "6": 2
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "161",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "source": "JSON capacity",
+        "position": {
+          "x": 14,
+          "y": 40
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "7": 8
+      },
+      "actual": {
+        "7": 8
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "161",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "mode": "initial"
+      },
+      "expected": {
+        "7": 8
+      },
+      "actual": {
+        "7": 8
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "251",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "source": "JSON capacity",
+        "position": {
+          "x": 14,
+          "y": 21
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "8": 8
+      },
+      "actual": {
+        "8": 8
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "251",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "mode": "initial"
+      },
+      "expected": {
+        "8": 8
+      },
+      "actual": {
+        "8": 8
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "301",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "source": "JSON capacity",
+        "position": {
+          "x": 18.5,
+          "y": 18
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "9": 6
+      },
+      "actual": {
+        "9": 6
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "301",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "mode": "initial"
+      },
+      "expected": {
+        "9": 6
+      },
+      "actual": {
+        "9": 6
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "401",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "source": "JSON capacity",
+        "position": {
+          "x": 13.5,
+          "y": 23.5
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "10": 24
+      },
+      "actual": {
+        "10": 24
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "401",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "mode": "initial"
+      },
+      "expected": {
+        "10": 24
+      },
+      "actual": {
+        "10": 24
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "451",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 20,
+        "source": "JSON capacity",
+        "position": {
+          "x": 11,
+          "y": 3.87
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "11": 26
+      },
+      "actual": {
+        "11": 26
+      },
+      "representations": [
+        "original-sticky-parts"
+      ]
+    },
+    {
+      "id": "451",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 20,
+        "mode": "initial"
+      },
+      "expected": {
+        "11": 26
+      },
+      "actual": {
+        "11": 26
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "501",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 18,
+        "source": "JSON capacity",
+        "position": {
+          "x": 7.5,
+          "y": 20
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "12": 3
+      },
+      "actual": {
+        "12": 3
+      },
+      "representations": [
+        "original-prefab+label",
+        "channel-range+label"
+      ]
+    },
+    {
+      "id": "501",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 18,
+        "mode": "initial"
+      },
+      "expected": {
+        "12": 3
+      },
+      "actual": {
+        "12": 3
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "551",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "source": "JSON capacity",
+        "position": {
+          "x": 16,
+          "y": 19
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "13": 16
+      },
+      "actual": {
+        "13": 16
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "551",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 16,
+        "mode": "initial"
+      },
+      "expected": {
+        "13": 16
+      },
+      "actual": {
+        "13": 16
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "651",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "source": "JSON capacity",
+        "position": {
+          "x": 13,
+          "y": 8
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "14": 4,
+        "15": 8
+      },
+      "actual": {
+        "14": 4,
+        "15": 8
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "651",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "mode": "initial"
+      },
+      "expected": {
+        "14": 4,
+        "15": 8
+      },
+      "actual": {
+        "14": 4,
+        "15": 8
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "701",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "source": "JSON capacity",
+        "position": {
+          "x": 13.5,
+          "y": 21
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "16": 2,
+        "17": 2
+      },
+      "actual": {
+        "16": 2,
+        "17": 2
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "701",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "mode": "initial"
+      },
+      "expected": {
+        "16": 2,
+        "17": 2
+      },
+      "actual": {
+        "16": 2,
+        "17": 2
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "751",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 18,
+        "source": "JSON capacity",
+        "position": {
+          "x": 12,
+          "y": 6.5
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "18": 8
+      },
+      "actual": {
+        "18": 8
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "751",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 18,
+        "mode": "initial"
+      },
+      "expected": {
+        "18": 8
+      },
+      "actual": {
+        "18": 8
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "801",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 18,
+        "source": "JSON capacity",
+        "position": {
+          "x": 10,
+          "y": 24
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "19": 20
+      },
+      "actual": {
+        "19": 20
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "801",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 18,
+        "mode": "initial"
+      },
+      "expected": {
+        "19": 20
+      },
+      "actual": {
+        "19": 20
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "851",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "source": "JSON capacity",
+        "position": {
+          "x": 27.5,
+          "y": 22.5
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "20": 2,
+        "21": 2
+      },
+      "actual": {
+        "20": 2,
+        "21": 2
+      },
+      "representations": [
+        "annotation",
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "851",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "mode": "initial"
+      },
+      "expected": {
+        "20": 2,
+        "21": 2
+      },
+      "actual": {
+        "20": 2,
+        "21": 2
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "901",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "source": "JSON capacity",
+        "position": {
+          "x": 12.5,
+          "y": 38
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "22": 8
+      },
+      "actual": {
+        "22": 8
+      },
+      "representations": [
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "901",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "mode": "initial"
+      },
+      "expected": {
+        "22": 8
+      },
+      "actual": {
+        "22": 8
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "951",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 24,
+        "source": "JSON capacity",
+        "position": {
+          "x": 13,
+          "y": 8.5
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "23": 2,
+        "24": 16
+      },
+      "actual": {
+        "23": 2,
+        "24": 16
+      },
+      "representations": [
+        "annotation",
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "951",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 24,
+        "mode": "initial"
+      },
+      "expected": {
+        "23": 2,
+        "24": 16
+      },
+      "actual": {
+        "23": 2,
+        "24": 16
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "1001",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 18,
+        "source": "JSON capacity",
+        "position": {
+          "x": 13.5,
+          "y": 35
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "25": 4
+      },
+      "actual": {
+        "25": 4
+      },
+      "representations": [
+        "annotation",
+        "channel-range+label"
+      ]
+    },
+    {
+      "id": "1001",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 18,
+        "mode": "initial"
+      },
+      "expected": {
+        "25": 4
+      },
+      "actual": {
+        "25": 4
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "1051",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "source": "JSON capacity",
+        "position": {
+          "x": 5,
+          "y": 23.37
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "26": 2,
+        "27": 2
+      },
+      "actual": {
+        "26": 2,
+        "27": 2
+      },
+      "representations": [
+        "annotation"
+      ]
+    },
+    {
+      "id": "1051",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 22,
+        "mode": "initial"
+      },
+      "expected": {
+        "26": 2,
+        "27": 2
+      },
+      "actual": {
+        "26": 2,
+        "27": 2
+      },
+      "representations": [
+        "svg-label"
+      ]
+    },
+    {
+      "id": "1100",
+      "view": "3d",
+      "capacity": {
+        "used": 0,
+        "total": 14,
+        "source": "JSON capacity",
+        "position": {
+          "x": 32.5,
+          "y": 30
+        },
+        "mode": "initial"
+      },
+      "expected": {
+        "1": 48,
+        "5": 2,
+        "6": 2,
+        "16": 2,
+        "17": 1,
+        "23": 3,
+        "24": 24
+      },
+      "actual": {
+        "1": 48,
+        "5": 2,
+        "6": 2,
+        "16": 2,
+        "17": 1,
+        "23": 3,
+        "24": 24
+      },
+      "representations": [
+        "annotation",
+        "original-prefab+label"
+      ]
+    },
+    {
+      "id": "1100",
+      "view": "svg",
+      "capacity": {
+        "used": 0,
+        "total": 14,
+        "mode": "initial"
+      },
+      "expected": {
+        "1": 48,
+        "5": 2,
+        "6": 2,
+        "16": 2,
+        "17": 1,
+        "23": 3,
+        "24": 24
+      },
+      "actual": {
+        "1": 48,
+        "5": 2,
+        "6": 2,
+        "16": 2,
+        "17": 1,
+        "23": 3,
+        "24": 24
+      },
+      "representations": [
+        "svg-label"
+      ]
+    }
+  ],
+  "mobileOverflow": false
+}

@@ -1,0 +1,35 @@
+{
+  "bannerAds": {
+    "ads": []
+  },
+  "interstitialAds": {
+    "ads": [
+      {
+        "placementType": 2,
+        "levelFrequency": 1,
+        "delayBetweenPlacements": 60,
+        "delayBeforeFirstPlacementInSession": 60,
+        "minActivationLevel": 16,
+        "delayBeforeFirstPlacementInLifeTime": 86400
+      }
+    ],
+    "active": true
+  },
+  "rewardedAds": {
+    "rewardedAdToGetExtraCoins": {
+      "rewardAmount": 2,
+      "limitInSession": -1,
+      "limitInDay": -1,
+      "limitInLevel": -1,
+      "minActivationLevel": 15
+    },
+    "rewardedAdToGetExtraLives": {
+      "rewardAmount": 1,
+      "limitInSession": -1,
+      "limitInDay": -1,
+      "limitInLevel": -1
+    },
+    "active": true
+  },
+  "name": "AdsRemoteConfig"
+}

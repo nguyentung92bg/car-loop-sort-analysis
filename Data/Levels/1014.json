@@ -1,0 +1,1420 @@
+{
+  "updateDate": "2026-11-11T10:56:37.05485Z",
+  "rank": 1,
+  "capacity": 16,
+  "capacityTextPosition": {
+    "x": 26.92,
+    "y": 56.13
+  },
+  "gridSizeX": 45,
+  "gridSizeY": 51,
+  "gridData": [
+    {
+      "x": 5,
+      "state": 1,
+      "pathIndex": 18
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "state": 1,
+      "pathIndex": 17
+    },
+    {
+      "x": 5,
+      "y": 11,
+      "state": 1,
+      "pathIndex": 16
+    },
+    {
+      "x": 5,
+      "y": 15,
+      "state": 1,
+      "pathIndex": 15
+    },
+    {
+      "x": 9,
+      "y": 15,
+      "state": 1,
+      "pathIndex": 14
+    },
+    {
+      "x": 26,
+      "y": 15,
+      "state": 1,
+      "pathIndex": 13
+    },
+    {
+      "x": 30,
+      "y": 15,
+      "state": 1,
+      "pathIndex": 12
+    },
+    {
+      "x": 30,
+      "y": 19,
+      "state": 1,
+      "pathIndex": 11
+    },
+    {
+      "x": 30,
+      "y": 31,
+      "state": 1,
+      "pathIndex": 10
+    },
+    {
+      "x": 5,
+      "y": 35,
+      "state": 1,
+      "pathIndex": 6
+    },
+    {
+      "x": 9,
+      "y": 35,
+      "state": 1,
+      "pathIndex": 7
+    },
+    {
+      "x": 26,
+      "y": 35,
+      "state": 1,
+      "pathIndex": 8
+    },
+    {
+      "x": 30,
+      "y": 35,
+      "state": 1,
+      "pathIndex": 9
+    },
+    {
+      "x": 5,
+      "y": 39,
+      "state": 1,
+      "pathIndex": 5
+    },
+    {
+      "x": 5,
+      "y": 46,
+      "state": 1,
+      "pathIndex": 4
+    },
+    {
+      "x": 5,
+      "y": 50,
+      "state": 1,
+      "pathIndex": 3
+    },
+    {
+      "x": 9,
+      "y": 50,
+      "state": 1,
+      "pathIndex": 2
+    },
+    {
+      "x": 22,
+      "y": 50,
+      "state": 1,
+      "pathIndex": 1
+    }
+  ],
+  "holderDataList": [
+    {
+      "x": 7.5,
+      "y": 24.0,
+      "width": 2,
+      "height": 4,
+      "direction": 3,
+      "directionValue": 180.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 7
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 7
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 3
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 3
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 1
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 1
+          }
+        },
+        {
+          "ID": {
+            "Color": 17
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 1
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 17
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 1
+            }
+          ]
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 22.0,
+      "y": 25.5,
+      "width": 2,
+      "height": 4,
+      "direction": 1,
+      "directionValue": 90.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 14
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 14
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 8
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 8
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 9
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 9
+          }
+        },
+        {
+          "ID": {
+            "Color": 17
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 3
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 17
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 3
+            }
+          ]
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 19.0,
+      "y": 59.0,
+      "width": 2,
+      "height": 4,
+      "direction": 3,
+      "directionValue": 180.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 3
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 3
+          }
+        },
+        {
+          "ID": {
+            "Color": 13
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 13
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 17
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 17
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 5
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 5
+          },
+          "States": []
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 22.0,
+      "y": 19.5,
+      "width": 2,
+      "height": 4,
+      "direction": 1,
+      "directionValue": 90.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "type": 1,
+            "Color": 1
+          },
+          "States": [
+            {
+              "type": 22,
+              "ID": {
+                "stateType": 22,
+                "idType": 1
+              },
+              "CarrierUnitVehicleID": {
+                "type": 1,
+                "CarrierColor": 15,
+                "Color": 1
+              },
+              "ChildCars": [
+                {
+                  "ID": {
+                    "Color": 1
+                  },
+                  "States": []
+                },
+                {
+                  "ID": {
+                    "Color": 5
+                  },
+                  "States": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": {
+            "type": 1,
+            "Color": 1
+          },
+          "States": [
+            {
+              "type": 22,
+              "ID": {
+                "stateType": 22,
+                "idType": 1
+              },
+              "CarrierUnitVehicleID": {
+                "type": 1,
+                "CarrierColor": 15,
+                "Color": 1
+              },
+              "ChildCars": [
+                {
+                  "ID": {
+                    "Color": 1
+                  }
+                },
+                {
+                  "ID": {
+                    "Color": 5
+                  }
+                }
+              ],
+              "UnitIndex": 1
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 8
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 3
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 8
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 3
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 12
+          },
+          "States": [
+            {
+              "type": 18,
+              "ID": {
+                "stateType": 18,
+                "idType": 1
+              },
+              "ColorType": 3,
+              "PairId": 1
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 12
+          },
+          "States": [
+            {
+              "type": 18,
+              "ID": {
+                "stateType": 18,
+                "idType": 1
+              },
+              "ColorType": 3,
+              "PairId": 1
+            }
+          ]
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 14.0,
+      "y": 40.0,
+      "width": 2,
+      "height": 4,
+      "directionValue": 270.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 18
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 18
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 13
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 13
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 8
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 8
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 17
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 17
+          }
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 7.5,
+      "y": 59.0,
+      "width": 2,
+      "height": 4,
+      "direction": 3,
+      "directionValue": 180.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 4
+          },
+          "States": [
+            {
+              "type": 18,
+              "ID": {
+                "stateType": 18,
+                "idType": 1
+              },
+              "ColorType": 1,
+              "PairId": 3
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 4
+          },
+          "States": [
+            {
+              "type": 18,
+              "ID": {
+                "stateType": 18,
+                "idType": 1
+              },
+              "ColorType": 1,
+              "PairId": 3
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 5
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 5
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 2
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 2
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 12
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 12
+          }
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 14.0,
+      "y": 10.5,
+      "width": 2,
+      "height": 4,
+      "directionValue": 270.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 3
+          },
+          "States": [
+            {
+              "type": 18,
+              "ID": {
+                "stateType": 18,
+                "idType": 1
+              },
+              "ColorType": 12,
+              "PairId": 1
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 3
+          },
+          "States": [
+            {
+              "type": 18,
+              "ID": {
+                "stateType": 18,
+                "idType": 1
+              },
+              "ColorType": 12,
+              "PairId": 1
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 14
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 14
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 4
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 4
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 18
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 18
+          }
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 27.0,
+      "y": 44.0,
+      "width": 2,
+      "height": 4,
+      "direction": 3,
+      "directionValue": 180.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 8
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 8
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 7
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 4
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 7
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 4
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 2
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 2
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 4
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 4
+          }
+        }
+      ]
+    },
+    {
+      "x": 14.0,
+      "y": 45.5,
+      "width": 2,
+      "height": 4,
+      "directionValue": 270.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 13
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 13
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 2
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 2
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 7
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 7
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 3
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 3
+          }
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 13.5,
+      "y": 59.0,
+      "width": 2,
+      "height": 4,
+      "direction": 3,
+      "directionValue": 180.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 12
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 12
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 2
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 2
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 13
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 13
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 1
+          },
+          "States": [
+            {
+              "type": 18,
+              "ID": {
+                "stateType": 18,
+                "idType": 1
+              },
+              "ColorType": 4,
+              "PairId": 3
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 1
+          },
+          "States": [
+            {
+              "type": 18,
+              "ID": {
+                "stateType": 18,
+                "idType": 1
+              },
+              "ColorType": 4,
+              "PairId": 3
+            }
+          ]
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 14.0,
+      "y": 5.0,
+      "width": 2,
+      "height": 4,
+      "directionValue": 270.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 14
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 14
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 7
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 7
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 4
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 4
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 9
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 9
+          }
+        }
+      ],
+      "states": []
+    },
+    {
+      "x": 13.0,
+      "y": 27.0,
+      "width": 2,
+      "height": 4,
+      "direction": 2,
+      "gameUnits": [
+        {
+          "ID": {
+            "Color": 1
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 1
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 18
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 2
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 18
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 2
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 9
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 9
+          },
+          "States": [
+            {
+              "type": 1,
+              "ID": {
+                "stateType": 1,
+                "idType": 1
+              }
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 14
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 14
+          }
+        }
+      ]
+    },
+    {
+      "x": 22.0,
+      "y": 31.0,
+      "width": 2,
+      "height": 4,
+      "direction": 1,
+      "directionValue": 90.0,
+      "gameUnits": [
+        {
+          "ID": {
+            "type": 1,
+            "Color": 1
+          },
+          "States": [
+            {
+              "type": 22,
+              "ID": {
+                "stateType": 22,
+                "idType": 1
+              },
+              "CarrierUnitVehicleID": {
+                "type": 1,
+                "CarrierColor": 15,
+                "Color": 1
+              },
+              "ChildCars": [
+                {
+                  "ID": {
+                    "Color": 12
+                  },
+                  "States": []
+                },
+                {
+                  "ID": {
+                    "Color": 18
+                  },
+                  "States": []
+                }
+              ],
+              "UnitIndex": 4
+            }
+          ]
+        },
+        {
+          "ID": {
+            "type": 1,
+            "Color": 1
+          },
+          "States": [
+            {
+              "type": 22,
+              "ID": {
+                "stateType": 22,
+                "idType": 1
+              },
+              "CarrierUnitVehicleID": {
+                "type": 1,
+                "CarrierColor": 15,
+                "Color": 1
+              },
+              "ChildCars": [
+                {
+                  "ID": {
+                    "Color": 12
+                  }
+                },
+                {
+                  "ID": {
+                    "Color": 18
+                  }
+                }
+              ],
+              "UnitIndex": 5
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 5
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 1
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 5
+          },
+          "States": [
+            {
+              "type": 7,
+              "ID": {
+                "stateType": 7,
+                "idType": 1
+              },
+              "Durability": 1
+            }
+          ]
+        },
+        {
+          "ID": {
+            "Color": 9
+          },
+          "States": []
+        },
+        {
+          "ID": {
+            "Color": 9
+          }
+        }
+      ]
+    },
+    {
+      "x": 23.0,
+      "y": 7.0,
+      "width": 2,
+      "height": 2,
+      "direction": 2,
+      "gameUnits": [],
+      "HolderType": 2
+    },
+    {
+      "slot": 1,
+      "x": 28.5,
+      "y": 7.0,
+      "width": 2,
+      "height": 2,
+      "direction": 2,
+      "gameUnits": [],
+      "HolderType": 2
+    }
+  ]
+}

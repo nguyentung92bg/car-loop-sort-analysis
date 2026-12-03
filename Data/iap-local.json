@@ -1,0 +1,1350 @@
+[
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8476,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "CoinRushProductInfo1",
+      "<Category>k__BackingField": 96,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinrush1",
+        "androidID": "com.carconveyortransfer.coinrush1.v1",
+        "iosID": "com.carconveyortransfer.coinrush1.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "containsNoAds": 0,
+      "fallbackPrice": 0.9900000095367432,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8477,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "CoinRushProductInfo2",
+      "<Category>k__BackingField": 96,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinrush2",
+        "androidID": "com.carconveyortransfer.coinrush2.v1",
+        "iosID": "com.carconveyortransfer.coinrush2.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "containsNoAds": 0,
+      "fallbackPrice": 2.990000009536743,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8478,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "CoinRushProductInfo3",
+      "<Category>k__BackingField": 96,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinrush3",
+        "androidID": "com.carconveyortransfer.coinrush3.v1",
+        "iosID": "com.carconveyortransfer.coinrush3.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "containsNoAds": 0,
+      "fallbackPrice": 4.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8479,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "CoinRushProductInfo4",
+      "<Category>k__BackingField": 96,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinrush4",
+        "androidID": "com.carconveyortransfer.coinrush4.v1",
+        "iosID": "com.carconveyortransfer.coinrush4.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "containsNoAds": 0,
+      "fallbackPrice": 9.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8480,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "CoinRushProductInfo5",
+      "<Category>k__BackingField": 96,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinrush5",
+        "androidID": "com.carconveyortransfer.coinrush5.v1",
+        "iosID": "com.carconveyortransfer.coinrush5.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "containsNoAds": 0,
+      "fallbackPrice": 14.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8481,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "CoinRushProductInfo6",
+      "<Category>k__BackingField": 96,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinrush6",
+        "androidID": "com.carconveyortransfer.coinrush6.v1",
+        "iosID": "com.carconveyortransfer.coinrush6.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "containsNoAds": 0,
+      "fallbackPrice": 19.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8482,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "CoinRushProductInfo7",
+      "<Category>k__BackingField": 96,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinrush7",
+        "androidID": "com.carconveyortransfer.coinrush7.v1",
+        "iosID": "com.carconveyortransfer.coinrush7.v1"
+      },
+      "version": {
+        "android": {
+          "min": "1.1.7",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.1.7",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": []
+      },
+      "items": [],
+      "containsNoAds": 0,
+      "fallbackPrice": 29.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8518,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "SeasonalPassPremiumMonthly",
+      "<Category>k__BackingField": 160,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "vippassmonthly",
+        "androidID": "com.carconveyortransfer.vippass.monthly.v1",
+        "iosID": "com.carconveyortransfer.vippass.monthly.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "VIP Pass"
+          }
+        ]
+      },
+      "items": [],
+      "containsNoAds": 0,
+      "fallbackPrice": 9.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8519,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "SeasonalPassPremiumWeekly",
+      "<Category>k__BackingField": 160,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "vippassweekly",
+        "androidID": "com.carconveyortransfer.vippass.weekly.v1",
+        "iosID": "com.carconveyortransfer.vippass.weekly.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "VIP Pass"
+          }
+        ]
+      },
+      "items": [],
+      "containsNoAds": 0,
+      "fallbackPrice": 4.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8542,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 12482248704
+      },
+      "m_Name": "IAPDefaultConfig",
+      "useSortingAlgorithmsForStore": 1,
+      "products": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 8543
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8544
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8545
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8547
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8548
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8549
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8550
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8551
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8552
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8546
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8553
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8554
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8518
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8519
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8476
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8477
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8478
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8479
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8480
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8481
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8482
+        }
+      ]
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8543,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "Bundle-1",
+      "<Category>k__BackingField": 2,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "bundle1",
+        "androidID": "com.carconveyortransfer.bundle1.v1",
+        "iosID": "com.carconveyortransfer.bundle1.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Mini Bundle"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 6000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 1,
+          "itemConsumeType": 1,
+          "amount": 3600,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 9.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8544,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "Bundle-2",
+      "<Category>k__BackingField": 2,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "bundle2",
+        "androidID": "com.carconveyortransfer.bundle2.v1",
+        "iosID": "com.carconveyortransfer.bundle2.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Large Bundle"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 10000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 1,
+          "itemConsumeType": 1,
+          "amount": 10800,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 2,
+          "itemConsumeType": 0,
+          "amount": 3,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 3,
+          "itemConsumeType": 0,
+          "amount": 3,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 4,
+          "itemConsumeType": 0,
+          "amount": 3,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 6,
+          "itemConsumeType": 0,
+          "amount": 3,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 19.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8545,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "Bundle-3",
+      "<Category>k__BackingField": 2,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "bundle3",
+        "androidID": "com.carconveyortransfer.bundle3.v1",
+        "iosID": "com.carconveyortransfer.bundle3.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Super Bundle"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 16000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 1,
+          "itemConsumeType": 1,
+          "amount": 21600,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 2,
+          "itemConsumeType": 0,
+          "amount": 6,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 3,
+          "itemConsumeType": 0,
+          "amount": 6,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 4,
+          "itemConsumeType": 0,
+          "amount": 6,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 6,
+          "itemConsumeType": 0,
+          "amount": 6,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 29.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8546,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "EndGameOfferBundle-1",
+      "<Category>k__BackingField": 2,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 2,
+      "definition": {
+        "universalID": "endgameoffer1",
+        "androidID": "com.carconveyortransfer.endgameoffer.v1",
+        "iosID": "com.carconveyortransfer.endgameoffer.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Special Offer"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 2400,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 2,
+          "itemConsumeType": 0,
+          "amount": 1,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 4,
+          "itemConsumeType": 0,
+          "amount": 1,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 3,
+          "itemConsumeType": 0,
+          "amount": 1,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 4.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 0
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8547,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "HardCurrency-1",
+      "<Category>k__BackingField": 1,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinpack1",
+        "androidID": "com.carconveyortransfer.coinpack1.v1",
+        "iosID": "com.carconveyortransfer.coinpack1.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 1000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 1.9900000095367432,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8548,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "HardCurrency-2",
+      "<Category>k__BackingField": 1,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinpack2",
+        "androidID": "com.carconveyortransfer.coinpack2.v1",
+        "iosID": "com.carconveyortransfer.coinpack2.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 5000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 7.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8549,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "HardCurrency-3",
+      "<Category>k__BackingField": 1,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinpack3",
+        "androidID": "com.carconveyortransfer.coinpack3.v1",
+        "iosID": "com.carconveyortransfer.coinpack3.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 10000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 14.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8550,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "HardCurrency-4",
+      "<Category>k__BackingField": 1,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinpack4",
+        "androidID": "com.carconveyortransfer.coinpack4.v1",
+        "iosID": "com.carconveyortransfer.coinpack4.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 25000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 29.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8551,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "HardCurrency-5",
+      "<Category>k__BackingField": 1,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinpack5",
+        "androidID": "com.carconveyortransfer.coinpack5.v1",
+        "iosID": "com.carconveyortransfer.coinpack5.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 50000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 54.9900016784668,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8552,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "HardCurrency-6",
+      "<Category>k__BackingField": 1,
+      "<Type>k__BackingField": 0,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "coinpack6",
+        "androidID": "com.carconveyortransfer.coinpack6.v1",
+        "iosID": "com.carconveyortransfer.coinpack6.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "Coin Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 100000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 0,
+      "fallbackPrice": 99.98999786376953,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": -1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8553,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "NoAds",
+      "<Category>k__BackingField": 4,
+      "<Type>k__BackingField": 1,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "No Ads",
+        "androidID": "com.carconveyortransfer.noads.v1",
+        "iosID": "com.carconveyortransfer.noads.v1"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "No Ads"
+          }
+        ]
+      },
+      "items": [],
+      "containsNoAds": 1,
+      "fallbackPrice": 7.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": 1,
+      "fetchOnStart": 1
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8554,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 19260243968
+      },
+      "m_Name": "NoAdsBundle",
+      "<Category>k__BackingField": 6,
+      "<Type>k__BackingField": 1,
+      "<Tag>k__BackingField": 0,
+      "definition": {
+        "universalID": "No Ads Bundle",
+        "androidID": "com.carconveyortransfer.noadsbundle1.v2",
+        "iosID": "com.carconveyortransfer.noadsbundle1.v2"
+      },
+      "version": {
+        "android": {
+          "min": "0",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "0",
+          "max": "5"
+        }
+      },
+      "localizedName": {
+        "phrases": [
+          {
+            "language": 0,
+            "value": "No Ads Pack"
+          }
+        ]
+      },
+      "items": [
+        {
+          "itemType": 2,
+          "itemConsumeType": 0,
+          "amount": 3,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 3,
+          "itemConsumeType": 0,
+          "amount": 3,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 4,
+          "itemConsumeType": 0,
+          "amount": 3,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 6,
+          "itemConsumeType": 0,
+          "amount": 3,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "itemType": 0,
+          "itemConsumeType": 0,
+          "amount": 2000,
+          "customDetails": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "containsNoAds": 1,
+      "fallbackPrice": 11.989999771118164,
+      "maxCoefficientLimitToPurchase": -1.0,
+      "purchaseCountLimit": 1,
+      "fetchOnStart": 1
+    }
+  }
+]

@@ -1,0 +1,3640 @@
+{
+  "codeVersion": "1.4.2",
+  "method": "ELF R_AARCH64_RELATIVE + IL2CPP stringliteral; Ghidra base +0x100000",
+  "methods": [
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRevenue",
+      "name": "LogRevenue",
+      "source": "Evidence/Native/02a2e038__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRevenue_292e038.c",
+      "annotated": "Evidence/AnnotatedNative/02a2e038__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRevenue_292e038.c",
+      "literals": {
+        "06073c10": "ad_unit_name",
+        "06073c18": "ad_format",
+        "06073c20": "AppLovin",
+        "06073c28": "value",
+        "06073c30": "ad_source",
+        "06073c38": "currency",
+        "06073c40": "USD",
+        "06073c48": "ad_impression",
+        "06073c50": "ad_platform"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogBannerAdImpression",
+      "name": "LogBannerAdImpression",
+      "source": "Evidence/Native/02a2e2fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBannerAdImpression_292e2fc.c",
+      "annotated": "Evidence/AnnotatedNative/02a2e2fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBannerAdImpression_292e2fc.c",
+      "literals": {
+        "06073c80": "position",
+        "06073c88": "displayedAdCountInLevel",
+        "06073c90": "displayedAdCount",
+        "06073c98": "BannerAdImpression"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$BannerAdNotFound",
+      "name": "BannerAdNotFound",
+      "source": "Evidence/Native/02a2e79c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__BannerAdNotFound_292e79c.c",
+      "annotated": "Evidence/AnnotatedNative/02a2e79c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__BannerAdNotFound_292e79c.c",
+      "literals": {
+        "06073cb0": "BannerAdNotFound"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogInterstitialAdImpression",
+      "name": "LogInterstitialAdImpression",
+      "source": "Evidence/Native/02a2e8e4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdImpression_292e8e4.c",
+      "annotated": "Evidence/AnnotatedNative/02a2e8e4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdImpression_292e8e4.c",
+      "literals": {
+        "06073c90": "displayedAdCount",
+        "06073cb8": "InterstitialAdImpression",
+        "06073cc0": "ecpm"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogInterstitialAdCompleted",
+      "name": "LogInterstitialAdCompleted",
+      "source": "Evidence/Native/02a2ebd8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdCompleted_292ebd8.c",
+      "annotated": "Evidence/AnnotatedNative/02a2ebd8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdCompleted_292ebd8.c",
+      "literals": {
+        "06073c90": "displayedAdCount",
+        "06073cc0": "ecpm",
+        "06073cc8": "InterstitialAdCompleted",
+        "06073cd0": "completedAdCount"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogInterstitialAdNotFound",
+      "name": "LogInterstitialAdNotFound",
+      "source": "Evidence/Native/02a2efb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdNotFound_292efb8.c",
+      "annotated": "Evidence/AnnotatedNative/02a2efb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdNotFound_292efb8.c",
+      "literals": {
+        "06073c90": "displayedAdCount",
+        "06073cd8": "InterstitialAdNotFound"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogInterstitialAdFound",
+      "name": "LogInterstitialAdFound",
+      "source": "Evidence/Native/02a2f1d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdFound_292f1d4.c",
+      "annotated": "Evidence/AnnotatedNative/02a2f1d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdFound_292f1d4.c",
+      "literals": {
+        "06073cc0": "ecpm",
+        "06073ce0": "isFirst",
+        "06073ce8": "dspName",
+        "06073cf0": "networkPlacement",
+        "06073cf8": "InterstitialAdFound",
+        "06073d00": "networkName",
+        "06073d08": "placement"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRewardedAdOffered",
+      "name": "LogRewardedAdOffered",
+      "source": "Evidence/Native/02a2f758__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdOffered_292f758.c",
+      "annotated": "Evidence/AnnotatedNative/02a2f758__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdOffered_292f758.c",
+      "literals": {}
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRewardedAdImpression",
+      "name": "LogRewardedAdImpression",
+      "source": "Evidence/Native/02a2f7fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdImpression_292f7fc.c",
+      "annotated": "Evidence/AnnotatedNative/02a2f7fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdImpression_292f7fc.c",
+      "literals": {
+        "06073cc0": "ecpm",
+        "06073d28": "displayedRewardedAdCountInSession",
+        "06073d30": "source",
+        "06073d38": "displayedRewardedAdCountAllTime",
+        "06073d40": "level_difficulty",
+        "06073d48": "rw_ad_tapped",
+        "06073d50": "rewardedAdType",
+        "06073d58": "RewardedAdImpression",
+        "06073d60": "displayedRewardedAdCountInDay"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$get_OriginalLevelID",
+      "name": "get_OriginalLevelID",
+      "source": "Evidence/Native/02a300c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_OriginalLevelID_29300c0.c",
+      "annotated": "Evidence/AnnotatedNative/02a300c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_OriginalLevelID_29300c0.c",
+      "literals": {
+        "0606ed18": "_",
+        "06073d68": "Unique",
+        "06073d70": "Level-"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$get_LevelType",
+      "name": "get_LevelType",
+      "source": "Evidence/Native/02a302f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_LevelType_29302f4.c",
+      "annotated": "Evidence/AnnotatedNative/02a302f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_LevelType_29302f4.c",
+      "literals": {
+        "06073d68": "Unique",
+        "06073d78": "EGT"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$get_LevelDifficulty",
+      "name": "get_LevelDifficulty",
+      "source": "Evidence/Native/02a30544__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_LevelDifficulty_2930544.c",
+      "annotated": "Evidence/AnnotatedNative/02a30544__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_LevelDifficulty_2930544.c",
+      "literals": {
+        "06073d88": "Tutorial"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$AppendInventoryParams",
+      "name": "AppendInventoryParams",
+      "source": "Evidence/Native/02a306dc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__AppendInventoryParams_29306dc.c",
+      "annotated": "Evidence/AnnotatedNative/02a306dc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__AppendInventoryParams_29306dc.c",
+      "literals": {
+        "06073d98": "coin",
+        "06073da0": "heart",
+        "06073da8": "infinite_heart"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRewardedAdCompleted",
+      "name": "LogRewardedAdCompleted",
+      "source": "Evidence/Native/02a30930__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdCompleted_2930930.c",
+      "annotated": "Evidence/AnnotatedNative/02a30930__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdCompleted_2930930.c",
+      "literals": {
+        "06073cc0": "ecpm",
+        "06073d28": "displayedRewardedAdCountInSession",
+        "06073d30": "source",
+        "06073d38": "displayedRewardedAdCountAllTime",
+        "06073d40": "level_difficulty",
+        "06073d50": "rewardedAdType",
+        "06073d60": "displayedRewardedAdCountInDay",
+        "06073db0": "rewardedAdLimitInSession",
+        "06073db8": "completedRewardedAdCountAllTime",
+        "06073dc0": "completedRewardedAdCountInSession",
+        "06073dc8": "rewardedAdReward",
+        "06073dd0": "RewardedAdCompleted",
+        "06073dd8": "remaining_daily_limit",
+        "06073de0": "rw_ad_completed",
+        "06073de8": "rewardedAdLimitInDay",
+        "06073df0": "completedRewardedAdCountInDay"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRewardedAdNotCompleted",
+      "name": "LogRewardedAdNotCompleted",
+      "source": "Evidence/Native/02a31ae4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotCompleted_2931ae4.c",
+      "annotated": "Evidence/AnnotatedNative/02a31ae4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotCompleted_2931ae4.c",
+      "literals": {
+        "06073d30": "source",
+        "06073d40": "level_difficulty",
+        "06073d50": "rewardedAdType",
+        "06073e40": "RewardedAdNotCompleted",
+        "06073e48": "rw_ad_failed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRewardedAdNotFound",
+      "name": "LogRewardedAdNotFound",
+      "source": "Evidence/Native/02a31e24__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotFound_2931e24.c",
+      "annotated": "Evidence/AnnotatedNative/02a31e24__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotFound_2931e24.c",
+      "literals": {
+        "06073d28": "displayedRewardedAdCountInSession",
+        "06073d38": "displayedRewardedAdCountAllTime",
+        "06073d50": "rewardedAdType",
+        "06073d60": "displayedRewardedAdCountInDay",
+        "06073e50": "RewardedAdNotFound"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRewardedAdFound",
+      "name": "LogRewardedAdFound",
+      "source": "Evidence/Native/02a322c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdFound_29322c4.c",
+      "annotated": "Evidence/AnnotatedNative/02a322c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdFound_29322c4.c",
+      "literals": {
+        "06073cc0": "ecpm",
+        "06073ce0": "isFirst",
+        "06073ce8": "dspName",
+        "06073cf0": "networkPlacement",
+        "06073d00": "networkName",
+        "06073d08": "placement",
+        "06073e58": "RewardedAdFound"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$Transaction",
+      "name": "Transaction",
+      "source": "Evidence/Native/02a32a70__GameCore_Scripts_EventTracking_EventLogger_EventLogger__Transaction_2932a70.c",
+      "annotated": "Evidence/AnnotatedNative/02a32a70__GameCore_Scripts_EventTracking_EventLogger_EventLogger__Transaction_2932a70.c",
+      "literals": {
+        "06073e68": "free_heart_amount",
+        "06073e70": "max_count",
+        "06073e78": "life_refill_time",
+        "06073e80": "change_source",
+        "06073e88": "final_count",
+        "06073e90": " - originalLevelId",
+        "06073e98": "inf_life_finish_time",
+        "06073ea0": " - ",
+        "06073ea8": "next_life_renew_time",
+        "06073eb0": "is_inf_life",
+        "06073eb8": "heart_changed",
+        "06073ec0": "change_count",
+        "06073ec8": "heart_changed > "
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogLifeChanged",
+      "name": "LogLifeChanged",
+      "source": "Evidence/Native/02a32bb0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLifeChanged_2932bb0.c",
+      "annotated": "Evidence/AnnotatedNative/02a32bb0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLifeChanged_2932bb0.c",
+      "literals": {
+        "06073e68": "free_heart_amount",
+        "06073e70": "max_count",
+        "06073e78": "life_refill_time",
+        "06073e80": "change_source",
+        "06073e88": "final_count",
+        "06073e90": " - originalLevelId",
+        "06073e98": "inf_life_finish_time",
+        "06073ea0": " - ",
+        "06073ea8": "next_life_renew_time",
+        "06073eb0": "is_inf_life",
+        "06073eb8": "heart_changed",
+        "06073ec0": "change_count",
+        "06073ec8": "heart_changed > "
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogBoosterUsed",
+      "name": "LogBoosterUsed",
+      "source": "Evidence/Native/02a332ec__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterUsed_29332ec.c",
+      "annotated": "Evidence/AnnotatedNative/02a332ec__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterUsed_29332ec.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073ed0": "originalLevel",
+        "06073ed8": "win_streak",
+        "06073ee0": "BoosterUsed",
+        "06073ee8": "booster_type",
+        "06073ef0": "level",
+        "06073ef8": "level_try_count",
+        "06073f00": "booster_used",
+        "06073f08": "remaining_level_percentage"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$TryToAddStreakPathInfo",
+      "name": "TryToAddStreakPathInfo",
+      "source": "Evidence/Native/02a33b68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__TryToAddStreakPathInfo_2933b68.c",
+      "annotated": "Evidence/AnnotatedNative/02a33b68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__TryToAddStreakPathInfo_2933b68.c",
+      "literals": {
+        "06073f38": "streak_tower_info",
+        "06073f40": "segment_no",
+        "06073f48": "stage_no",
+        "06073f50": "step_no",
+        "0608d300": "You cannot set more than {0} string values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$TryToAndCollectAndWinMultiplier",
+      "name": "TryToAndCollectAndWinMultiplier",
+      "source": "Evidence/Native/02a33dc8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__TryToAndCollectAndWinMultiplier_2933dc8.c",
+      "annotated": "Evidence/AnnotatedNative/02a33dc8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__TryToAndCollectAndWinMultiplier_2933dc8.c",
+      "literals": {
+        "06073f58": "dic_multiplier",
+        "0608d2e0": "You cannot set more than {0} int values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$TryToAddClassicRaceMultiplier",
+      "name": "TryToAddClassicRaceMultiplier",
+      "source": "Evidence/Native/02a33e80__GameCore_Scripts_EventTracking_EventLogger_EventLogger__TryToAddClassicRaceMultiplier_2933e80.c",
+      "annotated": "Evidence/AnnotatedNative/02a33e80__GameCore_Scripts_EventTracking_EventLogger_EventLogger__TryToAddClassicRaceMultiplier_2933e80.c",
+      "literals": {
+        "06073f68": "balloonfest_multiplier",
+        "0608d2e0": "You cannot set more than {0} int values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$TryToAddStreakPowerStep",
+      "name": "TryToAddStreakPowerStep",
+      "source": "Evidence/Native/02a33f84__GameCore_Scripts_EventTracking_EventLogger_EventLogger__TryToAddStreakPowerStep_2933f84.c",
+      "annotated": "Evidence/AnnotatedNative/02a33f84__GameCore_Scripts_EventTracking_EventLogger_EventLogger__TryToAddStreakPowerStep_2933f84.c",
+      "literals": {
+        "06073f70": "superbooster_step",
+        "0608d2e0": "You cannot set more than {0} int values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogBoosterPurchased",
+      "name": "LogBoosterPurchased",
+      "source": "Evidence/Native/02a34020__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterPurchased_2934020.c",
+      "annotated": "Evidence/AnnotatedNative/02a34020__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterPurchased_2934020.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073ed0": "originalLevel",
+        "06073ed8": "win_streak",
+        "06073ee8": "booster_type",
+        "06073ef0": "level",
+        "06073ef8": "level_try_count",
+        "06073f08": "remaining_level_percentage",
+        "06073f78": "booster_purchased",
+        "06073f80": "BoosterPurchased",
+        "06073f88": "grant_type"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogBoosterCantAfford",
+      "name": "LogBoosterCantAfford",
+      "source": "Evidence/Native/02a3496c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterCantAfford_293496c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3496c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterCantAfford_293496c.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073ed0": "originalLevel",
+        "06073ed8": "win_streak",
+        "06073ee8": "booster_type",
+        "06073ef0": "level",
+        "06073ef8": "level_try_count",
+        "06073f08": "remaining_level_percentage",
+        "06073f90": "BoosterCantAfford",
+        "06073f98": "booster_cantafford"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogExtraLivesClicked",
+      "name": "LogExtraLivesClicked",
+      "source": "Evidence/Native/02a35244__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogExtraLivesClicked_2935244.c",
+      "annotated": "Evidence/AnnotatedNative/02a35244__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogExtraLivesClicked_2935244.c",
+      "literals": {
+        "06073d30": "source",
+        "06073e68": "free_heart_amount",
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "06073fa8": "ExtraLivesClicked",
+        "06073fb0": "heartrefill_clicked",
+        "06073fb8": "heart_count"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogExtraLivesPurchased",
+      "name": "LogExtraLivesPurchased",
+      "source": "Evidence/Native/02a357f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogExtraLivesPurchased_29357f4.c",
+      "annotated": "Evidence/AnnotatedNative/02a357f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogExtraLivesPurchased_29357f4.c",
+      "literals": {
+        "06073d98": "coin",
+        "06073e68": "free_heart_amount",
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "06073f88": "grant_type",
+        "06073fc0": "rewarded",
+        "06073fc8": "final_heart_count",
+        "06073fd0": "heartrefill_purchased",
+        "06073fd8": "prev_heart_count",
+        "06073fe0": "ExtraLivesPurchased"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogExtraLivesCantAfford",
+      "name": "LogExtraLivesCantAfford",
+      "source": "Evidence/Native/02a35e80__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogExtraLivesCantAfford_2935e80.c",
+      "annotated": "Evidence/AnnotatedNative/02a35e80__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogExtraLivesCantAfford_2935e80.c",
+      "literals": {
+        "06073e68": "free_heart_amount",
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "06073fb8": "heart_count",
+        "06073fe8": "heartrefill_cantafford",
+        "06073ff0": "ExtraLivesCantAfford"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEndGameOfferClicked",
+      "name": "LogEndGameOfferClicked",
+      "source": "Evidence/Native/02a3633c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferClicked_293633c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3633c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferClicked_293633c.c",
+      "literals": {
+        "06073d98": "coin",
+        "06073da0": "heart",
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "06073ff8": "EndGameOfferClicked",
+        "06074000": "keep_playing_clicked",
+        "06074008": "level_type"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEndGameOfferPurchased",
+      "name": "LogEndGameOfferPurchased",
+      "source": "Evidence/Native/02a36784__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferPurchased_2936784.c",
+      "annotated": "Evidence/AnnotatedNative/02a36784__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferPurchased_2936784.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073d98": "coin",
+        "06073ed0": "originalLevel",
+        "06073ed8": "win_streak",
+        "06073ef0": "level",
+        "06073ef8": "level_try_count",
+        "06073f08": "remaining_level_percentage",
+        "06073f88": "grant_type",
+        "06073fc0": "rewarded",
+        "06074018": "EndGameOfferPurchased",
+        "06074020": "offer_stage",
+        "06074028": "keep_playing_reason",
+        "06074030": "levelRemainingRatio",
+        "06074038": "no_possible_move",
+        "06074040": "fail_reason",
+        "06074048": "iap",
+        "06074050": "keep_playing_purchased"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEndGameOfferCantAfford",
+      "name": "LogEndGameOfferCantAfford",
+      "source": "Evidence/Native/02a36e54__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferCantAfford_2936e54.c",
+      "annotated": "Evidence/AnnotatedNative/02a36e54__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferCantAfford_2936e54.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073ed0": "originalLevel",
+        "06073ed8": "win_streak",
+        "06073ef0": "level",
+        "06073ef8": "level_try_count",
+        "06073f08": "remaining_level_percentage",
+        "06074020": "offer_stage",
+        "06074038": "no_possible_move",
+        "06074040": "fail_reason",
+        "06074058": "keep_playing_cantafford",
+        "06074060": "EndGameOfferCantAfford"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEndGameOfferRejected",
+      "name": "LogEndGameOfferRejected",
+      "source": "Evidence/Native/02a3732c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferRejected_293732c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3732c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferRejected_293732c.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073e90": " - originalLevelId",
+        "06073ea0": " - ",
+        "06073ed0": "originalLevel",
+        "06073ed8": "win_streak",
+        "06073ef0": "level",
+        "06073ef8": "level_try_count",
+        "06073f08": "remaining_level_percentage",
+        "06074020": "offer_stage",
+        "06074038": "no_possible_move",
+        "06074040": "fail_reason",
+        "06074068": "keep_playing_rejected > ",
+        "06074070": "keep_playing_rejected",
+        "06074078": "EndGameOfferRejected"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogIncompleteGameQuit",
+      "name": "LogIncompleteGameQuit",
+      "source": "Evidence/Native/02a37a34__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogIncompleteGameQuit_2937a34.c",
+      "annotated": "Evidence/AnnotatedNative/02a37a34__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogIncompleteGameQuit_2937a34.c",
+      "literals": {
+        "06073d98": "coin",
+        "06073da0": "heart",
+        "06073e90": " - originalLevelId",
+        "06073ea0": " - ",
+        "06074008": "level_type",
+        "06074080": "ingame_quit",
+        "06074088": "ingame_quit > "
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$AddLifeStateParams",
+      "name": "AddLifeStateParams",
+      "source": "Evidence/Native/02a37e90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__AddLifeStateParams_2937e90.c",
+      "annotated": "Evidence/AnnotatedNative/02a37e90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__AddLifeStateParams_2937e90.c",
+      "literals": {
+        "06073e78": "life_refill_time",
+        "06073ea8": "next_life_renew_time",
+        "06074090": "infinity_life_state"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$GetPurchaseSourceString",
+      "name": "GetPurchaseSourceString",
+      "source": "Evidence/Native/02a38334__GameCore_Scripts_EventTracking_EventLogger_EventLogger__GetPurchaseSourceString_2938334.c",
+      "annotated": "Evidence/AnnotatedNative/02a38334__GameCore_Scripts_EventTracking_EventLogger_EventLogger__GetPurchaseSourceString_2938334.c",
+      "literals": {
+        "060740a0": "pop-up",
+        "060740a8": "ego",
+        "060740b0": "store",
+        "060740b8": "in_level_store"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogInAppPurchaseStart",
+      "name": "LogInAppPurchaseStart",
+      "source": "Evidence/Native/02a38440__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseStart_2938440.c",
+      "annotated": "Evidence/AnnotatedNative/02a38440__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseStart_2938440.c",
+      "literals": {
+        "06073d30": "source",
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "060740c8": "Purchase",
+        "060740d0": "InAppPurchaseStart",
+        "060740d8": "item_name",
+        "060740e0": "Pack",
+        "060740e8": "iap_item_tapped"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogInAppPurchaseComplete",
+      "name": "LogInAppPurchaseComplete",
+      "source": "Evidence/Native/02a388b4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseComplete_29388b4.c",
+      "annotated": "Evidence/AnnotatedNative/02a388b4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseComplete_29388b4.c",
+      "literals": {
+        "06073d30": "source",
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "060740c8": "Purchase",
+        "060740d8": "item_name",
+        "060740e0": "Pack",
+        "060740f0": "iap_item_purchased",
+        "060740f8": "InAppPurchaseComplete",
+        "06074100": "is_fallback",
+        "06074108": "FALSE",
+        "06074110": "TRUE"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRestoredPurchases",
+      "name": "LogRestoredPurchases",
+      "source": "Evidence/Native/02a38d98__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRestoredPurchases_2938d98.c",
+      "annotated": "Evidence/AnnotatedNative/02a38d98__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRestoredPurchases_2938d98.c",
+      "literals": {
+        "06074108": "FALSE",
+        "06074110": "TRUE",
+        "06074118": "is_restored",
+        "06074120": "restored_purchases",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogWithInventoryParams",
+      "name": "LogWithInventoryParams",
+      "source": "Evidence/Native/02a38e8c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogWithInventoryParams_2938e8c.c",
+      "annotated": "Evidence/AnnotatedNative/02a38e8c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogWithInventoryParams_2938e8c.c",
+      "literals": {
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogInAppPurchaseFail",
+      "name": "LogInAppPurchaseFail",
+      "source": "Evidence/Native/02a38fd4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseFail_2938fd4.c",
+      "annotated": "Evidence/AnnotatedNative/02a38fd4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseFail_2938fd4.c",
+      "literals": {
+        "06073d30": "source",
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "060740c8": "Purchase",
+        "060740d8": "item_name",
+        "060740e0": "Pack",
+        "06074130": "reason",
+        "06074138": "Other",
+        "06074140": "UserCancelled",
+        "06074148": "iap_item_failed",
+        "06074150": "InAppPurchaseFail"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$<AppendInventoryParams>g__AddTeamIDToCustomData|50_0",
+      "name": "<AppendInventoryParams>g__AddTeamIDToCustomData|50_0",
+      "source": "Evidence/Native/02a39630__GameCore_Scripts_EventTracking_EventLogger_EventLogger___AppendInventoryParams_g__AddTeamIDToCustomData_50_0_2939630.c",
+      "annotated": "Evidence/AnnotatedNative/02a39630__GameCore_Scripts_EventTracking_EventLogger_EventLogger___AppendInventoryParams_g__AddTeamIDToCustomData_50_0_2939630.c",
+      "literals": {
+        "06074158": "TeamID",
+        "06074160": "NotTeamMember"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogJourneyEvent",
+      "name": "LogJourneyEvent",
+      "source": "Evidence/Native/02a3980c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyEvent_293980c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3980c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyEvent_293980c.c",
+      "literals": {
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogJourneyUnlocked",
+      "name": "LogJourneyUnlocked",
+      "source": "Evidence/Native/02a39928__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyUnlocked_2939928.c",
+      "annotated": "Evidence/AnnotatedNative/02a39928__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyUnlocked_2939928.c",
+      "literals": {
+        "06074168": "journey_unlocked",
+        "06074170": "journey_id",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogJourneyRewardClaimed",
+      "name": "LogJourneyRewardClaimed",
+      "source": "Evidence/Native/02a399e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyRewardClaimed_29399e8.c",
+      "annotated": "Evidence/AnnotatedNative/02a399e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyRewardClaimed_29399e8.c",
+      "literals": {
+        "06074170": "journey_id",
+        "06074178": "journey_reward_claimed",
+        "06074180": "reward_step",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogJourneyOldUserRewardClaimed",
+      "name": "LogJourneyOldUserRewardClaimed",
+      "source": "Evidence/Native/02a39bd0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyOldUserRewardClaimed_2939bd0.c",
+      "annotated": "Evidence/AnnotatedNative/02a39bd0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyOldUserRewardClaimed_2939bd0.c",
+      "literals": {
+        "06074170": "journey_id",
+        "06074178": "journey_reward_claimed",
+        "06074180": "reward_step",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogJourneySelected",
+      "name": "LogJourneySelected",
+      "source": "Evidence/Native/02a39cb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneySelected_2939cb8.c",
+      "annotated": "Evidence/AnnotatedNative/02a39cb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneySelected_2939cb8.c",
+      "literals": {
+        "06074170": "journey_id",
+        "06074198": "journey_selected",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogJourneyPanelInteraction",
+      "name": "LogJourneyPanelInteraction",
+      "source": "Evidence/Native/02a39d78__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyPanelInteraction_2939d78.c",
+      "annotated": "Evidence/AnnotatedNative/02a39d78__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyPanelInteraction_2939d78.c",
+      "literals": {
+        "06074170": "journey_id",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$get_LevelSeed",
+      "name": "get_LevelSeed",
+      "source": "Evidence/Native/02a39fbc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_LevelSeed_2939fbc.c",
+      "annotated": "Evidence/AnnotatedNative/02a39fbc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_LevelSeed_2939fbc.c",
+      "literals": {
+        "0606ed18": "_"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogLevelStarted",
+      "name": "LogLevelStarted",
+      "source": "Evidence/Native/02a3a1c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelStarted_293a1c4.c",
+      "annotated": "Evidence/AnnotatedNative/02a3a1c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelStarted_293a1c4.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073d98": "coin",
+        "06073ed0": "originalLevel",
+        "06073ed8": "win_streak",
+        "06073ef0": "level",
+        "06073ef8": "level_try_count",
+        "060741a8": "last_fail_reason",
+        "060741b0": "winStreak",
+        "060741b8": "LevelStarted",
+        "060741c0": "life"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$GetLastAttemptFailReasonString",
+      "name": "GetLastAttemptFailReasonString",
+      "source": "Evidence/Native/02a3a7fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__GetLastAttemptFailReasonString_293a7fc.c",
+      "annotated": "Evidence/AnnotatedNative/02a3a7fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__GetLastAttemptFailReasonString_293a7fc.c",
+      "literals": {
+        "06074038": "no_possible_move",
+        "060741c8": "level_retry",
+        "060741d0": "go_home",
+        "060741d8": "first_try"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogLevelCompleted",
+      "name": "LogLevelCompleted",
+      "source": "Evidence/Native/02a3a8d8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelCompleted_293a8d8.c",
+      "annotated": "Evidence/AnnotatedNative/02a3a8d8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelCompleted_293a8d8.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073ed0": "originalLevel",
+        "06073ed8": "win_streak",
+        "06073ef0": "level",
+        "06073ef8": "level_try_count",
+        "060741a8": "last_fail_reason",
+        "060741c0": "life",
+        "060741e0": "maxCapacity",
+        "060741e8": "LevelCompleted",
+        "060741f0": "totalCapacity"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogLevelFailed",
+      "name": "LogLevelFailed",
+      "source": "Evidence/Native/02a3aefc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelFailed_293aefc.c",
+      "annotated": "Evidence/AnnotatedNative/02a3aefc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelFailed_293aefc.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073d98": "coin",
+        "06073ed0": "originalLevel",
+        "06073ed8": "win_streak",
+        "06073ef0": "level",
+        "06073ef8": "level_try_count",
+        "06073f08": "remaining_level_percentage",
+        "06074030": "levelRemainingRatio",
+        "06074038": "no_possible_move",
+        "06074040": "fail_reason",
+        "060741b0": "winStreak",
+        "060741c0": "life",
+        "060741c8": "level_retry",
+        "060741d0": "go_home",
+        "06074200": "failCount",
+        "06074208": "LevelFailed",
+        "06074210": "failReason"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogLevelPaused",
+      "name": "LogLevelPaused",
+      "source": "Evidence/Native/02a3b850__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelPaused_293b850.c",
+      "annotated": "Evidence/AnnotatedNative/02a3b850__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelPaused_293b850.c",
+      "literals": {
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "06074218": "GamePaused"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogLevelResumed",
+      "name": "LogLevelResumed",
+      "source": "Evidence/Native/02a3badc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelResumed_293badc.c",
+      "annotated": "Evidence/AnnotatedNative/02a3badc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelResumed_293badc.c",
+      "literals": {
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "06074220": "GameResumed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogGiveUpClicked",
+      "name": "LogGiveUpClicked",
+      "source": "Evidence/Native/02a3bd68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGiveUpClicked_293bd68.c",
+      "annotated": "Evidence/AnnotatedNative/02a3bd68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGiveUpClicked_293bd68.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06073ed8": "win_streak",
+        "06073ef8": "level_try_count",
+        "06073f08": "remaining_level_percentage",
+        "06074040": "fail_reason",
+        "060741c8": "level_retry",
+        "060741d0": "go_home",
+        "06074228": "giveup_clicked"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollection",
+      "name": "LogCardCollection",
+      "source": "Evidence/Native/02a3c278__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollection_293c278.c",
+      "annotated": "Evidence/AnnotatedNative/02a3c278__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollection_293c278.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionStarted",
+      "name": "LogCardCollectionStarted",
+      "source": "Evidence/Native/02a3c474__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarted_293c474.c",
+      "annotated": "Evidence/AnnotatedNative/02a3c474__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarted_293c474.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074278": "collection_started"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionFinished",
+      "name": "LogCardCollectionFinished",
+      "source": "Evidence/Native/02a3c4c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionFinished_293c4c0.c",
+      "annotated": "Evidence/AnnotatedNative/02a3c4c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionFinished_293c4c0.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074298": "collection_finished"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionCompleted",
+      "name": "LogCardCollectionCompleted",
+      "source": "Evidence/Native/02a3c650__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCompleted_293c650.c",
+      "annotated": "Evidence/AnnotatedNative/02a3c650__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCompleted_293c650.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "060742a0": "collection_completed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionRewardClaimed",
+      "name": "LogCardCollectionRewardClaimed",
+      "source": "Evidence/Native/02a3c69c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionRewardClaimed_293c69c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3c69c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionRewardClaimed_293c69c.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "060742a8": "collection_reward_claimed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionSetCompleted",
+      "name": "LogCardCollectionSetCompleted",
+      "source": "Evidence/Native/02a3c6e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionSetCompleted_293c6e8.c",
+      "annotated": "Evidence/AnnotatedNative/02a3c6e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionSetCompleted_293c6e8.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "060742c0": "collection_set_completed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionSetRewardClaimed",
+      "name": "LogCardCollectionSetRewardClaimed",
+      "source": "Evidence/Native/02a3c7dc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionSetRewardClaimed_293c7dc.c",
+      "annotated": "Evidence/AnnotatedNative/02a3c7dc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionSetRewardClaimed_293c7dc.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "060742d8": "collection_set_reward_claimed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionPackOpened",
+      "name": "LogCardCollectionPackOpened",
+      "source": "Evidence/Native/02a3c8d0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionPackOpened_293c8d0.c",
+      "annotated": "Evidence/AnnotatedNative/02a3c8d0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionPackOpened_293c8d0.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "060742f0": "collection_card_pack_opened"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionCardCollected",
+      "name": "LogCardCollectionCardCollected",
+      "source": "Evidence/Native/02a3c9cc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardCollected_293c9cc.c",
+      "annotated": "Evidence/AnnotatedNative/02a3c9cc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardCollected_293c9cc.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074308": "collection_duplicate_card_found",
+        "06074310": "collection_unique_card_found"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionCardRequested",
+      "name": "LogCardCollectionCardRequested",
+      "source": "Evidence/Native/02a3caf0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardRequested_293caf0.c",
+      "annotated": "Evidence/AnnotatedNative/02a3caf0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardRequested_293caf0.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074328": "collection_card_requested"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionCardReceived",
+      "name": "LogCardCollectionCardReceived",
+      "source": "Evidence/Native/02a3cbf8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardReceived_293cbf8.c",
+      "annotated": "Evidence/AnnotatedNative/02a3cbf8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardReceived_293cbf8.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074340": "collection_card_received"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionCardSent",
+      "name": "LogCardCollectionCardSent",
+      "source": "Evidence/Native/02a3cd00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardSent_293cd00.c",
+      "annotated": "Evidence/AnnotatedNative/02a3cd00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardSent_293cd00.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074358": "collection_card_sent"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionStarShopPanelOpened",
+      "name": "LogCardCollectionStarShopPanelOpened",
+      "source": "Evidence/Native/02a3ce08__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarShopPanelOpened_293ce08.c",
+      "annotated": "Evidence/AnnotatedNative/02a3ce08__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarShopPanelOpened_293ce08.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074368": "collection_starchest_panel_opened"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionStarShopPanelClosed",
+      "name": "LogCardCollectionStarShopPanelClosed",
+      "source": "Evidence/Native/02a3cea0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarShopPanelClosed_293cea0.c",
+      "annotated": "Evidence/AnnotatedNative/02a3cea0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarShopPanelClosed_293cea0.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074378": "collection_starchest_panel_closed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionStarChestClaimed",
+      "name": "LogCardCollectionStarChestClaimed",
+      "source": "Evidence/Native/02a3cf38__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarChestClaimed_293cf38.c",
+      "annotated": "Evidence/AnnotatedNative/02a3cf38__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarChestClaimed_293cf38.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074390": "collection_starchest_claimed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionScreenOpened",
+      "name": "LogCardCollectionScreenOpened",
+      "source": "Evidence/Native/02a3d020__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionScreenOpened_293d020.c",
+      "annotated": "Evidence/AnnotatedNative/02a3d020__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionScreenOpened_293d020.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "06074398": "collection_screen_opened"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionScreenClosed",
+      "name": "LogCardCollectionScreenClosed",
+      "source": "Evidence/Native/02a3d06c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionScreenClosed_293d06c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3d06c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionScreenClosed_293d06c.c",
+      "literals": {
+        "06074258": "collection_id",
+        "06074260": "collection_type",
+        "06074268": "grand",
+        "06074270": "normal",
+        "060743a0": "collection_screen_closed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCardCollectionSetViewed",
+      "name": "LogCardCollectionSetViewed",
+      "source": "Evidence/Native/02a3d0b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionSetViewed_293d0b8.c",
+      "annotated": "Evidence/AnnotatedNative/02a3d0b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionSetViewed_293d0b8.c",
+      "literals": {
+        "060743b8": "collection_set_viewed",
+        "060743c0": "card-"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCoinRushEventStarted",
+      "name": "LogCoinRushEventStarted",
+      "source": "Evidence/Native/02a3d3d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushEventStarted_293d3d4.c",
+      "annotated": "Evidence/AnnotatedNative/02a3d3d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushEventStarted_293d3d4.c",
+      "literals": {
+        "060743e0": "treasure_craze_id",
+        "060743e8": "segment_name",
+        "060743f0": "treasure_craze_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCoinRushEventFinished",
+      "name": "LogCoinRushEventFinished",
+      "source": "Evidence/Native/02a3d53c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushEventFinished_293d53c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3d53c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushEventFinished_293d53c.c",
+      "literals": {
+        "060743e0": "treasure_craze_id",
+        "060743e8": "segment_name",
+        "06074400": "treasure_craze_finished",
+        "06074408": "last_unlocked_step"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCoinRushStageCompleted",
+      "name": "LogCoinRushStageCompleted",
+      "source": "Evidence/Native/02a3d798__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushStageCompleted_293d798.c",
+      "annotated": "Evidence/AnnotatedNative/02a3d798__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushStageCompleted_293d798.c",
+      "literals": {
+        "060743e0": "treasure_craze_id",
+        "060743e8": "segment_name",
+        "06074410": "treasure_craze_step_unlocked",
+        "06074418": "step"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCoinRushPurchased",
+      "name": "LogCoinRushPurchased",
+      "source": "Evidence/Native/02a3d95c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushPurchased_293d95c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3d95c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushPurchased_293d95c.c",
+      "literals": {
+        "060743e0": "treasure_craze_id",
+        "060743e8": "segment_name",
+        "06074418": "step",
+        "06074420": "treasure_craze_activated",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCoinRushRewardClaimed",
+      "name": "LogCoinRushRewardClaimed",
+      "source": "Evidence/Native/02a3db18__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushRewardClaimed_293db18.c",
+      "annotated": "Evidence/AnnotatedNative/02a3db18__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushRewardClaimed_293db18.c",
+      "literals": {
+        "060743e0": "treasure_craze_id",
+        "060743e8": "segment_name",
+        "06074418": "step",
+        "06074428": "treasure_craze_reward_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCoinRushMultipleRewardClaimed",
+      "name": "LogCoinRushMultipleRewardClaimed",
+      "source": "Evidence/Native/02a3dcb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushMultipleRewardClaimed_293dcb8.c",
+      "annotated": "Evidence/AnnotatedNative/02a3dcb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushMultipleRewardClaimed_293dcb8.c",
+      "literals": {
+        "060743e0": "treasure_craze_id",
+        "060743e8": "segment_name",
+        "06074418": "step",
+        "06074430": "treasure_craze_reward_claimed_all",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCoinRushPanelOpened",
+      "name": "LogCoinRushPanelOpened",
+      "source": "Evidence/Native/02a3de74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushPanelOpened_293de74.c",
+      "annotated": "Evidence/AnnotatedNative/02a3de74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushPanelOpened_293de74.c",
+      "literals": {
+        "060743e0": "treasure_craze_id",
+        "060743e8": "segment_name",
+        "06074408": "last_unlocked_step",
+        "06074438": "treasure_craze_popup_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCoinRushPanelClosed",
+      "name": "LogCoinRushPanelClosed",
+      "source": "Evidence/Native/02a3e0a0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushPanelClosed_293e0a0.c",
+      "annotated": "Evidence/AnnotatedNative/02a3e0a0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushPanelClosed_293e0a0.c",
+      "literals": {
+        "060743e0": "treasure_craze_id",
+        "060743e8": "segment_name",
+        "06074408": "last_unlocked_step",
+        "06074440": "treasure_craze_popup_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$get_CollectAndWinEventTime",
+      "name": "get_CollectAndWinEventTime",
+      "source": "Evidence/Native/02a3e334__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_CollectAndWinEventTime_293e334.c",
+      "annotated": "Evidence/AnnotatedNative/02a3e334__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_CollectAndWinEventTime_293e334.c",
+      "literals": {
+        "06074458": "day"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinEvent",
+      "name": "LogCollectAndWinEvent",
+      "source": "Evidence/Native/02a3e510__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinEvent_293e510.c",
+      "annotated": "Evidence/AnnotatedNative/02a3e510__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinEvent_293e510.c",
+      "literals": {
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinEventStarted",
+      "name": "LogCollectAndWinEventStarted",
+      "source": "Evidence/Native/02a3e62c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinEventStarted_293e62c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3e62c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinEventStarted_293e62c.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074468": "drive_in_cinema_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinFinished",
+      "name": "LogCollectAndWinFinished",
+      "source": "Evidence/Native/02a3e6fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinFinished_293e6fc.c",
+      "annotated": "Evidence/AnnotatedNative/02a3e6fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinFinished_293e6fc.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074478": "last_step",
+        "06074480": "drive_in_cinema_finished",
+        "06074488": "time_out",
+        "06074490": "finish_reason",
+        "06074498": "completed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinStreakChanged",
+      "name": "LogCollectAndWinStreakChanged",
+      "source": "Evidence/Native/02a3e998__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinStreakChanged_293e998.c",
+      "annotated": "Evidence/AnnotatedNative/02a3e998__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinStreakChanged_293e998.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "060744a0": "previous_multiplier",
+        "060744a8": "level_fail_count",
+        "060744b0": "drive_in_cinema_event_streak_changed",
+        "060744b8": "level_win_count",
+        "060744c0": "current_multiplier",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinProgressChanged",
+      "name": "LogCollectAndWinProgressChanged",
+      "source": "Evidence/Native/02a3ebdc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinProgressChanged_293ebdc.c",
+      "annotated": "Evidence/AnnotatedNative/02a3ebdc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinProgressChanged_293ebdc.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "060744c8": "final_amount",
+        "060744d0": "amount",
+        "060744d8": "drive_in_cinema_progress",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinCoinSpend",
+      "name": "LogCollectAndWinCoinSpend",
+      "source": "Evidence/Native/02a3ee04__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinCoinSpend_293ee04.c",
+      "annotated": "Evidence/AnnotatedNative/02a3ee04__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinCoinSpend_293ee04.c",
+      "literals": {
+        "06073f48": "stage_no",
+        "060744e0": "drive_in_cinema_id",
+        "060744e8": "streak_no",
+        "060744f0": "fail_no",
+        "060744f8": "start_date",
+        "06074500": "win_no",
+        "06074508": "remaining_time",
+        "06074510": "consecutive_win_count",
+        "06074518": "drive_in_cinema_coin_spend",
+        "06074520": "event_time",
+        "06074528": "spend_source",
+        "06074530": "max_consecutive_win_count"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinStageRewardClaimed",
+      "name": "LogCollectAndWinStageRewardClaimed",
+      "source": "Evidence/Native/02a3f1f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinStageRewardClaimed_293f1f0.c",
+      "annotated": "Evidence/AnnotatedNative/02a3f1f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinStageRewardClaimed_293f1f0.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074538": "drive_in_cinema_reward_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinStageCompleted",
+      "name": "LogCollectAndWinStageCompleted",
+      "source": "Evidence/Native/02a3f2f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinStageCompleted_293f2f8.c",
+      "annotated": "Evidence/AnnotatedNative/02a3f2f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinStageCompleted_293f2f8.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "060744b8": "level_win_count",
+        "06074540": "drive_in_cinema_step_completed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinKeepPlaying",
+      "name": "LogCollectAndWinKeepPlaying",
+      "source": "Evidence/Native/02a3f44c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinKeepPlaying_293f44c.c",
+      "annotated": "Evidence/AnnotatedNative/02a3f44c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinKeepPlaying_293f44c.c",
+      "literals": {
+        "06073f48": "stage_no",
+        "060744e0": "drive_in_cinema_id",
+        "060744e8": "streak_no",
+        "060744f0": "fail_no",
+        "060744f8": "start_date",
+        "06074500": "win_no",
+        "06074508": "remaining_time",
+        "06074510": "consecutive_win_count",
+        "06074520": "event_time",
+        "06074530": "max_consecutive_win_count",
+        "06074548": "drive_in_cinema_keep_playing",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinTutorialStarted",
+      "name": "LogCollectAndWinTutorialStarted",
+      "source": "Evidence/Native/02a3f7c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinTutorialStarted_293f7c8.c",
+      "annotated": "Evidence/AnnotatedNative/02a3f7c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinTutorialStarted_293f7c8.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074550": "drive_in_cinema_tutorial_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinTutorialFinished",
+      "name": "LogCollectAndWinTutorialFinished",
+      "source": "Evidence/Native/02a3f898__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinTutorialFinished_293f898.c",
+      "annotated": "Evidence/AnnotatedNative/02a3f898__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinTutorialFinished_293f898.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074558": "drive_in_cinema_tutorial_finished",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinPanelOpened",
+      "name": "LogCollectAndWinPanelOpened",
+      "source": "Evidence/Native/02a3f968__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinPanelOpened_293f968.c",
+      "annotated": "Evidence/AnnotatedNative/02a3f968__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinPanelOpened_293f968.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074560": "drive_in_cinema_event_screen_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinInfoPanelShowed",
+      "name": "LogCollectAndWinInfoPanelShowed",
+      "source": "Evidence/Native/02a3fa88__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinInfoPanelShowed_293fa88.c",
+      "annotated": "Evidence/AnnotatedNative/02a3fa88__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinInfoPanelShowed_293fa88.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074568": "drive_in_cinema_event_info_showed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogCollectAndWinPanelClosed",
+      "name": "LogCollectAndWinPanelClosed",
+      "source": "Evidence/Native/02a3fba8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinPanelClosed_293fba8.c",
+      "annotated": "Evidence/AnnotatedNative/02a3fba8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinPanelClosed_293fba8.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074570": "drive_in_cinema_popup_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEndgameTournamentStarted",
+      "name": "LogEndgameTournamentStarted",
+      "source": "Evidence/Native/02a3fda0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndgameTournamentStarted_293fda0.c",
+      "annotated": "Evidence/AnnotatedNative/02a3fda0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndgameTournamentStarted_293fda0.c",
+      "literals": {
+        "060744f8": "start_date",
+        "06074508": "remaining_time",
+        "06074580": "end_game_started",
+        "06074588": "egt_id",
+        "06074590": "egt_index",
+        "06074598": "is_first",
+        "060745a0": "last_egt_index",
+        "060745a8": "first_egt_index",
+        "060745b0": "participation"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEgtStarted",
+      "name": "LogEgtStarted",
+      "source": "Evidence/Native/02a400f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtStarted_29400f8.c",
+      "annotated": "Evidence/AnnotatedNative/02a400f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtStarted_29400f8.c",
+      "literals": {
+        "060745b8": "egt_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEndgameTournamentFinished",
+      "name": "LogEndgameTournamentFinished",
+      "source": "Evidence/Native/02a40160__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndgameTournamentFinished_2940160.c",
+      "annotated": "Evidence/AnnotatedNative/02a40160__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndgameTournamentFinished_2940160.c",
+      "literals": {
+        "06074588": "egt_id",
+        "06074600": "rewardDetails",
+        "06074608": "round",
+        "06074610": "end_game_finished",
+        "06074618": "place",
+        "06074620": "rewardClaimDateUnixMilliseconds",
+        "06074628": "finish_date",
+        "06074630": "score",
+        "06074638": "rewardClaimRankDetails",
+        "06074640": "first_round",
+        "06074648": "first_start_date"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEgtFinished",
+      "name": "LogEgtFinished",
+      "source": "Evidence/Native/02a4067c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtFinished_294067c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4067c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtFinished_294067c.c",
+      "literals": {
+        "0606e350": "{",
+        "0606e358": "}",
+        "0606e368": ",",
+        "06074650": "egt_finished",
+        "06074658": "rank",
+        "06074660": "bucket_id",
+        "06074668": "bucket_scores"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$AddEgtId",
+      "name": "AddEgtId",
+      "source": "Evidence/Native/02a40b1c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__AddEgtId_2940b1c.c",
+      "annotated": "Evidence/AnnotatedNative/02a40b1c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__AddEgtId_2940b1c.c",
+      "literals": {
+        "0606ed18": "_",
+        "06074588": "egt_id",
+        "06074670": "egt"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEgtProgress",
+      "name": "LogEgtProgress",
+      "source": "Evidence/Native/02a40d28__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtProgress_2940d28.c",
+      "annotated": "Evidence/AnnotatedNative/02a40d28__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtProgress_2940d28.c",
+      "literals": {
+        "060744c8": "final_amount",
+        "060744d0": "amount",
+        "06074678": "egt_progress",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEgtRankChanged",
+      "name": "LogEgtRankChanged",
+      "source": "Evidence/Native/02a40e2c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtRankChanged_2940e2c.c",
+      "annotated": "Evidence/AnnotatedNative/02a40e2c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtRankChanged_2940e2c.c",
+      "literals": {
+        "06074658": "rank",
+        "06074680": "prev_rank",
+        "06074688": "egt_rank_changed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEgtRewardClaimed",
+      "name": "LogEgtRewardClaimed",
+      "source": "Evidence/Native/02a40f30__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtRewardClaimed_2940f30.c",
+      "annotated": "Evidence/AnnotatedNative/02a40f30__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtRewardClaimed_2940f30.c",
+      "literals": {
+        "06074658": "rank",
+        "06074690": "egt_reward_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEgtPanelOpened",
+      "name": "LogEgtPanelOpened",
+      "source": "Evidence/Native/02a41008__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtPanelOpened_2941008.c",
+      "annotated": "Evidence/AnnotatedNative/02a41008__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtPanelOpened_2941008.c",
+      "literals": {
+        "06074658": "rank",
+        "06074698": "egt_panel_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEgtPanelClosed",
+      "name": "LogEgtPanelClosed",
+      "source": "Evidence/Native/02a412b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtPanelClosed_29412b8.c",
+      "annotated": "Evidence/AnnotatedNative/02a412b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtPanelClosed_29412b8.c",
+      "literals": {
+        "06074658": "rank",
+        "060746a8": "egt_panel_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEgtInfoShowed",
+      "name": "LogEgtInfoShowed",
+      "source": "Evidence/Native/02a41388__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtInfoShowed_2941388.c",
+      "annotated": "Evidence/AnnotatedNative/02a41388__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtInfoShowed_2941388.c",
+      "literals": {
+        "06074658": "rank",
+        "060746b0": "egt_info_showed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogEgtTutorialPopupShowed",
+      "name": "LogEgtTutorialPopupShowed",
+      "source": "Evidence/Native/02a41458__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtTutorialPopupShowed_2941458.c",
+      "annotated": "Evidence/AnnotatedNative/02a41458__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtTutorialPopupShowed_2941458.c",
+      "literals": {
+        "060746b8": "egt_tutorial_popup_showed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRaceEvent",
+      "name": "LogRaceEvent",
+      "source": "Evidence/Native/02a414f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEvent_29414f0.c",
+      "annotated": "Evidence/AnnotatedNative/02a414f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEvent_29414f0.c",
+      "literals": {
+        "060746c0": "tournament_id",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRaceEventStarted",
+      "name": "LogRaceEventStarted",
+      "source": "Evidence/Native/02a41694__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventStarted_2941694.c",
+      "annotated": "Evidence/AnnotatedNative/02a41694__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventStarted_2941694.c",
+      "literals": {
+        "060746c0": "tournament_id",
+        "060746c8": "_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRaceEventFinished",
+      "name": "LogRaceEventFinished",
+      "source": "Evidence/Native/02a417d0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventFinished_29417d0.c",
+      "annotated": "Evidence/AnnotatedNative/02a417d0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventFinished_29417d0.c",
+      "literals": {
+        "06074658": "rank",
+        "060746c0": "tournament_id",
+        "060746d0": "_finished",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRaceEventTutorialStarted",
+      "name": "LogRaceEventTutorialStarted",
+      "source": "Evidence/Native/02a41970__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventTutorialStarted_2941970.c",
+      "annotated": "Evidence/AnnotatedNative/02a41970__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventTutorialStarted_2941970.c",
+      "literals": {
+        "060746c0": "tournament_id",
+        "060746d8": "_tutorial_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRaceEventTutorialFinished",
+      "name": "LogRaceEventTutorialFinished",
+      "source": "Evidence/Native/02a41aac__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventTutorialFinished_2941aac.c",
+      "annotated": "Evidence/AnnotatedNative/02a41aac__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventTutorialFinished_2941aac.c",
+      "literals": {
+        "060746c0": "tournament_id",
+        "060746e0": "_tutorial_finished",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRaceEventPanelOpened",
+      "name": "LogRaceEventPanelOpened",
+      "source": "Evidence/Native/02a41be8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventPanelOpened_2941be8.c",
+      "annotated": "Evidence/AnnotatedNative/02a41be8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventPanelOpened_2941be8.c",
+      "literals": {
+        "06074658": "rank",
+        "060746c0": "tournament_id",
+        "060746e8": "_panel_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRaceEventPanelClosed",
+      "name": "LogRaceEventPanelClosed",
+      "source": "Evidence/Native/02a41d68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventPanelClosed_2941d68.c",
+      "annotated": "Evidence/AnnotatedNative/02a41d68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventPanelClosed_2941d68.c",
+      "literals": {
+        "06074658": "rank",
+        "060746c0": "tournament_id",
+        "060746f0": "_panel_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRaceEventRewardClaimed",
+      "name": "LogRaceEventRewardClaimed",
+      "source": "Evidence/Native/02a41ee8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventRewardClaimed_2941ee8.c",
+      "annotated": "Evidence/AnnotatedNative/02a41ee8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventRewardClaimed_2941ee8.c",
+      "literals": {
+        "06074658": "rank",
+        "060746c0": "tournament_id",
+        "060746f8": "_reward_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRaceEventRankChanged",
+      "name": "LogRaceEventRankChanged",
+      "source": "Evidence/Native/02a42068__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventRankChanged_2942068.c",
+      "annotated": "Evidence/AnnotatedNative/02a42068__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventRankChanged_2942068.c",
+      "literals": {
+        "06074658": "rank",
+        "06074680": "prev_rank",
+        "060746c0": "tournament_id",
+        "06074700": "_rank_changed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassActivated",
+      "name": "LogSeasonalPassActivated",
+      "source": "Evidence/Native/02a4227c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassActivated_294227c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4227c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassActivated_294227c.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074710": "battle_pass_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassDeactivated",
+      "name": "LogSeasonalPassDeactivated",
+      "source": "Evidence/Native/02a42350__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassDeactivated_2942350.c",
+      "annotated": "Evidence/AnnotatedNative/02a42350__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassDeactivated_2942350.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074728": "final_step",
+        "06074730": "battle_pass_finished",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassProgress",
+      "name": "LogSeasonalPassProgress",
+      "source": "Evidence/Native/02a424a0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassProgress_29424a0.c",
+      "annotated": "Evidence/AnnotatedNative/02a424a0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassProgress_29424a0.c",
+      "literals": {
+        "06074460": "event_id",
+        "060744c8": "final_amount",
+        "060744d0": "amount",
+        "06074738": "battle_pass_progress"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassStageUnlocked",
+      "name": "LogSeasonalPassStageUnlocked",
+      "source": "Evidence/Native/02a4261c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassStageUnlocked_294261c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4261c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassStageUnlocked_294261c.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074740": "battle_pass_step_unlocked"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassRewardClaimed",
+      "name": "LogSeasonalPassRewardClaimed",
+      "source": "Evidence/Native/02a42790__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassRewardClaimed_2942790.c",
+      "annotated": "Evidence/AnnotatedNative/02a42790__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassRewardClaimed_2942790.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074748": "reward_type",
+        "06074750": "battle_pass_reward_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassPurchased",
+      "name": "LogSeasonalPassPurchased",
+      "source": "Evidence/Native/02a428c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassPurchased_29428c8.c",
+      "annotated": "Evidence/AnnotatedNative/02a428c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassPurchased_29428c8.c",
+      "literals": {
+        "06073d30": "source",
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074758": "battle_pass_premium_activated",
+        "06074760": "consecutive_purchase",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassScreenOpened",
+      "name": "LogSeasonalPassScreenOpened",
+      "source": "Evidence/Native/02a42aa0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassScreenOpened_2942aa0.c",
+      "annotated": "Evidence/AnnotatedNative/02a42aa0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassScreenOpened_2942aa0.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074768": "battle_pass_screen_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassScreenClosed",
+      "name": "LogSeasonalPassScreenClosed",
+      "source": "Evidence/Native/02a42bf0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassScreenClosed_2942bf0.c",
+      "annotated": "Evidence/AnnotatedNative/02a42bf0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassScreenClosed_2942bf0.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074770": "battle_pass_screen_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassInfoShowed",
+      "name": "LogSeasonalPassInfoShowed",
+      "source": "Evidence/Native/02a42d40__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassInfoShowed_2942d40.c",
+      "annotated": "Evidence/AnnotatedNative/02a42d40__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassInfoShowed_2942d40.c",
+      "literals": {
+        "06074418": "step",
+        "06074460": "event_id",
+        "06074778": "battle_pass_info_showed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassBankProgress",
+      "name": "LogSeasonalPassBankProgress",
+      "source": "Evidence/Native/02a42e90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassBankProgress_2942e90.c",
+      "annotated": "Evidence/AnnotatedNative/02a42e90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassBankProgress_2942e90.c",
+      "literals": {
+        "06074460": "event_id",
+        "060744c8": "final_amount",
+        "060744d0": "amount",
+        "06074788": "battle_pass_bank_progress"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassBankClaimed",
+      "name": "LogSeasonalPassBankClaimed",
+      "source": "Evidence/Native/02a430ac__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassBankClaimed_29430ac.c",
+      "annotated": "Evidence/AnnotatedNative/02a430ac__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassBankClaimed_29430ac.c",
+      "literals": {
+        "06074460": "event_id",
+        "060744d0": "amount",
+        "06074790": "battle_pass_bank_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassBankCompleted",
+      "name": "LogSeasonalPassBankCompleted",
+      "source": "Evidence/Native/02a431b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassBankCompleted_29431b8.c",
+      "annotated": "Evidence/AnnotatedNative/02a431b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassBankCompleted_29431b8.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074798": "battle_pass_bank_completed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassLastChancePurchased",
+      "name": "LogSeasonalPassLastChancePurchased",
+      "source": "Evidence/Native/02a4328c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassLastChancePurchased_294328c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4328c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassLastChancePurchased_294328c.c",
+      "literals": {
+        "06073d98": "coin",
+        "06073da8": "infinite_heart",
+        "06074460": "event_id",
+        "060747c0": "battle_pass_last_chance_purchased",
+        "060747c8": "shuffle_booster",
+        "060747d0": "removecolor_booster",
+        "060747d8": "extraslot_booster",
+        "060747e0": "undo_booster"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassLastChanceRejected",
+      "name": "LogSeasonalPassLastChanceRejected",
+      "source": "Evidence/Native/02a43614__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassLastChanceRejected_2943614.c",
+      "annotated": "Evidence/AnnotatedNative/02a43614__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassLastChanceRejected_2943614.c",
+      "literals": {
+        "06074460": "event_id",
+        "060747e8": "battle_pass_last_chance_rejected",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassUnclaimedRewardsClaimed",
+      "name": "LogSeasonalPassUnclaimedRewardsClaimed",
+      "source": "Evidence/Native/02a436e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassUnclaimedRewardsClaimed_29436e8.c",
+      "annotated": "Evidence/AnnotatedNative/02a436e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassUnclaimedRewardsClaimed_29436e8.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074728": "final_step",
+        "060747f0": "battle_pass_unclaimed_rewards_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassTutorialStarted",
+      "name": "LogSeasonalPassTutorialStarted",
+      "source": "Evidence/Native/02a438f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassTutorialStarted_29438f0.c",
+      "annotated": "Evidence/AnnotatedNative/02a438f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassTutorialStarted_29438f0.c",
+      "literals": {
+        "06074460": "event_id",
+        "060747f8": "battle_pass_tutorial_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSeasonalPassTutorialFinished",
+      "name": "LogSeasonalPassTutorialFinished",
+      "source": "Evidence/Native/02a439c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassTutorialFinished_29439c0.c",
+      "annotated": "Evidence/AnnotatedNative/02a439c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassTutorialFinished_29439c0.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074800": "battle_pass_tutorial_finished",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$GetDefaultSpeedRaceParams",
+      "name": "GetDefaultSpeedRaceParams",
+      "source": "Evidence/Native/02a43a98__GameCore_Scripts_EventTracking_EventLogger_EventLogger__GetDefaultSpeedRaceParams_2943a98.c",
+      "annotated": "Evidence/AnnotatedNative/02a43a98__GameCore_Scripts_EventTracking_EventLogger_EventLogger__GetDefaultSpeedRaceParams_2943a98.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074818": "segment_id",
+        "0608d300": "You cannot set more than {0} string values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedRace",
+      "name": "LogSpeedRace",
+      "source": "Evidence/Native/02a43ba0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedRace_2943ba0.c",
+      "annotated": "Evidence/AnnotatedNative/02a43ba0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedRace_2943ba0.c",
+      "literals": {
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupStarted",
+      "name": "LogSpeedCupStarted",
+      "source": "Evidence/Native/02a43c44__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStarted_2943c44.c",
+      "annotated": "Evidence/AnnotatedNative/02a43c44__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStarted_2943c44.c",
+      "literals": {
+        "06074820": "speed_cup_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupFinished",
+      "name": "LogSpeedCupFinished",
+      "source": "Evidence/Native/02a43c90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupFinished_2943c90.c",
+      "annotated": "Evidence/AnnotatedNative/02a43c90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupFinished_2943c90.c",
+      "literals": {
+        "06074488": "time_out",
+        "06074498": "completed",
+        "06074840": "speed_cup_finished",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupTutorialStarted",
+      "name": "LogSpeedCupTutorialStarted",
+      "source": "Evidence/Native/02a44078__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupTutorialStarted_2944078.c",
+      "annotated": "Evidence/AnnotatedNative/02a44078__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupTutorialStarted_2944078.c",
+      "literals": {
+        "06074848": "speed_cup_tutorial_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupTutorialFinished",
+      "name": "LogSpeedCupTutorialFinished",
+      "source": "Evidence/Native/02a440c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupTutorialFinished_29440c4.c",
+      "annotated": "Evidence/AnnotatedNative/02a440c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupTutorialFinished_29440c4.c",
+      "literals": {
+        "06074850": "speed_cup_tutorial_finished",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupScreenOpened",
+      "name": "LogSpeedCupScreenOpened",
+      "source": "Evidence/Native/02a44110__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupScreenOpened_2944110.c",
+      "annotated": "Evidence/AnnotatedNative/02a44110__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupScreenOpened_2944110.c",
+      "literals": {
+        "06074858": "speed_cup_screen_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupScreenClosed",
+      "name": "LogSpeedCupScreenClosed",
+      "source": "Evidence/Native/02a4415c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupScreenClosed_294415c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4415c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupScreenClosed_294415c.c",
+      "literals": {
+        "06074860": "speed_cup_screen_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupInfoShowed",
+      "name": "LogSpeedCupInfoShowed",
+      "source": "Evidence/Native/02a441a8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupInfoShowed_29441a8.c",
+      "annotated": "Evidence/AnnotatedNative/02a441a8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupInfoShowed_29441a8.c",
+      "literals": {
+        "06074868": "speed_cup_info_showed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupMapOpened",
+      "name": "LogSpeedCupMapOpened",
+      "source": "Evidence/Native/02a441f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupMapOpened_29441f4.c",
+      "annotated": "Evidence/AnnotatedNative/02a441f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupMapOpened_29441f4.c",
+      "literals": {
+        "06074878": "speed_cup_map_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupMapClosed",
+      "name": "LogSpeedCupMapClosed",
+      "source": "Evidence/Native/02a4428c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupMapClosed_294428c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4428c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupMapClosed_294428c.c",
+      "literals": {
+        "06074888": "speed_cup_map_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupStageStarted",
+      "name": "LogSpeedCupStageStarted",
+      "source": "Evidence/Native/02a44324__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStageStarted_2944324.c",
+      "annotated": "Evidence/AnnotatedNative/02a44324__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStageStarted_2944324.c",
+      "literals": {
+        "060748a0": "speed_cup_stage_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupStageCompleted",
+      "name": "LogSpeedCupStageCompleted",
+      "source": "Evidence/Native/02a44420__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStageCompleted_2944420.c",
+      "annotated": "Evidence/AnnotatedNative/02a44420__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStageCompleted_2944420.c",
+      "literals": {
+        "060748b8": "speed_cup_stage_completed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupStageEliminated",
+      "name": "LogSpeedCupStageEliminated",
+      "source": "Evidence/Native/02a44638__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStageEliminated_2944638.c",
+      "annotated": "Evidence/AnnotatedNative/02a44638__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStageEliminated_2944638.c",
+      "literals": {
+        "060748d0": "speed_cup_stage_eliminated"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSpeedCupRewardClaimed",
+      "name": "LogSpeedCupRewardClaimed",
+      "source": "Evidence/Native/02a44850__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupRewardClaimed_2944850.c",
+      "annotated": "Evidence/AnnotatedNative/02a44850__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupRewardClaimed_2944850.c",
+      "literals": {
+        "060748e8": "speed_cup_reward_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$get_StreakPathEventType",
+      "name": "get_StreakPathEventType",
+      "source": "Evidence/Native/02a449dc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_StreakPathEventType_29449dc.c",
+      "annotated": "Evidence/AnnotatedNative/02a449dc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_StreakPathEventType_29449dc.c",
+      "literals": {
+        "06074458": "day"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathEventStarted",
+      "name": "LogStreakPathEventStarted",
+      "source": "Evidence/Native/02a44bc4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathEventStarted_2944bc4.c",
+      "annotated": "Evidence/AnnotatedNative/02a44bc4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathEventStarted_2944bc4.c",
+      "literals": {
+        "06074460": "event_id",
+        "060748f8": "step_count",
+        "06074900": "segment",
+        "06074908": "streak_tower_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathEventFinished",
+      "name": "LogStreakPathEventFinished",
+      "source": "Evidence/Native/02a44d9c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathEventFinished_2944d9c.c",
+      "annotated": "Evidence/AnnotatedNative/02a44d9c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathEventFinished_2944d9c.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074478": "last_step",
+        "06074488": "time_out",
+        "06074490": "finish_reason",
+        "06074498": "completed",
+        "06074918": "last_segment",
+        "06074920": "event_completion_rate",
+        "06074928": "streak_tower_finished",
+        "06074930": "last_stage"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathScoreChanged",
+      "name": "LogStreakPathScoreChanged",
+      "source": "Evidence/Native/02a451e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathScoreChanged_29451e8.c",
+      "annotated": "Evidence/AnnotatedNative/02a451e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathScoreChanged_29451e8.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074938": "streak_tower_step_changed",
+        "06074940": "final_step_no",
+        "06074948": "stage",
+        "06074950": "step_change_amount"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathStageCompleted",
+      "name": "LogStreakPathStageCompleted",
+      "source": "Evidence/Native/02a45490__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathStageCompleted_2945490.c",
+      "annotated": "Evidence/AnnotatedNative/02a45490__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathStageCompleted_2945490.c",
+      "literals": {
+        "06074460": "event_id",
+        "060744b8": "level_win_count",
+        "06074900": "segment",
+        "06074948": "stage",
+        "06074958": "streak_tower_stage_completed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathCoinSpend",
+      "name": "LogStreakPathCoinSpend",
+      "source": "Evidence/Native/02a4565c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathCoinSpend_294565c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4565c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathCoinSpend_294565c.c",
+      "literals": {
+        "06073f40": "segment_no",
+        "06073f48": "stage_no",
+        "06073f50": "step_no",
+        "060744f8": "start_date",
+        "06074508": "remaining_time",
+        "06074510": "consecutive_win_count",
+        "06074528": "spend_source",
+        "06074960": "event_type",
+        "06074968": "streak_tower_id",
+        "06074970": "streak_tower_coin_spend"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathStageRewardClaimed",
+      "name": "LogStreakPathStageRewardClaimed",
+      "source": "Evidence/Native/02a459c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathStageRewardClaimed_29459c8.c",
+      "annotated": "Evidence/AnnotatedNative/02a459c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathStageRewardClaimed_29459c8.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074948": "stage",
+        "06074978": "streak_tower_reward_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathKeepPlaying",
+      "name": "LogStreakPathKeepPlaying",
+      "source": "Evidence/Native/02a45bdc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathKeepPlaying_2945bdc.c",
+      "annotated": "Evidence/AnnotatedNative/02a45bdc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathKeepPlaying_2945bdc.c",
+      "literals": {
+        "06073f40": "segment_no",
+        "06073f48": "stage_no",
+        "06073f50": "step_no",
+        "060744f8": "start_date",
+        "06074508": "remaining_time",
+        "06074510": "consecutive_win_count",
+        "06074960": "event_type",
+        "06074968": "streak_tower_id",
+        "06074980": "streak_tower_keep_playing",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathTutorialStarted",
+      "name": "LogStreakPathTutorialStarted",
+      "source": "Evidence/Native/02a45ed8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathTutorialStarted_2945ed8.c",
+      "annotated": "Evidence/AnnotatedNative/02a45ed8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathTutorialStarted_2945ed8.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074988": "streak_tower_tutorial_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathTutorialFinished",
+      "name": "LogStreakPathTutorialFinished",
+      "source": "Evidence/Native/02a45fb0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathTutorialFinished_2945fb0.c",
+      "annotated": "Evidence/AnnotatedNative/02a45fb0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathTutorialFinished_2945fb0.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074990": "streak_tower_tutorial_finished",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathPanelOpened",
+      "name": "LogStreakPathPanelOpened",
+      "source": "Evidence/Native/02a46088__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathPanelOpened_2946088.c",
+      "annotated": "Evidence/AnnotatedNative/02a46088__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathPanelOpened_2946088.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074998": "streak_tower_screen_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathPanelClosed",
+      "name": "LogStreakPathPanelClosed",
+      "source": "Evidence/Native/02a46160__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathPanelClosed_2946160.c",
+      "annotated": "Evidence/AnnotatedNative/02a46160__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathPanelClosed_2946160.c",
+      "literals": {
+        "06074460": "event_id",
+        "060749a0": "streak_tower_screen_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPathInfoPanelShowed",
+      "name": "LogStreakPathInfoPanelShowed",
+      "source": "Evidence/Native/02a46238__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathInfoPanelShowed_2946238.c",
+      "annotated": "Evidence/AnnotatedNative/02a46238__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathInfoPanelShowed_2946238.c",
+      "literals": {
+        "06074460": "event_id",
+        "060749a8": "streak_tower_info_showed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPowerStepChanged",
+      "name": "LogStreakPowerStepChanged",
+      "source": "Evidence/Native/02a46310__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerStepChanged_2946310.c",
+      "annotated": "Evidence/AnnotatedNative/02a46310__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerStepChanged_2946310.c",
+      "literals": {
+        "06074418": "step",
+        "060749b0": "superbooster_step_changed",
+        "060749b8": "previous_step"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPowerActivated",
+      "name": "LogStreakPowerActivated",
+      "source": "Evidence/Native/02a4643c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerActivated_294643c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4643c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerActivated_294643c.c",
+      "literals": {
+        "060749c0": "superbooster_activated"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPowerLost",
+      "name": "LogStreakPowerLost",
+      "source": "Evidence/Native/02a464f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerLost_29464f4.c",
+      "annotated": "Evidence/AnnotatedNative/02a464f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerLost_29464f4.c",
+      "literals": {
+        "060749c8": "superbooster_lost"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPowerTutorialStarted",
+      "name": "LogStreakPowerTutorialStarted",
+      "source": "Evidence/Native/02a465ac__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerTutorialStarted_29465ac.c",
+      "annotated": "Evidence/AnnotatedNative/02a465ac__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerTutorialStarted_29465ac.c",
+      "literals": {
+        "060749d0": "superbooster_tutorial_started",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPowerTutorialFinished",
+      "name": "LogStreakPowerTutorialFinished",
+      "source": "Evidence/Native/02a46634__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerTutorialFinished_2946634.c",
+      "annotated": "Evidence/AnnotatedNative/02a46634__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerTutorialFinished_2946634.c",
+      "literals": {
+        "060749d8": "superbooster_tutorial_finished",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPowerPanelOpened",
+      "name": "LogStreakPowerPanelOpened",
+      "source": "Evidence/Native/02a466bc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerPanelOpened_29466bc.c",
+      "annotated": "Evidence/AnnotatedNative/02a466bc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerPanelOpened_29466bc.c",
+      "literals": {
+        "06074418": "step",
+        "060749e0": "superbooster_popup_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPowerPanelClosed",
+      "name": "LogStreakPowerPanelClosed",
+      "source": "Evidence/Native/02a4678c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerPanelClosed_294678c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4678c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerPanelClosed_294678c.c",
+      "literals": {
+        "06074418": "step",
+        "060749e8": "superbooster_popup_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStreakPowerInfoPanelShowed",
+      "name": "LogStreakPowerInfoPanelShowed",
+      "source": "Evidence/Native/02a4685c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerInfoPanelShowed_294685c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4685c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerInfoPanelShowed_294685c.c",
+      "literals": {
+        "06074418": "step",
+        "060749f0": "superbooster_info_showed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogGoldenHolderUsed",
+      "name": "LogGoldenHolderUsed",
+      "source": "Evidence/Native/02a4692c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGoldenHolderUsed_294692c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4692c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGoldenHolderUsed_294692c.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "060749f8": "goldenholder_used",
+        "06074a00": "holder_capacity",
+        "06074a08": "car_amount",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogGoldenHolderCapacityDropped",
+      "name": "LogGoldenHolderCapacityDropped",
+      "source": "Evidence/Native/02a46a50__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGoldenHolderCapacityDropped_2946a50.c",
+      "annotated": "Evidence/AnnotatedNative/02a46a50__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGoldenHolderCapacityDropped_2946a50.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06074a10": "previous_capacity",
+        "06074a18": "final_capacity",
+        "06074a20": "goldenholder_capacity_drop",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogGoldenHolderClosed",
+      "name": "LogGoldenHolderClosed",
+      "source": "Evidence/Native/02a46b74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGoldenHolderClosed_2946b74.c",
+      "annotated": "Evidence/AnnotatedNative/02a46b74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGoldenHolderClosed_2946b74.c",
+      "literals": {
+        "06073d40": "level_difficulty",
+        "06074a10": "previous_capacity",
+        "06074a28": "goldenholder_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$get_TeamCoopContributionStatus",
+      "name": "get_TeamCoopContributionStatus",
+      "source": "Evidence/Native/02a46c74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_TeamCoopContributionStatus_2946c74.c",
+      "annotated": "Evidence/AnnotatedNative/02a46c74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__get_TeamCoopContributionStatus_2946c74.c",
+      "literals": {
+        "06074a38": "not_eligible",
+        "06074a40": "eligible"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoop",
+      "name": "LogTeamCoop",
+      "source": "Evidence/Native/02a46d08__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoop_2946d08.c",
+      "annotated": "Evidence/AnnotatedNative/02a46d08__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoop_2946d08.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopStarted",
+      "name": "LogTeamCoopStarted",
+      "source": "Evidence/Native/02a46f74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopStarted_2946f74.c",
+      "annotated": "Evidence/AnnotatedNative/02a46f74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopStarted_2946f74.c",
+      "literals": {
+        "06074460": "event_id",
+        "060746c8": "_started",
+        "06074900": "segment",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopJoined",
+      "name": "LogTeamCoopJoined",
+      "source": "Evidence/Native/02a46fc4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopJoined_2946fc4.c",
+      "annotated": "Evidence/AnnotatedNative/02a46fc4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopJoined_2946fc4.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074a68": "_joined",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopProgressCompleted",
+      "name": "LogTeamCoopProgressCompleted",
+      "source": "Evidence/Native/02a472c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopProgressCompleted_29472c8.c",
+      "annotated": "Evidence/AnnotatedNative/02a472c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopProgressCompleted_29472c8.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074a78": "_progress_completed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopFinished",
+      "name": "LogTeamCoopFinished",
+      "source": "Evidence/Native/02a47364__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopFinished_2947364.c",
+      "annotated": "Evidence/AnnotatedNative/02a47364__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopFinished_2947364.c",
+      "literals": {
+        "060746d0": "_finished",
+        "06074a90": "Chest"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopForcedClaim",
+      "name": "LogTeamCoopForcedClaim",
+      "source": "Evidence/Native/02a47770__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopForcedClaim_2947770.c",
+      "annotated": "Evidence/AnnotatedNative/02a47770__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopForcedClaim_2947770.c",
+      "literals": {
+        "06074ab0": "_forced_claim"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopProgress",
+      "name": "LogTeamCoopProgress",
+      "source": "Evidence/Native/02a47a40__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopProgress_2947a40.c",
+      "annotated": "Evidence/AnnotatedNative/02a47a40__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopProgress_2947a40.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074ac8": "_progress",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopChestClaimed",
+      "name": "LogTeamCoopChestClaimed",
+      "source": "Evidence/Native/02a47b28__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopChestClaimed_2947b28.c",
+      "annotated": "Evidence/AnnotatedNative/02a47b28__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopChestClaimed_2947b28.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074ae0": "_chest_claimed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopChestUnlocked",
+      "name": "LogTeamCoopChestUnlocked",
+      "source": "Evidence/Native/02a47c14__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopChestUnlocked_2947c14.c",
+      "annotated": "Evidence/AnnotatedNative/02a47c14__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopChestUnlocked_2947c14.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074af8": "_chest_unlocked",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopRewardClaimed",
+      "name": "LogTeamCoopRewardClaimed",
+      "source": "Evidence/Native/02a47d00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopRewardClaimed_2947d00.c",
+      "annotated": "Evidence/AnnotatedNative/02a47d00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopRewardClaimed_2947d00.c",
+      "literals": {
+        "06074460": "event_id",
+        "060746f8": "_reward_claimed",
+        "06074900": "segment",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopPopupOpened",
+      "name": "LogTeamCoopPopupOpened",
+      "source": "Evidence/Native/02a47e00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopPopupOpened_2947e00.c",
+      "annotated": "Evidence/AnnotatedNative/02a47e00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopPopupOpened_2947e00.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074b10": "_popup_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopPopupClosed",
+      "name": "LogTeamCoopPopupClosed",
+      "source": "Evidence/Native/02a47e50__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopPopupClosed_2947e50.c",
+      "annotated": "Evidence/AnnotatedNative/02a47e50__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopPopupClosed_2947e50.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074b18": "_popup_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopJoinTapped",
+      "name": "LogTeamCoopJoinTapped",
+      "source": "Evidence/Native/02a47ea0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopJoinTapped_2947ea0.c",
+      "annotated": "Evidence/AnnotatedNative/02a47ea0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopJoinTapped_2947ea0.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074b20": "_join_tapped",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopTutorialStarted",
+      "name": "LogTeamCoopTutorialStarted",
+      "source": "Evidence/Native/02a47ef0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopTutorialStarted_2947ef0.c",
+      "annotated": "Evidence/AnnotatedNative/02a47ef0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopTutorialStarted_2947ef0.c",
+      "literals": {
+        "06074460": "event_id",
+        "060746d8": "_tutorial_started",
+        "06074900": "segment",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopTutorialFinished",
+      "name": "LogTeamCoopTutorialFinished",
+      "source": "Evidence/Native/02a47f40__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopTutorialFinished_2947f40.c",
+      "annotated": "Evidence/AnnotatedNative/02a47f40__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopTutorialFinished_2947f40.c",
+      "literals": {
+        "06074460": "event_id",
+        "060746e0": "_tutorial_finished",
+        "06074900": "segment",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopScreen",
+      "name": "LogTeamCoopScreen",
+      "source": "Evidence/Native/02a47f90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopScreen_2947f90.c",
+      "annotated": "Evidence/AnnotatedNative/02a47f90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopScreen_2947f90.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopEventScreenOpened",
+      "name": "LogTeamCoopEventScreenOpened",
+      "source": "Evidence/Native/02a48090__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopEventScreenOpened_2948090.c",
+      "annotated": "Evidence/AnnotatedNative/02a48090__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopEventScreenOpened_2948090.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074b38": "_event_screen_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopEventScreenClosed",
+      "name": "LogTeamCoopEventScreenClosed",
+      "source": "Evidence/Native/02a480d8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopEventScreenClosed_29480d8.c",
+      "annotated": "Evidence/AnnotatedNative/02a480d8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopEventScreenClosed_29480d8.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074b40": "_event_screen_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCoopInfoShowed",
+      "name": "LogTeamCoopInfoShowed",
+      "source": "Evidence/Native/02a48120__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopInfoShowed_2948120.c",
+      "annotated": "Evidence/AnnotatedNative/02a48120__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopInfoShowed_2948120.c",
+      "literals": {
+        "06074460": "event_id",
+        "06074900": "segment",
+        "06074b48": "_info_showed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$GetTypeString",
+      "name": "GetTypeString",
+      "source": "Evidence/Native/02a48168__GameCore_Scripts_EventTracking_EventLogger_EventLogger__GetTypeString_2948168.c",
+      "annotated": "Evidence/AnnotatedNative/02a48168__GameCore_Scripts_EventTracking_EventLogger_EventLogger__GetTypeString_2948168.c",
+      "literals": {
+        "06074b50": "no_ads_popup",
+        "06074b58": "no_ads_mainmenu"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogNoAdsOfferShown",
+      "name": "LogNoAdsOfferShown",
+      "source": "Evidence/Native/02a481d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogNoAdsOfferShown_29481d4.c",
+      "annotated": "Evidence/AnnotatedNative/02a481d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogNoAdsOfferShown_29481d4.c",
+      "literals": {
+        "06074b60": "offer_shown",
+        "06074b68": "type",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogNoAdsOfferAccepted",
+      "name": "LogNoAdsOfferAccepted",
+      "source": "Evidence/Native/02a4832c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogNoAdsOfferAccepted_294832c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4832c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogNoAdsOfferAccepted_294832c.c",
+      "literals": {
+        "060740d8": "item_name",
+        "06074b68": "type",
+        "06074b70": "offer_accepted",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogNoAdsOfferRejected",
+      "name": "LogNoAdsOfferRejected",
+      "source": "Evidence/Native/02a484f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogNoAdsOfferRejected_29484f8.c",
+      "annotated": "Evidence/AnnotatedNative/02a484f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogNoAdsOfferRejected_29484f8.c",
+      "literals": {
+        "06074b68": "type",
+        "06074b78": "offer_rejected",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRemoteDataRequest",
+      "name": "LogRemoteDataRequest",
+      "source": "Evidence/Native/02a48650__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRemoteDataRequest_2948650.c",
+      "annotated": "Evidence/AnnotatedNative/02a48650__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRemoteDataRequest_2948650.c",
+      "literals": {
+        "06074b80": "RemoteDataRequested"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogRemoteDataReceived",
+      "name": "LogRemoteDataReceived",
+      "source": "Evidence/Native/02a4872c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRemoteDataReceived_294872c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4872c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRemoteDataReceived_294872c.c",
+      "literals": {
+        "06074b88": "duration",
+        "06074b90": "RemoteDataReceived",
+        "06074b98": "occuredIssue"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogProfileOpened",
+      "name": "LogProfileOpened",
+      "source": "Evidence/Native/02a488f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileOpened_29488f0.c",
+      "annotated": "Evidence/AnnotatedNative/02a488f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileOpened_29488f0.c",
+      "literals": {
+        "06074ba0": "profile_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogProfileClosed",
+      "name": "LogProfileClosed",
+      "source": "Evidence/Native/02a48978__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileClosed_2948978.c",
+      "annotated": "Evidence/AnnotatedNative/02a48978__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileClosed_2948978.c",
+      "literals": {
+        "06074ba8": "profile_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogProfileViewed",
+      "name": "LogProfileViewed",
+      "source": "Evidence/Native/02a48a00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileViewed_2948a00.c",
+      "annotated": "Evidence/AnnotatedNative/02a48a00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileViewed_2948a00.c",
+      "literals": {
+        "06073d30": "source",
+        "06074bb0": "profile_viewed",
+        "06074bb8": "Unknown",
+        "06074bc0": "viewed_social_id",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogProfileAvatarChanged",
+      "name": "LogProfileAvatarChanged",
+      "source": "Evidence/Native/02a48b0c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileAvatarChanged_2948b0c.c",
+      "annotated": "Evidence/AnnotatedNative/02a48b0c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileAvatarChanged_2948b0c.c",
+      "literals": {
+        "06074bc8": "new_avatar_id",
+        "06074bd0": "old_avatar_id",
+        "06074bd8": "profile_avatar_changed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogProfileNameChanged",
+      "name": "LogProfileNameChanged",
+      "source": "Evidence/Native/02a48bfc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileNameChanged_2948bfc.c",
+      "annotated": "Evidence/AnnotatedNative/02a48bfc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileNameChanged_2948bfc.c",
+      "literals": {
+        "06074be0": "old_username",
+        "06074be8": "new_username",
+        "06074bf0": "profile_name_changed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogProfileFrameChanged",
+      "name": "LogProfileFrameChanged",
+      "source": "Evidence/Native/02a48cec__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileFrameChanged_2948cec.c",
+      "annotated": "Evidence/AnnotatedNative/02a48cec__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileFrameChanged_2948cec.c",
+      "literals": {
+        "06074bf8": "old_frame_id",
+        "06074c00": "profile_frame_changed",
+        "06074c08": "new_frame_id",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogFirstSession",
+      "name": "LogFirstSession",
+      "source": "Evidence/Native/02a48ddc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogFirstSession_2948ddc.c",
+      "annotated": "Evidence/AnnotatedNative/02a48ddc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogFirstSession_2948ddc.c",
+      "literals": {
+        "06074c10": "FirstSession"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogFirstOpen",
+      "name": "LogFirstOpen",
+      "source": "Evidence/Native/02a48eb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogFirstOpen_2948eb8.c",
+      "annotated": "Evidence/AnnotatedNative/02a48eb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogFirstOpen_2948eb8.c",
+      "literals": {
+        "06074c18": "FirstOpen"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSessionInfoAsync",
+      "name": "LogSessionInfoAsync",
+      "source": "Evidence/Native/02a48f94__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSessionInfoAsync_2948f94.c",
+      "annotated": "Evidence/AnnotatedNative/02a48f94__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSessionInfoAsync_2948f94.c",
+      "literals": {}
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogSessionActive",
+      "name": "LogSessionActive",
+      "source": "Evidence/Native/02a49034__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSessionActive_2949034.c",
+      "annotated": "Evidence/AnnotatedNative/02a49034__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSessionActive_2949034.c",
+      "literals": {}
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogFirstLevelOpened",
+      "name": "LogFirstLevelOpened",
+      "source": "Evidence/Native/02a490d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogFirstLevelOpened_29490d4.c",
+      "annotated": "Evidence/AnnotatedNative/02a490d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogFirstLevelOpened_29490d4.c",
+      "literals": {
+        "06074c30": "FirstLevelOpened"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogLoadingSceneStarted",
+      "name": "LogLoadingSceneStarted",
+      "source": "Evidence/Native/02a491b0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLoadingSceneStarted_29491b0.c",
+      "annotated": "Evidence/AnnotatedNative/02a491b0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLoadingSceneStarted_29491b0.c",
+      "literals": {
+        "06074c38": "LoadingSceneStarted"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogLoadingSceneCompleted",
+      "name": "LogLoadingSceneCompleted",
+      "source": "Evidence/Native/02a4928c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLoadingSceneCompleted_294928c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4928c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLoadingSceneCompleted_294928c.c",
+      "literals": {
+        "06074b88": "duration",
+        "06074c40": "LoadingSceneCompleted"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogWinAnimationStarted",
+      "name": "LogWinAnimationStarted",
+      "source": "Evidence/Native/02a493b0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogWinAnimationStarted_29493b0.c",
+      "annotated": "Evidence/AnnotatedNative/02a493b0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogWinAnimationStarted_29493b0.c",
+      "literals": {
+        "06074c48": "LevelWinAnimationStarted"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogWinAnimationCompleted",
+      "name": "LogWinAnimationCompleted",
+      "source": "Evidence/Native/02a4948c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogWinAnimationCompleted_294948c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4948c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogWinAnimationCompleted_294948c.c",
+      "literals": {
+        "06074418": "step",
+        "06074b88": "duration",
+        "06074c50": "LevelWinAnimationFinished"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStoreOpened",
+      "name": "LogStoreOpened",
+      "source": "Evidence/Native/02a49618__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStoreOpened_2949618.c",
+      "annotated": "Evidence/AnnotatedNative/02a49618__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStoreOpened_2949618.c",
+      "literals": {
+        "06073d30": "source",
+        "06073d98": "coin",
+        "06073ed0": "originalLevel",
+        "06073ef0": "level",
+        "06074c60": "home",
+        "06074c68": "StoreOpened",
+        "06074c70": "iap_store_opened"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogStoreClosed",
+      "name": "LogStoreClosed",
+      "source": "Evidence/Native/02a49a18__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStoreClosed_2949a18.c",
+      "annotated": "Evidence/AnnotatedNative/02a49a18__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStoreClosed_2949a18.c",
+      "literals": {
+        "06073d30": "source",
+        "06074b88": "duration",
+        "06074c78": "StoreClosed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamScreenOpened",
+      "name": "LogTeamScreenOpened",
+      "source": "Evidence/Native/02a49c68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamScreenOpened_2949c68.c",
+      "annotated": "Evidence/AnnotatedNative/02a49c68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamScreenOpened_2949c68.c",
+      "literals": {
+        "06074c80": "team_screen_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamListShowed",
+      "name": "LogTeamListShowed",
+      "source": "Evidence/Native/02a49cf0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamListShowed_2949cf0.c",
+      "annotated": "Evidence/AnnotatedNative/02a49cf0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamListShowed_2949cf0.c",
+      "literals": {
+        "06073d30": "source",
+        "06074c88": "team_list_showed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamSearchPopupOpened",
+      "name": "LogTeamSearchPopupOpened",
+      "source": "Evidence/Native/02a49db4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamSearchPopupOpened_2949db4.c",
+      "annotated": "Evidence/AnnotatedNative/02a49db4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamSearchPopupOpened_2949db4.c",
+      "literals": {
+        "06074c90": "team_search_popup_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamSearchPopupClosed",
+      "name": "LogTeamSearchPopupClosed",
+      "source": "Evidence/Native/02a49e3c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamSearchPopupClosed_2949e3c.c",
+      "annotated": "Evidence/AnnotatedNative/02a49e3c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamSearchPopupClosed_2949e3c.c",
+      "literals": {
+        "06074c98": "team_search_popup_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamSearched",
+      "name": "LogTeamSearched",
+      "source": "Evidence/Native/02a49ec4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamSearched_2949ec4.c",
+      "annotated": "Evidence/AnnotatedNative/02a49ec4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamSearched_2949ec4.c",
+      "literals": {
+        "06074ca0": "keyword",
+        "06074ca8": "team_searched",
+        "06074cb0": "search_source",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamCreated",
+      "name": "LogTeamCreated",
+      "source": "Evidence/Native/02a49fb4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCreated_2949fb4.c",
+      "annotated": "Evidence/AnnotatedNative/02a49fb4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCreated_2949fb4.c",
+      "literals": {
+        "06074cb8": "team_frame_id",
+        "06074cc0": "required_level",
+        "06074cc8": "team_created",
+        "06074cd0": "team_avatar_id",
+        "06074cd8": "Public",
+        "06074ce0": "team_name",
+        "06074ce8": "team_description",
+        "06074cf0": "Private",
+        "06074cf8": "team_type",
+        "06074d00": "capacity_fill_rate"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamColeaderPromoted",
+      "name": "LogTeamColeaderPromoted",
+      "source": "Evidence/Native/02a4a260__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamColeaderPromoted_294a260.c",
+      "annotated": "Evidence/AnnotatedNative/02a4a260__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamColeaderPromoted_294a260.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074d08": "promoted_social_id",
+        "06074d10": "team_coleader_promoted",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamColeaderDemoted",
+      "name": "LogTeamColeaderDemoted",
+      "source": "Evidence/Native/02a4a354__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamColeaderDemoted_294a354.c",
+      "annotated": "Evidence/AnnotatedNative/02a4a354__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamColeaderDemoted_294a354.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074d18": "demoted_social_id",
+        "06074d20": "team_coleader_demoted",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamUserKicked",
+      "name": "LogTeamUserKicked",
+      "source": "Evidence/Native/02a4a448__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamUserKicked_294a448.c",
+      "annotated": "Evidence/AnnotatedNative/02a4a448__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamUserKicked_294a448.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074d28": "team_user_kicked",
+        "06074d30": "kicked_social_id",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamMessageSent",
+      "name": "LogTeamMessageSent",
+      "source": "Evidence/Native/02a4a53c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamMessageSent_294a53c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4a53c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamMessageSent_294a53c.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074d38": "team_message_sent",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamLeft",
+      "name": "LogTeamLeft",
+      "source": "Evidence/Native/02a4a5f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamLeft_294a5f8.c",
+      "annotated": "Evidence/AnnotatedNative/02a4a5f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamLeft_294a5f8.c",
+      "literals": {
+        "06073d30": "source",
+        "06074d00": "capacity_fill_rate",
+        "06074d40": "team_left",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamJoinRequested",
+      "name": "LogTeamJoinRequested",
+      "source": "Evidence/Native/02a4a6f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoinRequested_294a6f4.c",
+      "annotated": "Evidence/AnnotatedNative/02a4a6f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoinRequested_294a6f4.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074d48": "team_join_requested",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamJoined",
+      "name": "LogTeamJoined",
+      "source": "Evidence/Native/02a4a7b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoined_294a7b8.c",
+      "annotated": "Evidence/AnnotatedNative/02a4a7b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoined_294a7b8.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074d50": "team_joined",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamMemberListOpened",
+      "name": "LogTeamMemberListOpened",
+      "source": "Evidence/Native/02a4a874__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamMemberListOpened_294a874.c",
+      "annotated": "Evidence/AnnotatedNative/02a4a874__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamMemberListOpened_294a874.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074d58": "team_member_list_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamInfoOpened",
+      "name": "LogTeamInfoOpened",
+      "source": "Evidence/Native/02a4a930__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamInfoOpened_294a930.c",
+      "annotated": "Evidence/AnnotatedNative/02a4a930__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamInfoOpened_294a930.c",
+      "literals": {
+        "06073d30": "source",
+        "06074bb8": "Unknown",
+        "06074d00": "capacity_fill_rate",
+        "06074d60": "team_info_opened",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamInfoClosed",
+      "name": "LogTeamInfoClosed",
+      "source": "Evidence/Native/02a4aa48__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamInfoClosed_294aa48.c",
+      "annotated": "Evidence/AnnotatedNative/02a4aa48__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamInfoClosed_294aa48.c",
+      "literals": {
+        "06073d30": "source",
+        "06074bb8": "Unknown",
+        "06074d00": "capacity_fill_rate",
+        "06074d68": "team_info_closed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamJoinRequestAccepted",
+      "name": "LogTeamJoinRequestAccepted",
+      "source": "Evidence/Native/02a4ab60__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoinRequestAccepted_294ab60.c",
+      "annotated": "Evidence/AnnotatedNative/02a4ab60__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoinRequestAccepted_294ab60.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074d70": "accepted_social_id",
+        "06074d78": "accepted_score",
+        "06074d80": "team_join_request_accepted",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamJoinRequestDeclined",
+      "name": "LogTeamJoinRequestDeclined",
+      "source": "Evidence/Native/02a4ac80__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoinRequestDeclined_294ac80.c",
+      "annotated": "Evidence/AnnotatedNative/02a4ac80__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoinRequestDeclined_294ac80.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074d88": "declined_social_id",
+        "06074d90": "team_join_request_declined",
+        "06074d98": "declined_score",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamAvatarChanged",
+      "name": "LogTeamAvatarChanged",
+      "source": "Evidence/Native/02a4ada0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamAvatarChanged_294ada0.c",
+      "annotated": "Evidence/AnnotatedNative/02a4ada0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamAvatarChanged_294ada0.c",
+      "literals": {
+        "06074bc8": "new_avatar_id",
+        "06074d00": "capacity_fill_rate",
+        "06074da0": "team_avatar_changed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamFrameChanged",
+      "name": "LogTeamFrameChanged",
+      "source": "Evidence/Native/02a4ae94__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamFrameChanged_294ae94.c",
+      "annotated": "Evidence/AnnotatedNative/02a4ae94__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamFrameChanged_294ae94.c",
+      "literals": {
+        "06074c08": "new_frame_id",
+        "06074d00": "capacity_fill_rate",
+        "06074da8": "team_frame_changed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamDescriptionChanged",
+      "name": "LogTeamDescriptionChanged",
+      "source": "Evidence/Native/02a4af88__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamDescriptionChanged_294af88.c",
+      "annotated": "Evidence/AnnotatedNative/02a4af88__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamDescriptionChanged_294af88.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074db0": "new_description",
+        "06074db8": "team_description_changed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamRequirementsChanged",
+      "name": "LogTeamRequirementsChanged",
+      "source": "Evidence/Native/02a4b0a0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamRequirementsChanged_294b0a0.c",
+      "annotated": "Evidence/AnnotatedNative/02a4b0a0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamRequirementsChanged_294b0a0.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074dc0": "new_required_level",
+        "06074dc8": "team_requirements_changed",
+        "06074dd0": "old_required_level",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamTypeChanged",
+      "name": "LogTeamTypeChanged",
+      "source": "Evidence/Native/02a4b1c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamTypeChanged_294b1c0.c",
+      "annotated": "Evidence/AnnotatedNative/02a4b1c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamTypeChanged_294b1c0.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074dd8": "team_type_changed",
+        "06074de0": "new_type",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamHeartRefillRequested",
+      "name": "LogTeamHeartRefillRequested",
+      "source": "Evidence/Native/02a4b2b4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamHeartRefillRequested_294b2b4.c",
+      "annotated": "Evidence/AnnotatedNative/02a4b2b4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamHeartRefillRequested_294b2b4.c",
+      "literals": {
+        "06073e68": "free_heart_amount",
+        "06074d00": "capacity_fill_rate",
+        "06074de8": "heart_amount",
+        "06074df0": "max_heart_amount",
+        "06074df8": "team_heartrefill_requested",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamHeartRefillHelped",
+      "name": "LogTeamHeartRefillHelped",
+      "source": "Evidence/Native/02a4b43c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamHeartRefillHelped_294b43c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4b43c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamHeartRefillHelped_294b43c.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074e00": "helped_social_id",
+        "06074e08": "team_heartrefill_helped",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTeamChatStatusChanged",
+      "name": "LogTeamChatStatusChanged",
+      "source": "Evidence/Native/02a4b530__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamChatStatusChanged_294b530.c",
+      "annotated": "Evidence/AnnotatedNative/02a4b530__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamChatStatusChanged_294b530.c",
+      "literals": {
+        "06074d00": "capacity_fill_rate",
+        "06074e10": "On",
+        "06074e18": "new_status",
+        "06074e20": "Off",
+        "06074e28": "team_chat_status_changed",
+        "0608d530": "Elephant SDK isn't working correctly, make sure you put Elephant prefab into your first scene..",
+        "0608d630": "Event: {0}, Level: {1}, Parameters: {2}",
+        "0608d638": "EVENT",
+        "0608d648": "https://newapi.rollic.gs/v3/event"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTutorialStepStarted",
+      "name": "LogTutorialStepStarted",
+      "source": "Evidence/Native/02a4b654__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialStepStarted_294b654.c",
+      "annotated": "Evidence/AnnotatedNative/02a4b654__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialStepStarted_294b654.c",
+      "literals": {
+        "0606ed18": "_",
+        "06074418": "step",
+        "06074e30": "stepIndex",
+        "06074e38": "stepName",
+        "06074e40": "TutorialStepStarted",
+        "06074e48": "tutorialName",
+        "06074e50": "StepStarted"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTutorialCompleted",
+      "name": "LogTutorialCompleted",
+      "source": "Evidence/Native/02a4ba74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialCompleted_294ba74.c",
+      "annotated": "Evidence/AnnotatedNative/02a4ba74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialCompleted_294ba74.c",
+      "literals": {
+        "0606ed18": "_",
+        "06074e48": "tutorialName",
+        "06074e58": "TutorialCompleted",
+        "06074e60": "Completed"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTutorialActivatedManually",
+      "name": "LogTutorialActivatedManually",
+      "source": "Evidence/Native/02a4bd2c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialActivatedManually_294bd2c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4bd2c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialActivatedManually_294bd2c.c",
+      "literals": {
+        "0606ed18": "_",
+        "06074e48": "tutorialName",
+        "06074e68": "TutorialActivatedManually",
+        "06074e70": "ActivatedManually"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$LogTutorialActivatedManually",
+      "name": "LogTutorialActivatedManually",
+      "source": "Evidence/Native/02a4bd48__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialActivatedManually_294bd48.c",
+      "annotated": "Evidence/AnnotatedNative/02a4bd48__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialActivatedManually_294bd48.c",
+      "literals": {
+        "0606ed18": "_",
+        "06074e48": "tutorialName",
+        "06074e68": "TutorialActivatedManually",
+        "06074e70": "ActivatedManually"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$<LogCardCollectionStarShopPanelOpened>b__100_0",
+      "name": "<LogCardCollectionStarShopPanelOpened>b__100_0",
+      "source": "Evidence/Native/02a4c424__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogCardCollectionStarShopPanelOpened_b__100_0_294c424.c",
+      "annotated": "Evidence/AnnotatedNative/02a4c424__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogCardCollectionStarShopPanelOpened_b__100_0_294c424.c",
+      "literals": {
+        "06074f10": "total_star_amount",
+        "0608d2e0": "You cannot set more than {0} int values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$<LogCardCollectionStarShopPanelClosed>b__101_0",
+      "name": "<LogCardCollectionStarShopPanelClosed>b__101_0",
+      "source": "Evidence/Native/02a4c4b0__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogCardCollectionStarShopPanelClosed_b__101_0_294c4b0.c",
+      "annotated": "Evidence/AnnotatedNative/02a4c4b0__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogCardCollectionStarShopPanelClosed_b__101_0_294c4b0.c",
+      "literals": {
+        "06074f10": "total_star_amount",
+        "0608d2e0": "You cannot set more than {0} int values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$<LogSpeedCupMapOpened>b__194_0",
+      "name": "<LogSpeedCupMapOpened>b__194_0",
+      "source": "Evidence/Native/02a4c53c__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogSpeedCupMapOpened_b__194_0_294c53c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4c53c__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogSpeedCupMapOpened_b__194_0_294c53c.c",
+      "literals": {
+        "06074f18": "last_completed_stage",
+        "0608d2e0": "You cannot set more than {0} int values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$<LogSpeedCupMapClosed>b__195_0",
+      "name": "<LogSpeedCupMapClosed>b__195_0",
+      "source": "Evidence/Native/02a4c63c__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogSpeedCupMapClosed_b__195_0_294c63c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4c63c__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogSpeedCupMapClosed_b__195_0_294c63c.c",
+      "literals": {
+        "06074f18": "last_completed_stage",
+        "0608d2e0": "You cannot set more than {0} int values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.EventTracking.EventLogger.EventLogger$$<LogTeamCoopProgressCompleted>b__239_0",
+      "name": "<LogTeamCoopProgressCompleted>b__239_0",
+      "source": "Evidence/Native/02a4c73c__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogTeamCoopProgressCompleted_b__239_0_294c73c.c",
+      "annotated": "Evidence/AnnotatedNative/02a4c73c__GameCore_Scripts_EventTracking_EventLogger_EventLogger___LogTeamCoopProgressCompleted_b__239_0_294c73c.c",
+      "literals": {
+        "06074f20": "contribution_status",
+        "0608d300": "You cannot set more than {0} string values for event parameters."
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.Ads.Managers.AdManager$$CheckBannerAdOnGameStatusChanged",
+      "name": "CheckBannerAdOnGameStatusChanged",
+      "source": "Evidence/Native/02a8d9e4__GameCore_Scripts_Ads_Managers_AdManager__CheckBannerAdOnGameStatusChanged_298d9e4.c",
+      "annotated": "Evidence/AnnotatedNative/02a8d9e4__GameCore_Scripts_Ads_Managers_AdManager__CheckBannerAdOnGameStatusChanged_298d9e4.c",
+      "literals": {
+        "0606df20": "ERROR",
+        "0606df30": "INFO",
+        "06073cb0": "BannerAdNotFound",
+        "06076658": "AdsHistory",
+        "06080c80": "[",
+        "06085d90": "|",
+        "06089e30": "<",
+        "06089e38": "> ",
+        "0608d4d0": "STORAGE",
+        "0608d4e8": "Saving storage data",
+        "06090db8": "] ",
+        "06091c28": "ELEPHANT-StorageManager",
+        "06091c30": "Storage not loaded yet!",
+        "06091c38": "No changes to save!",
+        "060e01c8": "Coroutines can only be stopped on a MonoBehaviour",
+        "060e01d8": "routine is null"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.Ads.Managers.AdManager$$TryToShowBannerAd",
+      "name": "TryToShowBannerAd",
+      "source": "Evidence/Native/02a8e354__GameCore_Scripts_Ads_Managers_AdManager__TryToShowBannerAd_298e354.c",
+      "annotated": "Evidence/AnnotatedNative/02a8e354__GameCore_Scripts_Ads_Managers_AdManager__TryToShowBannerAd_298e354.c",
+      "literals": {
+        "0606df20": "ERROR",
+        "0606df30": "INFO",
+        "06073cb0": "BannerAdNotFound",
+        "06076658": "AdsHistory",
+        "06080c80": "[",
+        "06085d90": "|",
+        "06089e30": "<",
+        "06089e38": "> ",
+        "0608d4d0": "STORAGE",
+        "0608d4e8": "Saving storage data",
+        "06090db8": "] ",
+        "06091c28": "ELEPHANT-StorageManager",
+        "06091c30": "Storage not loaded yet!",
+        "06091c38": "No changes to save!",
+        "060e01c8": "Coroutines can only be stopped on a MonoBehaviour",
+        "060e01d8": "routine is null"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.Ads.Managers.AdManager$$ShowBanner",
+      "name": "ShowBanner",
+      "source": "Evidence/Native/02a8e49c__GameCore_Scripts_Ads_Managers_AdManager__ShowBanner_298e49c.c",
+      "annotated": "Evidence/AnnotatedNative/02a8e49c__GameCore_Scripts_Ads_Managers_AdManager__ShowBanner_298e49c.c",
+      "literals": {
+        "0606df20": "ERROR",
+        "0606df30": "INFO",
+        "06076658": "AdsHistory",
+        "06080c80": "[",
+        "06085d90": "|",
+        "06089e30": "<",
+        "06089e38": "> ",
+        "0608d4d0": "STORAGE",
+        "0608d4e8": "Saving storage data",
+        "06090db8": "] ",
+        "06091c28": "ELEPHANT-StorageManager",
+        "06091c30": "Storage not loaded yet!",
+        "06091c38": "No changes to save!",
+        "060e01c8": "Coroutines can only be stopped on a MonoBehaviour",
+        "060e01d8": "routine is null"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.Ads.Managers.AdManager$$CheckNoAdsPanelRemoteInfo",
+      "name": "CheckNoAdsPanelRemoteInfo",
+      "source": "Evidence/Native/02a9079c__GameCore_Scripts_Ads_Managers_AdManager__CheckNoAdsPanelRemoteInfo_299079c.c",
+      "annotated": "Evidence/AnnotatedNative/02a9079c__GameCore_Scripts_Ads_Managers_AdManager__CheckNoAdsPanelRemoteInfo_299079c.c",
+      "literals": {
+        "060767c8": "NoAdsPanelRemoteInfo"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.Ads.Managers.AdManager$$<Initialize>g__CheckRemoteAdsConfig|11_1",
+      "name": "<Initialize>g__CheckRemoteAdsConfig|11_1",
+      "source": "Evidence/Native/02a91830__GameCore_Scripts_Ads_Managers_AdManager___Initialize_g__CheckRemoteAdsConfig_11_1_2991830.c",
+      "annotated": "Evidence/AnnotatedNative/02a91830__GameCore_Scripts_Ads_Managers_AdManager___Initialize_g__CheckRemoteAdsConfig_11_1_2991830.c",
+      "literals": {
+        "06076870": "AdsConfig"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.Ads.History.InterstitialAdsHistory$$SetLastShownCountForNoAdsPanelSeen",
+      "name": "SetLastShownCountForNoAdsPanelSeen",
+      "source": "Evidence/Native/02a93984__GameCore_Scripts_Ads_History_InterstitialAdsHistory__SetLastShownCountForNoAdsPanelSeen_2993984.c",
+      "annotated": "Evidence/AnnotatedNative/02a93984__GameCore_Scripts_Ads_History_InterstitialAdsHistory__SetLastShownCountForNoAdsPanelSeen_2993984.c",
+      "literals": {
+        "0606df20": "ERROR",
+        "0606df30": "INFO",
+        "06076658": "AdsHistory",
+        "06080c80": "[",
+        "06085d90": "|",
+        "06089e30": "<",
+        "06089e38": "> ",
+        "0608d4d0": "STORAGE",
+        "0608d4e8": "Saving storage data",
+        "06090db8": "] ",
+        "06091c28": "ELEPHANT-StorageManager",
+        "06091c30": "Storage not loaded yet!",
+        "06091c38": "No changes to save!",
+        "060e01c8": "Coroutines can only be stopped on a MonoBehaviour",
+        "060e01d8": "routine is null"
+      }
+    },
+    {
+      "method": "_GameCore.Scripts.Ads.Configuration.RewardedAds.RewardedAd$$get_CustomConditionsAreMet",
+      "name": "get_CustomConditionsAreMet",
+      "source": "Evidence/Native/02a9569c__GameCore_Scripts_Ads_Configuration_RewardedAds_RewardedAd__get_CustomConditionsAreMet_299569c.c",
+      "annotated": "Evidence/AnnotatedNative/02a9569c__GameCore_Scripts_Ads_Configuration_RewardedAds_RewardedAd__get_CustomConditionsAreMet_299569c.c",
+      "literals": {
+        "06073090": "LevelIndex"
+      }
+    }
+  ]
+}

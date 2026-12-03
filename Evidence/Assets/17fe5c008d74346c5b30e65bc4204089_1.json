@@ -1,0 +1,89 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 25518145536
+  },
+  "m_Name": "EndGameOffers",
+  "backupOffers": [
+    {
+      "tryCount": 1,
+      "offerConditions": [
+        {
+          "itemType": 0,
+          "count": 4,
+          "limit": 0
+        }
+      ],
+      "prices": [
+        900
+      ]
+    },
+    {
+      "tryCount": 2,
+      "offerConditions": [
+        {
+          "itemType": 0,
+          "count": 2,
+          "limit": 0
+        },
+        {
+          "itemType": 1,
+          "count": 2,
+          "limit": 0
+        }
+      ],
+      "prices": [
+        1900
+      ]
+    },
+    {
+      "tryCount": 3,
+      "offerConditions": [
+        {
+          "itemType": 0,
+          "count": 2,
+          "limit": 0
+        },
+        {
+          "itemType": 1,
+          "count": 2,
+          "limit": 0
+        }
+      ],
+      "prices": [
+        2900
+      ]
+    },
+    {
+      "tryCount": 4,
+      "offerConditions": [
+        {
+          "itemType": 1,
+          "count": 2,
+          "limit": 0
+        }
+      ],
+      "prices": [
+        3900
+      ]
+    },
+    {
+      "tryCount": 5,
+      "offerConditions": [
+        {
+          "itemType": 1,
+          "count": 2,
+          "limit": 0
+        }
+      ],
+      "prices": [
+        4900
+      ]
+    }
+  ]
+}

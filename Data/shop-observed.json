@@ -1,0 +1,163 @@
+{
+  "version": "1.4.3",
+  "versionCode": 178,
+  "capturedUTC": "2026-12-03T07:16:55.312856+00:00",
+  "currency": "VND",
+  "screen": "Home > Store",
+  "priceSource": "Text visible on actual Shop UI; not a completed transaction or price guarantee",
+  "products": [
+    {
+      "id": "bundle1",
+      "name": "Mini Bundle",
+      "priceVND": 263000,
+      "coin": 6000,
+      "infinityLifeMinutes": 60,
+      "boosters": {},
+      "image": "shop-bundles-runtime143.png",
+      "rect": [
+        45,
+        305,
+        990,
+        435
+      ]
+    },
+    {
+      "id": "bundle2",
+      "name": "Large Bundle",
+      "priceVND": 526000,
+      "coin": 10000,
+      "infinityLifeMinutes": 180,
+      "boosters": {
+        "RemoveColor": 3,
+        "Undo": 3,
+        "ExtraCapacity": 3,
+        "Shuffle": 3
+      },
+      "image": "shop-bundles-runtime143.png",
+      "rect": [
+        45,
+        790,
+        990,
+        435
+      ]
+    },
+    {
+      "id": "bundle3",
+      "name": "Super Bundle",
+      "priceVND": 790000,
+      "coin": 16000,
+      "infinityLifeMinutes": 360,
+      "boosters": {
+        "RemoveColor": 6,
+        "Undo": 6,
+        "ExtraCapacity": 6,
+        "Shuffle": 6
+      },
+      "image": "shop-middle-runtime143.png",
+      "rect": [
+        45,
+        705,
+        990,
+        435
+      ]
+    },
+    {
+      "id": "coinpack1",
+      "name": "1,000 Coin",
+      "priceVND": 52000,
+      "coin": 1000,
+      "infinityLifeMinutes": 0,
+      "boosters": {},
+      "image": "shop-coins-runtime143.png",
+      "rect": [
+        45,
+        660,
+        310,
+        440
+      ]
+    },
+    {
+      "id": "coinpack2",
+      "name": "5,000 Coin",
+      "priceVND": 210000,
+      "coin": 5000,
+      "infinityLifeMinutes": 0,
+      "boosters": {},
+      "image": "shop-coins-runtime143.png",
+      "rect": [
+        380,
+        660,
+        310,
+        440
+      ]
+    },
+    {
+      "id": "coinpack3",
+      "name": "10,000 Coin",
+      "priceVND": 395000,
+      "coin": 10000,
+      "infinityLifeMinutes": 0,
+      "boosters": {},
+      "image": "shop-coins-runtime143.png",
+      "rect": [
+        715,
+        660,
+        310,
+        440
+      ]
+    },
+    {
+      "id": "coinpack4",
+      "name": "25,000 Coin",
+      "priceVND": 790000,
+      "coin": 25000,
+      "infinityLifeMinutes": 0,
+      "boosters": {},
+      "image": "shop-coins-runtime143.png",
+      "rect": [
+        45,
+        1135,
+        310,
+        440
+      ]
+    },
+    {
+      "id": "coinpack5",
+      "name": "50,000 Coin",
+      "priceVND": 1450000,
+      "coin": 50000,
+      "infinityLifeMinutes": 0,
+      "boosters": {},
+      "image": "shop-coins-runtime143.png",
+      "rect": [
+        380,
+        1135,
+        310,
+        440
+      ]
+    },
+    {
+      "id": "coinpack6",
+      "name": "100,000 Coin",
+      "priceVND": 2650000,
+      "coin": 100000,
+      "infinityLifeMinutes": 0,
+      "boosters": {},
+      "image": "shop-coins-runtime143.png",
+      "rect": [
+        715,
+        1135,
+        310,
+        440
+      ]
+    }
+  ],
+  "absentFromObservedShop": [
+    "No Ads",
+    "No Ads Bundle",
+    "VIP Pass",
+    "CoinRush",
+    "Endgame Offer"
+  ],
+  "note": "Observed top and bottom of Store list; products absent here may exist in other contexts or conditions. Screenshot crops are CSS viewports into unchanged original PNGs."
+}

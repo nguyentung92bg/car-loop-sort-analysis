@@ -1,0 +1,556 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 39510343680
+  },
+  "m_Name": "collect-and-win-config-local-friday-introducible",
+  "<Id>k__BackingField": "collect-and-win-config-local-friday-introducible",
+  "<Revision>k__BackingField": 0,
+  "<Version>k__BackingField": {
+    "android": {
+      "min": "1.3.6",
+      "max": "5"
+    },
+    "iOS": {
+      "min": "1.3.6",
+      "max": "5"
+    }
+  },
+  "<Period>k__BackingField": {
+    "periodType": 1,
+    "startDate": {
+      "dateTimeKind": 1,
+      "customRepeatProperties": {
+        "milestone": {
+          "year": 0,
+          "month": 0,
+          "day": 0
+        },
+        "repeatOffset": 0
+      },
+      "day": 5,
+      "hours": 8,
+      "minutes": 0
+    },
+    "duration": 259200
+  },
+  "<RequiredTimeToStart>k__BackingField": 0,
+  "<MinActivationLevel>k__BackingField": 45,
+  "<MaxActivationLevel>k__BackingField": 45,
+  "<MinIntroduceLevel>k__BackingField": 35,
+  "<ConnectionRequiredForActivation>k__BackingField": 1,
+  "<ConnectionRequiredForCompletion>k__BackingField": 1,
+  "<Stages>k__BackingField": [
+    {
+      "<Score>k__BackingField": 1,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 1,
+            "itemConsumeType": 1,
+            "amount": 900,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 3,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 528,
+              "m_PathID": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 15,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 1,
+            "itemConsumeType": 1,
+            "amount": 1800,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 40,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 141,
+              "m_PathID": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 200,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 200,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 500,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8380
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 141,
+              "m_PathID": 1
+            }
+          },
+          {
+            "itemType": 2,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 400,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 3,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 500,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 300,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 400,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8387
+        },
+        "items": [
+          {
+            "itemType": 6,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "itemType": 1,
+            "itemConsumeType": 1,
+            "amount": 3600,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 500,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 199,
+              "m_PathID": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 700,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 400,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 800,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 513,
+              "m_PathID": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 300,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8380
+        },
+        "items": [
+          {
+            "itemType": 2,
+            "itemConsumeType": 0,
+            "amount": 2,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "itemType": 1,
+            "itemConsumeType": 1,
+            "amount": 7200,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 3000,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 2000,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 300,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 3,
+            "itemConsumeType": 0,
+            "amount": 2,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 600,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8387
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 513,
+              "m_PathID": 1
+            }
+          },
+          {
+            "itemType": 1,
+            "itemConsumeType": 1,
+            "amount": 14400,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 700,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 600,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 1000,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 199,
+              "m_PathID": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 700,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8391
+        },
+        "items": [
+          {
+            "itemType": 6,
+            "itemConsumeType": 0,
+            "amount": 2,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "<Score>k__BackingField": 5000,
+      "<CurrencyPack>k__BackingField": {
+        "collectionInfo": {
+          "m_FileID": 0,
+          "m_PathID": 8383
+        },
+        "items": [
+          {
+            "itemType": 10,
+            "itemConsumeType": 0,
+            "amount": 1,
+            "customDetails": {
+              "m_FileID": 244,
+              "m_PathID": 1
+            }
+          },
+          {
+            "itemType": 0,
+            "itemConsumeType": 0,
+            "amount": 10000,
+            "customDetails": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "<StreakInfo>k__BackingField": {
+    "multipliers": [
+      1,
+      5,
+      10,
+      25,
+      100
+    ]
+  },
+  "<LevelBasedScores>k__BackingField": [
+    {
+      "level": 0,
+      "scores": [
+        1,
+        3,
+        15,
+        40,
+        200,
+        500,
+        400,
+        500,
+        400,
+        500,
+        700,
+        800,
+        300,
+        3000,
+        300,
+        600,
+        700,
+        1000,
+        700,
+        5000
+      ]
+    },
+    {
+      "level": 150,
+      "scores": [
+        1,
+        2,
+        10,
+        25,
+        100,
+        300,
+        200,
+        300,
+        200,
+        300,
+        400,
+        500,
+        100,
+        2000,
+        200,
+        400,
+        500,
+        700,
+        500,
+        3500
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "collect-and-win-config-local-friday-introducible",
+    "file": "Data/LocalEvents/collect-and-win-config-local-friday-introducible.json",
+    "asset": "sharedassets1.assets",
+    "pathID": 8510
+  },
+  {
+    "name": "collect-and-win-config-local-monday-introducible",
+    "file": "Data/LocalEvents/collect-and-win-config-local-monday-introducible.json",
+    "asset": "sharedassets1.assets",
+    "pathID": 8511
+  },
+  {
+    "name": "seasonal-pass-config-local-default-pass-default-introducible",
+    "file": "Data/LocalEvents/seasonal-pass-config-local-default-pass-default-introducible.json",
+    "asset": "sharedassets1.assets",
+    "pathID": 8517
+  },
+  {
+    "name": "streak-path-config-local-friday-introducible",
+    "file": "Data/LocalEvents/streak-path-config-local-friday-introducible.json",
+    "asset": "sharedassets1.assets",
+    "pathID": 8528
+  },
+  {
+    "name": "streak-path-config-local-monday-introducible",
+    "file": "Data/LocalEvents/streak-path-config-local-monday-introducible.json",
+    "asset": "sharedassets1.assets",
+    "pathID": 8529
+  }
+]

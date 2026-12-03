@@ -1,0 +1,93 @@
+[
+  {
+    "asset": "level1",
+    "pathID": 413,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 48
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 75765907456
+      },
+      "m_Name": "",
+      "isPersistant": 1,
+      "catalog": {
+        "m_FileID": 2,
+        "m_PathID": 8514
+      },
+      "builtInCalendar": {
+        "m_FileID": 2,
+        "m_PathID": 8515
+      },
+      "configs": []
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8429,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 6677331968
+      },
+      "m_Name": "Settings",
+      "eventStatus": 0,
+      "assetTransferActive": 1,
+      "transferSettings": {
+        "requestWindowMinutes": 1440,
+        "requestCooldownMinutes": 1440,
+        "dailySendLimit": 3
+      },
+      "dropSettings": {
+        "m_FileID": 0,
+        "m_PathID": 8427
+      }
+    }
+  },
+  {
+    "asset": "sharedassets1.assets",
+    "pathID": 8515,
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 74323066880
+      },
+      "m_Name": "BuiltInCalendar",
+      "events": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 8511
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8510
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8517
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8528
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8529
+        }
+      ]
+    }
+  }
+]

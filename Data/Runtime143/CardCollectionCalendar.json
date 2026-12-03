@@ -1,0 +1,1540 @@
+{
+  "events": [
+    {
+      "MinIntroduceLevel": 1,
+      "Stages": [
+        {
+          "Score": 108,
+          "Sets": [
+            {
+              "ID": "Set_01",
+              "Cards": [
+                {
+                  "ID": "Card_001",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_002",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_003",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_004",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_005",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_006",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_007",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_008",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_009",
+                  "Rarity": 2
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 4,
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_02",
+              "Cards": [
+                {
+                  "ID": "Card_010",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_011",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_012",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_013",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_014",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_015",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_016",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_017",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_018",
+                  "Rarity": 3
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 2,
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_03",
+              "Cards": [
+                {
+                  "ID": "Card_019",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_020",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_021",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_022",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_023",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_024",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_025",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_026",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_027",
+                  "Rarity": 3
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "amount": 100
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_04",
+              "Cards": [
+                {
+                  "ID": "Card_028",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_029",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_030",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_031",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_032",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_033",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_034",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_035",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_036",
+                  "Rarity": 4
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 4,
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_05",
+              "Cards": [
+                {
+                  "ID": "Card_037",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_038",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_039",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_040",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_041",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_042",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_043",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_044",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_045",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 3,
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_06",
+              "Cards": [
+                {
+                  "ID": "Card_046",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_047",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_048",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_049",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_050",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_051",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_052",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_053",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_054",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "amount": 150
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_07",
+              "Cards": [
+                {
+                  "ID": "Card_055",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_056",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_057",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_058",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_059",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_060",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_061",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_062",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_063",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 2,
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_08",
+              "Cards": [
+                {
+                  "ID": "Card_064",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_065",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_066",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_067",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_068",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_069",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_070",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_071",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_072",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 3,
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_09",
+              "Cards": [
+                {
+                  "ID": "Card_073",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_074",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_075",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_076",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_077",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_078",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_079",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_080",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_081",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "amount": 250
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_10",
+              "Cards": [
+                {
+                  "ID": "Card_082",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_083",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_084",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_085",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_086",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_087",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_088",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_089",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_090",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 3,
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_11",
+              "Cards": [
+                {
+                  "ID": "Card_091",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_092",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_093",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_094",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_095",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_096",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_097",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_098",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_099",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 6,
+                    "amount": 1
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_12",
+              "Cards": [
+                {
+                  "ID": "Card_100",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_101",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_102",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_103",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_104",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_105",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_106",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_107",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_108",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "amount": 500
+                  }
+                ]
+              }
+            }
+          ],
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 1,
+              "source": 2,
+              "name": "GoldChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 11,
+                "itemConsumeType": 2,
+                "customDetails": {
+                  "id": "UB001",
+                  "type": 11,
+                  "name": "user-badge-UB001"
+                }
+              },
+              {
+                "amount": 10000
+              },
+              {
+                "itemType": 2,
+                "amount": 5
+              },
+              {
+                "itemType": 4,
+                "amount": 5
+              },
+              {
+                "itemType": 6,
+                "amount": 5
+              },
+              {
+                "itemType": 3,
+                "amount": 5
+              }
+            ]
+          },
+          "StarterReward": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "Score": 108,
+          "Sets": [
+            {
+              "ID": "Set_01",
+              "Cards": [
+                {
+                  "ID": "Card_001",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_002",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_003",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_004",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_005",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_006",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_007",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_008",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_009",
+                  "Rarity": 2
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 4,
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_02",
+              "Cards": [
+                {
+                  "ID": "Card_010",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_011",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_012",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_013",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_014",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_015",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_016",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_017",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_018",
+                  "Rarity": 3
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 2,
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_03",
+              "Cards": [
+                {
+                  "ID": "Card_019",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_020",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_021",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_022",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_023",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_024",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_025",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_026",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_027",
+                  "Rarity": 3
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "amount": 150
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_04",
+              "Cards": [
+                {
+                  "ID": "Card_028",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_029",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_030",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_031",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_032",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_033",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_034",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_035",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_036",
+                  "Rarity": 4
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 4,
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_05",
+              "Cards": [
+                {
+                  "ID": "Card_037",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_038",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_039",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_040",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_041",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_042",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_043",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_044",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_045",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 3,
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_06",
+              "Cards": [
+                {
+                  "ID": "Card_046",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_047",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_048",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_049",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_050",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_051",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_052",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_053",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_054",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "amount": 250
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_07",
+              "Cards": [
+                {
+                  "ID": "Card_055",
+                  "Rarity": 1
+                },
+                {
+                  "ID": "Card_056",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_057",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_058",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_059",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_060",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_061",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_062",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_063",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 2,
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_08",
+              "Cards": [
+                {
+                  "ID": "Card_064",
+                  "Rarity": 2
+                },
+                {
+                  "ID": "Card_065",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_066",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_067",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_068",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_069",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_070",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_071",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_072",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 3,
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_09",
+              "Cards": [
+                {
+                  "ID": "Card_073",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_074",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_075",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_076",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_077",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_078",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_079",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_080",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_081",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "amount": 300
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_10",
+              "Cards": [
+                {
+                  "ID": "Card_082",
+                  "Rarity": 3
+                },
+                {
+                  "ID": "Card_083",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_084",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_085",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_086",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_087",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_088",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_089",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_090",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 3,
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_11",
+              "Cards": [
+                {
+                  "ID": "Card_091",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_092",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_093",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_094",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_095",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_096",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_097",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_098",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_099",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "itemType": 6,
+                    "amount": 2
+                  }
+                ]
+              }
+            },
+            {
+              "ID": "Set_12",
+              "Cards": [
+                {
+                  "ID": "Card_100",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_101",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_102",
+                  "Rarity": 4
+                },
+                {
+                  "ID": "Card_103",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_104",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_105",
+                  "Rarity": 5
+                },
+                {
+                  "ID": "Card_106",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_107",
+                  "Rarity": 5,
+                  "Type": 1
+                },
+                {
+                  "ID": "Card_108",
+                  "Rarity": 5,
+                  "Type": 1
+                }
+              ],
+              "Reward": {
+                "collectionInfo": {
+                  "name": "UnpackedInfo"
+                },
+                "items": [
+                  {
+                    "amount": 750
+                  }
+                ]
+              }
+            }
+          ],
+          "CurrencyPack": {
+            "collectionInfo": {
+              "chestMaterial": 1,
+              "source": 2,
+              "name": "GoldChestInfo"
+            },
+            "items": [
+              {
+                "itemType": 11,
+                "itemConsumeType": 2,
+                "customDetails": {
+                  "id": "UB002",
+                  "type": 11,
+                  "name": "user-badge-UB002"
+                }
+              },
+              {
+                "amount": 15000
+              },
+              {
+                "itemType": 2,
+                "amount": 10
+              },
+              {
+                "itemType": 4,
+                "amount": 10
+              },
+              {
+                "itemType": 6,
+                "amount": 10
+              },
+              {
+                "itemType": 3,
+                "amount": 10
+              }
+            ]
+          },
+          "StarterReward": {
+            "collectionInfo": {
+              "name": "UnpackedInfo"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ConnectionRequiredForCompletion": true,
+      "Type": 12,
+      "StylizedContentID": "",
+      "StarChests": [
+        {
+          "reward": {
+            "collectionInfo": {
+              "chestMaterial": 5,
+              "source": 2,
+              "name": "StarChest1Info"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              }
+            ]
+          },
+          "cost": 100
+        },
+        {
+          "reward": {
+            "collectionInfo": {
+              "chestMaterial": 6,
+              "source": 2,
+              "name": "StarChest2Info"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 2,
+                  "type": 10,
+                  "name": "ExtraLargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 4,
+                "amount": 1
+              }
+            ]
+          },
+          "cost": 200
+        },
+        {
+          "reward": {
+            "collectionInfo": {
+              "chestMaterial": 7,
+              "source": 2,
+              "name": "StarChest3Info"
+            },
+            "items": [
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 4,
+                  "type": 10,
+                  "name": "LegendaryCardPackDetails"
+                }
+              },
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 2,
+                  "type": 10,
+                  "name": "ExtraLargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 10,
+                "amount": 1,
+                "customDetails": {
+                  "packType": 1,
+                  "type": 10,
+                  "name": "LargeCardPackDetails"
+                }
+              },
+              {
+                "itemType": 2,
+                "amount": 1
+              },
+              {
+                "itemType": 4,
+                "amount": 1
+              },
+              {
+                "itemType": 3,
+                "amount": 1
+              }
+            ]
+          },
+          "cost": 400
+        }
+      ],
+      "Version": {
+        "android": {
+          "min": "1.3.6",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.3.6",
+          "max": "5"
+        }
+      },
+      "Period": {
+        "periodType": 3,
+        "startDate": {
+          "dateTimeKind": 1,
+          "customRepeatProperties": {
+            "milestone": {}
+          },
+          "day": 288,
+          "hours": 8
+        },
+        "duration": 5270400
+      },
+      "RequiredTimeToStart": 86400,
+      "MinActivationLevel": 101,
+      "name": "card-collection-config-remote-default-v1"
+    }
+  ],
+  "name": "card-collection-calendar-default"
+}

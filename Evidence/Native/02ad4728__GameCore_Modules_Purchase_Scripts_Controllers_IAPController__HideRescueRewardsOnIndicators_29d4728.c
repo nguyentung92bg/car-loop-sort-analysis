@@ -1,0 +1,103 @@
+/* IL2CPP: _GameCore.Modules.Purchase.Scripts.Controllers.IAPController$$HideRescueRewardsOnIndicators
+void _GameCore_Modules_Purchase_Scripts_Controllers_IAPController__HideRescueRewardsOnIndicators (_GameCore_Modules_Purchase_Scripts_Controllers_IAPController_o* __this, System_Collections_Generic_List_InventoryItem__o* items, const MethodInfo* method);
+Native pseudo-C; inferred types require review. */
+
+
+/* IL2CPP:
+   _GameCore.Modules.Purchase.Scripts.Controllers.IAPController$$HideRescueRewardsOnIndicators
+   void _GameCore_Modules_Purchase_Scripts_Controllers_IAPController__HideRescueRewardsOnIndicators
+   (_GameCore_Modules_Purchase_Scripts_Controllers_IAPController_o* __this,
+   System_Collections_Generic_List_InventoryItem__o* items, const MethodInfo* method); */
+
+void _GameCore_Modules_Purchase_Scripts_Controllers_IAPController__HideRescueRewardsOnIndicators_29d4728
+               (undefined8 param_1,long param_2)
+
+{
+  undefined *puVar1;
+  undefined *puVar2;
+  undefined *puVar3;
+  undefined *puVar4;
+  undefined *puVar5;
+  long lVar6;
+  ulong uVar7;
+  long lVar8;
+  undefined1 auVar9 [16];
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  long lStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  long lStack_50;
+  
+  if ((bRam000000000646df93 & 1) == 0) {
+    FUN_028c25b8(PTR_DAT_060747a0);
+                    /* try { // try from 02ad475c to 02bd476b has its CatchHandler @ 02ad476c */
+    FUN_028c25b8(PTR_DAT_060747a8);
+                    /* catch() { ... } // from try @ 02ad470c with catch @ 02ad476c
+                       catch() { ... } // from try @ 02ad475c with catch @ 02ad476c */
+    FUN_028c25b8(PTR_DAT_060747b0);
+                    /* try { // try from 02ad4770 to 02bd4773 has its CatchHandler @ 02ad477c */
+                    /* try { // try from 02ad4774 to 02bd477f has its CatchHandler @ 02ad41bc */
+    FUN_028c25b8(PTR_DAT_06075d08);
+                    /* catch() { ... } // from try @ 02ad4770 with catch @ 02ad477c */
+    FUN_028c25b8(PTR_DAT_06072490);
+    FUN_028c25b8(PTR_DAT_060747b8);
+    FUN_028c25b8(PTR_DAT_06070fe0);
+    bRam000000000646df93 = 1;
+  }
+  puVar5 = PTR_DAT_06075d08;
+  puVar4 = PTR_DAT_060747a8;
+  puVar3 = PTR_DAT_060747a0;
+  puVar2 = PTR_DAT_06072490;
+  puVar1 = PTR_DAT_06070fe0;
+  uStack_60 = 0;
+  uStack_58 = 0;
+  lStack_50 = 0;
+  if (param_2 != 0) {
+    System_Collections_Generic_List_object___GetEnumerator_35b4388
+              (&uStack_78,param_2,*(undefined8 *)PTR_DAT_060747b8);
+    uStack_58 = uStack_70;
+    uStack_60 = uStack_78;
+    lStack_50 = lStack_68;
+    while( true ) {
+      do {
+        do {
+          uVar7 = System_Collections_Generic_List_Enumerator_object___MoveNext_48690fc
+                            (&uStack_60,*(undefined8 *)puVar4);
+          lVar6 = lStack_50;
+          if ((uVar7 & 1) == 0) {
+            System_Collections_Generic_List_Enumerator_object___Dispose_48690f8
+                      (&uStack_60,*(undefined8 *)puVar3);
+            return;
+          }
+          if (*(int *)(*(long *)puVar5 + 0xe0) == 0) {
+            FUN_028c272c();
+          }
+          uVar7 = _GameCore_Modules_Purchase_Scripts_Controllers_IAPController__IsHiddenOnIndicators_29d4948
+                            (lVar6);
+        } while ((uVar7 & 1) == 0);
+        if (*(int *)(*(long *)puVar2 + 0xe0) == 0) {
+          FUN_028c272c();
+        }
+        _GameCore_Modules_Economy_Scripts_Inventory_InventorySystem__AddSilentItem_2ba8b88(lVar6,0);
+        lVar8 = *(long *)puVar1;
+        if (*(int *)(lVar8 + 0xe0) == 0) {
+          FUN_028c272c();
+          lVar8 = *(long *)puVar1;
+        }
+        lVar8 = *(long *)(*(long *)(lVar8 + 0xb8) + 0x60);
+      } while (lVar8 == 0);
+      if (lVar6 == 0) break;
+      auVar9 = _GameCore_Modules_Economy_Scripts_Packs_InventoryItems_InventoryItem__get_ID_2b9d9d8
+                         (lVar6,0);
+      (**(code **)(lVar8 + 0x18))
+                (*(undefined8 *)(lVar8 + 0x40),auVar9._0_8_,auVar9._8_8_,
+                 *(undefined8 *)(lVar8 + 0x28));
+    }
+                    /* WARNING: Subroutine does not return */
+    FUN_028c284c();
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_028c284c();
+}
+

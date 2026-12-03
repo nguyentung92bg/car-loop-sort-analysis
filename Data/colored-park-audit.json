@@ -1,0 +1,23 @@
+{
+  "state": 4,
+  "name": "CustomColoredHolder / Colored Park",
+  "level61Colors": [
+    14,
+    4
+  ],
+  "bodySubmeshMaterials": [
+    "legoHolderMaterial2",
+    "legoHolderMaterial",
+    "legoHolderMaterial",
+    "legoHolderMaterial2"
+  ],
+  "connectorOverrides": {
+    "0": "legoHolderMaterial",
+    "2": "legoHolderMaterial2"
+  },
+  "source": "Evidence/Native/029e3f3c__Project_Scripts_Gameplay_States_CustomColoredHolder_CustomColoredHolderStateObject__SetColor_28e3f3c.c",
+  "reference": "Images/References/colored-park-game.png",
+  "after": "Images/colored-park-61.png",
+  "mapBadgeRemoved": true,
+  "lighting": "Simplified WebGL shading; original material colors and material slots retained."
+}

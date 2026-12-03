@@ -1,0 +1,228 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vật thể & cơ chế · Car Loop Sort</title><link rel="stylesheet" href="report.css"></head><body><nav><img class="appicon" src="Images/icon.png" alt="Car Sort"><b>Car Loop Sort</b><small>APK 1.4.2 · Runtime 1.4.3</small><a class="" href="index.html">Tổng quan</a><a class="" href="Home.html">Home</a><a class="" href="IAP.html">Shop ở Home</a><a class="" href="Team.html">Team</a><a class="" href="Collection.html">Collection</a><a class="" href="Leaderboard.html">Leaderboard</a><a class="" href="Levels.html">Chi tiết level</a><a class="active" href="Items.html">Vật thể & cơ chế</a><a class="" href="Boosters.html">Boosters</a><a class="" href="Economy.html">Kinh tế</a><a class="" href="Ads.html">Quảng cáo</a><a class="" href="Events.html">Events</a><a class="" href="Daily.html">Daily & lịch</a><a class="" href="Analytics.html">Analytics</a><a class="" href="Progression.html">Khu vực & tiến trình</a></nav><main><header><div class="eyebrow">Phân tích từ APK · 03/12/2026</div><h1>Vật thể & cơ chế</h1><p>com.duykanbakay.carconveyortransfer · Unity 2022.3.62f2 · ARM64 / IL2CPP</p></header><div class="gallery report-curated-gallery"><figure><img loading="lazy" src="Images/Items/UI_Icon_Feature_Hidden.png" alt="Xe ẩn"><figcaption>Xe ẩn</figcaption></figure><figure><img loading="lazy" src="Images/Items/UI_Icon_Feature_frozenCar.png" alt="Xe đóng băng"><figcaption>Xe đóng băng</figcaption></figure><figure><img loading="lazy" src="Images/Items/UI_Icon_Feature_StickyUnit.png" alt="Xe dính"><figcaption>Xe dính</figcaption></figure><figure><img loading="lazy" src="Images/Items/UI_Icon_Feature_Screw.png" alt="Xe bắt vít"><figcaption>Xe bắt vít</figcaption></figure><figure><img loading="lazy" src="Images/Items/UI_Icon_Feature_ColorHolder.png" alt="Bãi màu"><figcaption>Bãi màu</figcaption></figure><figure><img loading="lazy" src="Images/Items/UI_Icon_Feature_StoneHammer.png" alt="Búa / đá màu"><figcaption>Búa / đá màu</figcaption></figure><figure><img loading="lazy" src="Images/Items/UI_Icon_Feature_RollingPark.png" alt="Rolling Park"><figcaption>Rolling Park</figcaption></figure><figure><img loading="lazy" src="Images/Items/UI_Icon_Feature_SecretPark.png" alt="Secret Park"><figcaption>Secret Park</figcaption></figure></div><aside>Mốc dưới đây là <b>ID nguồn đầu tiên</b> theo thứ tự số trong toàn bộ 1.100 layout. ID≤1000 trùng vị trí trong Unique local; ID>1000 chỉ là dữ liệu đóng gói ngoài danh sách đó. Một level có thể chứa nhiều state và nhiều instance trên cùng xe.</aside><div class="tablewrap"><table><thead><tr><th>ID đầu</th><th>Phạm vi</th><th>Cơ chế</th><th>Số layout</th><th>Số instance</th><th>Ý nghĩa / giới hạn</th><th>Nguồn</th></tr></thead><tbody><tr><td>7</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_Hidden.png" alt="Xe ẩn" loading="lazy"><b>Xe ẩn</b><br><code>HiddenUnit</code> [1]</td><td>1005</td><td>36,354</td><td>Màu được che bởi trạng thái HiddenUnit. Giữ màu ID gốc để đối chiếu; việc lộ màu còn phụ thuộc listener của state.</td><td><a href="Levels.html#all/7">Xem layout</a> · <a href="Data/Levels/7.json">JSON mẫu</a><br><a href="Evidence/Classes/178.cs">Class HiddenUnit</a></td></tr><tr><td>20</td><td>Main local</td><td><b>Bãi khóa theo màu</b><br><code>ColorLockedHolder</code> [3]</td><td>229</td><td>679</td><td>Chỉ giảm Durability khi GameUnitID của match bằng ExpectedUnitID; khác khóa bộ đếm bất kỳ.</td><td><a href="Levels.html#all/20">Xem layout</a> · <a href="Data/Levels/20.json">JSON mẫu</a><br><a href="Evidence/Classes/224.cs">Class ColorLockedHolder</a></td></tr><tr><td>41</td><td>Main local</td><td><b>Bãi khóa bộ đếm</b><br><code>LockedHolder</code> [2]</td><td>224</td><td>669</td><td>OnMatchVehicles giảm Durability một đơn vị cho mỗi callback match khi còn >0; về 0 hoàn tất trạng thái. Không giảm chỉ vì bấm bãi.</td><td><a href="Levels.html#all/41">Xem layout</a> · <a href="Data/Levels/41.json">JSON mẫu</a><br><a href="Evidence/Classes/146.cs">Class LockedHolder</a></td></tr><tr><td>61</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_ColorHolder.png" alt="Bãi quy định màu" loading="lazy"><b>Bãi quy định màu</b><br><code>CustomColoredHolder</code> [4]</td><td>237</td><td>615</td><td>Có ExpectedUnitID và ưu tiên transfer riêng; không đồng nhất với ColorLockedHolder.</td><td><a href="Levels.html#all/61">Xem layout</a> · <a href="Data/Levels/61.json">JSON mẫu</a><br><a href="Evidence/Classes/188.cs">Class CustomColoredHolder</a></td></tr><tr><td>131</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_Padlock.png" alt="Xe mang chìa" loading="lazy"><b>Xe mang chìa</b><br><code>KeyHolderUnit</code> [5]</td><td>187</td><td>475</td><td>State trên xe; có ID và màu riêng trong tham số, phối hợp PadlockHolder.</td><td><a href="Levels.html#all/131">Xem layout</a> · <a href="Data/Levels/131.json">JSON mẫu</a><br><a href="Evidence/Classes/174.cs">Class KeyHolderUnit</a></td></tr><tr><td>131</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_Padlock.png" alt="Bãi ổ khóa" loading="lazy"><b>Bãi ổ khóa</b><br><code>PadlockHolder</code> [6]</td><td>187</td><td>475</td><td>Có listener xe vào băng chuyền và match; dùng chìa liên quan, không coi mọi match là chìa.</td><td><a href="Levels.html#all/131">Xem layout</a> · <a href="Data/Levels/131.json">JSON mẫu</a><br><a href="Evidence/Classes/134.cs">Class PadlockHolder</a></td></tr><tr><td>161</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_frozenCar.png" alt="Xe đóng băng" loading="lazy"><b>Xe đóng băng</b><br><code>FrozenUnit</code> [7]</td><td>181</td><td>1,400</td><td>Triển khai các blocker ở cấp xe; xem tham số Durability và điều kiện listener trong code.</td><td><a href="Levels.html#all/161">Xem layout</a> · <a href="Data/Levels/161.json">JSON mẫu</a><br><a href="Evidence/Classes/182.cs">Class FrozenUnit</a></td></tr><tr><td>251</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_Screw.png" alt="Xe bắt vít" loading="lazy"><b>Xe bắt vít</b><br><code>ScrewedUnit</code> [8]</td><td>158</td><td>1,282</td><td>IGameUnitExitBlocker, IPinnedShuffle và ITransferPriorityHolder: vừa chặn rời bãi vừa ảnh hưởng Shuffle/ưu tiên.</td><td><a href="Levels.html#all/251">Xem layout</a> · <a href="Data/Levels/251.json">JSON mẫu</a><br><a href="Evidence/Classes/114.cs">Class ScrewedUnit</a></td></tr><tr><td>301</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_CoveredLockedHolder.png" alt="Bãi che có khóa" loading="lazy"><b>Bãi che có khóa</b><br><code>CoveredLockedHolder</code> [9]</td><td>138</td><td>393</td><td>Có bộ đếm Durability và listener match; prefab và state tách khỏi khóa thường.</td><td><a href="Levels.html#all/301">Xem layout</a> · <a href="Data/Levels/301.json">JSON mẫu</a><br><a href="Evidence/Classes/193.cs">Class CoveredLockedHolder</a></td></tr><tr><td>401</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_SurpriseUnit.png" alt="Xe bất ngờ" loading="lazy"><b>Xe bất ngờ</b><br><code>SurpriseUnit</code> [10]</td><td>129</td><td>1,464</td><td>Có VehicleID riêng, listener match/layer và blocker hoàn thành; khác MysteryUnit.</td><td><a href="Levels.html#all/401">Xem layout</a> · <a href="Data/Levels/401.json">JSON mẫu</a><br><a href="Evidence/Classes/102.cs">Class SurpriseUnit</a></td></tr><tr><td>451</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_StickyUnit.png" alt="Xe dính" loading="lazy"><b>Xe dính</b><br><code>StickyUnit</code> [11]</td><td>116</td><td>2,654</td><td>Nối xe theo bitmask Up=1, Down=2; 3 là cả hai hướng. Dây chạy dọc cùng cột, có đoạn giữa/đầu dây theo IsLastState; không xoay 90° chỉ vì Direction=1.</td><td><a href="Levels.html#all/451">Xem layout</a> · <a href="Data/Levels/451.json">JSON mẫu</a><br><a href="Evidence/Classes/110.cs">Class StickyUnit</a></td></tr><tr><td>501</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_ConveyorBlockedHolder.png" alt="Chặn băng chuyền" loading="lazy"><b>Chặn băng chuyền</b><br><code>ConveyorBlockedHolder</code> [12]</td><td>93</td><td>315</td><td>GroupId/GroupName, Durability và channelInfo xác định đoạn bị chặn. Số lần match cần đọc theo nhóm.</td><td><a href="Levels.html#all/501">Xem layout</a> · <a href="Data/Levels/501.json">JSON mẫu</a><br><a href="Evidence/Classes/210.cs">Class ConveyorBlockedHolder</a></td></tr><tr><td>551</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_GlassCar.png" alt="Xe có thể xóa" loading="lazy"><b>Xe có thể xóa</b><br><code>ClearableUnits</code> [13]</td><td>128</td><td>1,242</td><td>Có ClearableUnitsVehicleID và HolderEnterDurationMultiplier. Không suy thành booster RemoveColor.</td><td><a href="Levels.html#all/551">Xem layout</a> · <a href="Data/Levels/551.json">JSON mẫu</a><br><a href="Evidence/Classes/244.cs">Class ClearableUnits</a></td></tr><tr><td>651</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_StoneHammer.png" alt="Búa màu" loading="lazy"><b>Búa màu</b><br><code>ColoredHammer</code> [14]</td><td>87</td><td>280</td><td>State tương tác với ColoredStone; ID màu là dữ liệu riêng của cơ chế.</td><td><a href="Levels.html#all/651">Xem layout</a> · <a href="Data/Levels/651.json">JSON mẫu</a><br><a href="Evidence/Classes/238.cs">Class ColoredHammer</a></td></tr><tr><td>651</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_StoneHammer.png" alt="Đá màu" loading="lazy"><b>Đá màu</b><br><code>ColoredStone</code> [15]</td><td>87</td><td>560</td><td>State vật cản trên xe, phối hợp búa; có Car/Limousine initializer riêng.</td><td><a href="Levels.html#all/651">Xem layout</a> · <a href="Data/Levels/651.json">JSON mẫu</a><br><a href="Evidence/Classes/234.cs">Class ColoredStone</a></td></tr><tr><td>701</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_LinkedLockedStates.png" alt="Bãi khóa liên kết" loading="lazy"><b>Bãi khóa liên kết</b><br><code>LinkedLockedHolder</code> [17]</td><td>72</td><td>135</td><td>Đọc UnlockerIds, đăng ký listener của các unlocker và Durability; không coi thành khóa bất kỳ.</td><td><a href="Levels.html#all/701">Xem layout</a> · <a href="Data/Levels/701.json">JSON mẫu</a><br><a href="Evidence/Classes/163.cs">Class LinkedLockedHolder</a></td></tr><tr><td>701</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_LinkedLockedStates.png" alt="Bãi mở liên kết" loading="lazy"><b>Bãi mở liên kết</b><br><code>LinkedUnlockerHolder</code> [16]</td><td>73</td><td>153</td><td>LinkId và ExpectedUnitID; gửi trạng thái số xe sang bãi khóa liên quan.</td><td><a href="Levels.html#all/701">Xem layout</a> · <a href="Data/Levels/701.json">JSON mẫu</a><br><a href="Evidence/Classes/153.cs">Class LinkedUnlockerHolder</a></td></tr><tr><td>751</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_ColorSwap.png" alt="Xe đổi màu" loading="lazy"><b>Xe đổi màu</b><br><code>ColorSwapUnit</code> [18]</td><td>60</td><td>460</td><td>State có tham số chuyển đổi ID; không thay raw ID bằng màu hiển thị suy đoán.</td><td><a href="Levels.html#all/751">Xem layout</a> · <a href="Data/Levels/751.json">JSON mẫu</a><br><a href="Evidence/Classes/217.cs">Class ColorSwapUnit</a></td></tr><tr><td>801</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_Mystery.png" alt="Xe bí ẩn" loading="lazy"><b>Xe bí ẩn</b><br><code>MysteryUnit</code> [19]</td><td>62</td><td>954</td><td>State riêng với MysteryVehicleID; không gộp với HiddenUnit hoặc SurpriseUnit.</td><td><a href="Levels.html#all/801">Xem layout</a> · <a href="Data/Levels/801.json">JSON mẫu</a><br><a href="Evidence/Classes/142.cs">Class MysteryUnit</a></td></tr><tr><td>851</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_TunnelLockedHolder.png" alt="Đường hầm khóa" loading="lazy"><b>Đường hầm khóa</b><br><code>TunnelLockedHolder</code> [20]</td><td>47</td><td>55</td><td>Có blocker vào/ra, transfer, input và spline bind; liên kết TunnelUnlockerHolder.</td><td><a href="Levels.html#all/851">Xem layout</a> · <a href="Data/Levels/851.json">JSON mẫu</a><br><a href="Evidence/Classes/98.cs">Class TunnelLockedHolder</a></td></tr><tr><td>851</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_OpenTunnel.png" alt="Bãi mở đường hầm" loading="lazy"><b>Bãi mở đường hầm</b><br><code>TunnelUnlockerHolder</code> [21]</td><td>47</td><td>55</td><td>Theo dõi số xe bãi; cung cấp liên kết mở TunnelLockedHolder.</td><td><a href="Levels.html#all/851">Xem layout</a> · <a href="Data/Levels/851.json">JSON mẫu</a><br><a href="Evidence/Classes/88.cs">Class TunnelUnlockerHolder</a></td></tr><tr><td>901</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_Carrier_Unit.png" alt="Xe vận chuyển" loading="lazy"><b>Xe vận chuyển</b><br><code>CarrierUnit</code> [22]</td><td>42</td><td>284</td><td>CarrierUnit là trạng thái xe; khác HolderType và khác xe chở khối của Loop Sort.</td><td><a href="Levels.html#all/901">Xem layout</a> · <a href="Data/Levels/901.json">JSON mẫu</a><br><a href="Evidence/Classes/249.cs">Class CarrierUnit</a></td></tr><tr><td>951</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_RollingPark.png" alt="Xe bị che trong bãi cuộn" loading="lazy"><b>Xe bị che trong bãi cuộn</b><br><code>RollingParkCoveredUnit</code> [24]</td><td>37</td><td>670</td><td>State trên xe, dùng cùng RollingParkHolder; không tính là một feature độc lập khác về tiến trình.</td><td><a href="Levels.html#all/951">Xem layout</a> · <a href="Data/Levels/951.json">JSON mẫu</a><br><a href="Evidence/Classes/128.cs">Class RollingParkCoveredUnit</a></td></tr><tr><td>951</td><td>Main local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_RollingPark.png" alt="Bãi phủ cuộn" loading="lazy"><b>Bãi phủ cuộn</b><br><code>RollingParkHolder</code> [23]</td><td>37</td><td>102</td><td>Match giảm Durability và xếp hàng reveal; dữ liệu CoveredRowCount dùng để quản lý phần bị che.</td><td><a href="Levels.html#all/951">Xem layout</a> · <a href="Data/Levels/951.json">JSON mẫu</a><br><a href="Evidence/Classes/121.cs">Class RollingParkHolder</a></td></tr><tr><td>1001</td><td>Ngoài Unique local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_ConveyorColorBlockedHolder.png" alt="Chặn băng chuyền theo màu" loading="lazy"><b>Chặn băng chuyền theo màu</b><br><code>ConveyorColorBlockedHolder</code> [25]</td><td>27</td><td>88</td><td>Cơ chế có code và layout từ source ID1001, ngoài Unique local hiện tại. Không khẳng định là màn main1001.</td><td><a href="Levels.html#all/1001">Xem layout</a> · <a href="Data/Levels/1001.json">JSON mẫu</a><br><a href="Evidence/Classes/202.cs">Class ConveyorColorBlockedHolder</a></td></tr><tr><td>1051</td><td>Ngoài Unique local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_SecretPark.png" alt="Bãi bị che bí mật" loading="lazy"><b>Bãi bị che bí mật</b><br><code>SecretParkCoveredHolderState</code> [26]</td><td>21</td><td>39</td><td>Một nửa cặp SecretPark; có trong layout từ ID1051, ngoài Unique local.</td><td><a href="Levels.html#all/1051">Xem layout</a> · <a href="Data/Levels/1051.json">JSON mẫu</a><br><a href="Evidence/Classes/753.cs">Class SecretParkCoveredHolderState</a></td></tr><tr><td>1051</td><td>Ngoài Unique local</td><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_SecretPark.png" alt="Bãi che bãi bí mật" loading="lazy"><b>Bãi che bãi bí mật</b><br><code>SecretParkCoverHolderState</code> [27]</td><td>21</td><td>39</td><td>State phối hợp SecretParkCoveredHolderState; cùng xuất hiện trong nguồn1051.</td><td><a href="Levels.html#all/1051">Xem layout</a> · <a href="Data/Levels/1051.json">JSON mẫu</a><br><a href="Evidence/Classes/768.cs">Class SecretParkCoverHolderState</a></td></tr></tbody></table></div><h2>Tham số mẫu của từng trạng thái</h2><p>Các giá trị sau lấy từ instance đầu tiên trong ID nguồn giới thiệu. Durability, ID màu, GroupId và liên kết bãi là những dữ liệu riêng; không dùng một con số chung cho mọi level.</p><details><summary>Xe ẩn · source 7</summary><pre>{
+  &quot;type&quot;: 1,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 1,
+    &quot;idType&quot;: 1
+  }
+}</pre></details><details><summary>Bãi khóa theo màu · source 20</summary><pre>{
+  &quot;type&quot;: 3,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 3,
+    &quot;idType&quot;: 1
+  },
+  &quot;ColorType&quot;: 1,
+  &quot;Durability&quot;: 1
+}</pre></details><details><summary>Bãi khóa bộ đếm · source 41</summary><pre>{
+  &quot;type&quot;: 2,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 2,
+    &quot;idType&quot;: 1
+  },
+  &quot;Durability&quot;: 1
+}</pre></details><details><summary>Bãi quy định màu · source 61</summary><pre>{
+  &quot;type&quot;: 4,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 4,
+    &quot;idType&quot;: 1
+  },
+  &quot;ColorType&quot;: 14
+}</pre></details><details><summary>Xe mang chìa · source 131</summary><pre>{
+  &quot;type&quot;: 5,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 5,
+    &quot;idType&quot;: 1
+  },
+  &quot;ColorType&quot;: 10
+}</pre></details><details><summary>Bãi ổ khóa · source 131</summary><pre>{
+  &quot;type&quot;: 6,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 6,
+    &quot;idType&quot;: 1
+  },
+  &quot;ColorType&quot;: 4,
+  &quot;Durability&quot;: 1
+}</pre></details><details><summary>Xe đóng băng · source 161</summary><pre>{
+  &quot;type&quot;: 7,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 7,
+    &quot;idType&quot;: 1
+  },
+  &quot;Durability&quot;: 1
+}</pre></details><details><summary>Xe bắt vít · source 251</summary><pre>{
+  &quot;type&quot;: 8,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 8,
+    &quot;idType&quot;: 1
+  }
+}</pre></details><details><summary>Bãi che có khóa · source 301</summary><pre>{
+  &quot;type&quot;: 9,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 9,
+    &quot;idType&quot;: 1
+  },
+  &quot;Durability&quot;: 1
+}</pre></details><details><summary>Xe bất ngờ · source 401</summary><pre>{
+  &quot;type&quot;: 10,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 10,
+    &quot;idType&quot;: 1
+  },
+  &quot;SurpriseVehicleID&quot;: {
+    &quot;WrappedColor&quot;: 15,
+    &quot;Color&quot;: 8
+  }
+}</pre></details><details><summary>Xe dính · source 451</summary><pre>{
+  &quot;type&quot;: 11,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 11,
+    &quot;idType&quot;: 1
+  },
+  &quot;Direction&quot;: 1
+}</pre></details><details><summary>Chặn băng chuyền · source 501</summary><pre>{
+  &quot;channelInfo&quot;: {
+    &quot;start&quot;: 0.30400002,
+    &quot;end&quot;: 0.57100004,
+    &quot;count&quot;: 35
+  },
+  &quot;type&quot;: 12,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 12,
+    &quot;idType&quot;: 1
+  },
+  &quot;GroupId&quot;: -1058422269,
+  &quot;Durability&quot;: 3,
+  &quot;GroupName&quot;: &quot;ConveyorBlockedHolder_-1058422269&quot;
+}</pre></details><details><summary>Xe có thể xóa · source 551</summary><pre>{
+  &quot;type&quot;: 13,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 13,
+    &quot;idType&quot;: 1
+  },
+  &quot;ClearableUnitsVehicleID&quot;: {
+    &quot;Color&quot;: 8
+  },
+  &quot;HolderEnterDurationMultiplier&quot;: 0.5
+}</pre></details><details><summary>Búa màu · source 651</summary><pre>{
+  &quot;type&quot;: 14,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 14,
+    &quot;idType&quot;: 1
+  },
+  &quot;ColorType&quot;: 8
+}</pre></details><details><summary>Đá màu · source 651</summary><pre>{
+  &quot;type&quot;: 15,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 15,
+    &quot;idType&quot;: 1
+  },
+  &quot;ColorType&quot;: 9
+}</pre></details><details><summary>Bãi khóa liên kết · source 701</summary><pre>{
+  &quot;type&quot;: 17,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 17,
+    &quot;idType&quot;: 1
+  },
+  &quot;UnlockerIds&quot;: [
+    -1310205437
+  ]
+}</pre></details><details><summary>Bãi mở liên kết · source 701</summary><pre>{
+  &quot;type&quot;: 16,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 16,
+    &quot;idType&quot;: 1
+  },
+  &quot;LinkId&quot;: -1310205437,
+  &quot;ColorType&quot;: 7
+}</pre></details><details><summary>Xe đổi màu · source 751</summary><pre>{
+  &quot;type&quot;: 18,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 18,
+    &quot;idType&quot;: 1
+  },
+  &quot;ColorType&quot;: 9,
+  &quot;PairId&quot;: 5
+}</pre></details><details><summary>Xe bí ẩn · source 801</summary><pre>{
+  &quot;type&quot;: 19,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 19,
+    &quot;idType&quot;: 1
+  }
+}</pre></details><details><summary>Đường hầm khóa · source 851</summary><pre>{
+  &quot;type&quot;: 20,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 20,
+    &quot;idType&quot;: 1
+  },
+  &quot;Id&quot;: -68360604
+}</pre></details><details><summary>Bãi mở đường hầm · source 851</summary><pre>{
+  &quot;type&quot;: 21,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 21,
+    &quot;idType&quot;: 1
+  },
+  &quot;Id&quot;: -68360604
+}</pre></details><details><summary>Xe vận chuyển · source 901</summary><pre>{
+  &quot;type&quot;: 22,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 22,
+    &quot;idType&quot;: 1
+  },
+  &quot;CarrierUnitVehicleID&quot;: {
+    &quot;type&quot;: 1,
+    &quot;CarrierColor&quot;: 15,
+    &quot;Color&quot;: 15
+  },
+  &quot;ChildCars&quot;: [
+    {
+      &quot;ID&quot;: {
+        &quot;Color&quot;: 14
+      }
+    },
+    {
+      &quot;ID&quot;: {
+        &quot;Color&quot;: 4
+      }
+    }
+  ],
+  &quot;UnitIndex&quot;: 4
+}</pre></details><details><summary>Xe bị che trong bãi cuộn · source 951</summary><pre>{
+  &quot;type&quot;: 24,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 24,
+    &quot;idType&quot;: 1
+  }
+}</pre></details><details><summary>Bãi phủ cuộn · source 951</summary><pre>{
+  &quot;type&quot;: 23,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 23,
+    &quot;idType&quot;: 1
+  },
+  &quot;CoveredRowCount&quot;: 4
+}</pre></details><details><summary>Chặn băng chuyền theo màu · source 1001</summary><pre>{
+  &quot;channelInfo&quot;: {
+    &quot;start&quot;: 0.525000036,
+    &quot;end&quot;: 0.878,
+    &quot;count&quot;: 30
+  },
+  &quot;type&quot;: 25,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 25,
+    &quot;idType&quot;: 1
+  },
+  &quot;GroupId&quot;: -1276769280,
+  &quot;ColorType&quot;: 9
+}</pre></details><details><summary>Bãi bị che bí mật · source 1051</summary><pre>{
+  &quot;type&quot;: 26,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 26,
+    &quot;idType&quot;: 1
+  },
+  &quot;Id&quot;: -1121276695
+}</pre></details><details><summary>Bãi che bãi bí mật · source 1051</summary><pre>{
+  &quot;type&quot;: 27,
+  &quot;ID&quot;: {
+    &quot;stateType&quot;: 27,
+    &quot;idType&quot;: 1
+  },
+  &quot;Id&quot;: 592329034
+}</pre></details><h2>Hiển thị trap trên map</h2><aside>Map 3D và 2D có đủ nhãn nhận diện của 27 loại trạng thái. Prefab được dùng khi trích được hình học; trạng thái sinh hình động có nhãn/vùng đánh dấu. Colored Park dùng đúng slot material sàn/viền/đầu nối theo SetColor, không dùng nhãn BÃI. Capacity hiển thị 0/tổng theo trạng thái khởi tạo.</aside><a href="Data/state-rendering-qa.json">Kiểm tra coverage</a> · <a href="Data/colored-park-audit.json">Đối chiếu Colored Park</a><h2>Các điều kiện khác nhau cần giữ riêng</h2><div class="tablewrap"><table><thead><tr><th>So sánh</th><th>Bằng chứng</th></tr></thead><tbody><tr><td>Khóa bất kỳ / khóa theo màu</td><td><a href="Evidence/Native/029db4a8__Project_Scripts_Gameplay_States_LockedHolder_LockedHolder__OnMatchVehicles_28db4a8.c">OnMatchVehicles @ 029db4a8</a><br><a href="Evidence/Native/029edd08__Project_Scripts_Gameplay_States_ColorLockedHolder_ColorLockedHolder__OnMatchVehicles_28edd08.c">OnMatchVehicles @ 029edd08</a></td></tr><tr><td><img class="report-inline-icon" src="Images/Items/UI_Icon_Feature_StickyUnit.png" alt="Xe dính" loading="lazy">Xe dính / bắt vít</td><td><a href="Evidence/Classes/110.cs">_Project.Scripts.Gameplay.States.StickyUnit.StickyUnit</a><br><a href="Evidence/Classes/114.cs">_Project.Scripts.Gameplay.States.ScrewedUnit.ScrewedUnit</a></td></tr><tr><td>Rolling Park</td><td><a href="Evidence/Native/029d27bc__Project_Scripts_Gameplay_States_RollingParkHolder_RollingParkHolder__OnMatchVehicles_28d27bc.c">OnMatchVehicles @ 029d27bc</a></td></tr><tr><td>Danh mục trạng thái</td><td><a href="Evidence/Classes/32.cs">_Project.Scripts.StateType</a></td></tr></tbody></table></div><h2>Holder và màu xe</h2><div class="tablewrap"><table><thead><tr><th>HolderType</th><th>Giá trị</th></tr></thead><tbody><tr><td>Default</td><td>0</td></tr><tr><td>Tunnel</td><td>1</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/5.png" alt="ExtraHolder" loading="lazy">ExtraHolder</td><td>2</td></tr><tr><td>ExpandableHolder</td><td>3</td></tr><tr><td>OpenTunnel</td><td>4</td></tr><tr><td>SecretPark</td><td>5</td></tr><tr><td>ShrinkingHolder</td><td>6</td></tr></tbody></table></div><div class="tablewrap"><table><thead><tr><th>Màu</th><th>ID</th><th>_AlbedoColor</th><th>Material</th></tr></thead><tbody><tr><td><img class="icon" src="Images/UI/car-color-1.png" alt="Blue"> Blue</td><td>1</td><td>#0065e0</td><td>MAT_Car_Blue_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-2.png" alt="Brown"> Brown</td><td>2</td><td>#6c3b11</td><td>MAT_Car_Brown_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-18.png" alt="Bubblegum"> Bubblegum</td><td>18</td><td>#ff81b5</td><td>MAT_Car_Bubblegum_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-15.png" alt="Cherry"> Cherry</td><td>15</td><td>#59001a</td><td>MAT_Car_Cherry_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-16.png" alt="Cream"> Cream</td><td>16</td><td>#be9560</td><td>MAT_Car_Cream_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-3.png" alt="Cyan"> Cyan</td><td>3</td><td>#45add4</td><td>MAT_Car_Cyan_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-5.png" alt="DarkGreen"> DarkGreen</td><td>5</td><td>#00522d</td><td>MAT_Car_DarkGreen_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-4.png" alt="Green"> Green</td><td>4</td><td>#368e16</td><td>MAT_Car_Green_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-13.png" alt="Lilac"> Lilac</td><td>13</td><td>#7270ff</td><td>MAT_Car_Lilac_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-7.png" alt="Orange"> Orange</td><td>7</td><td>#ec6000</td><td>MAT_Car_Orange_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-8.png" alt="Pink"> Pink</td><td>8</td><td>#ec00c6</td><td>MAT_Car_Pink_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-9.png" alt="Purple"> Purple</td><td>9</td><td>#5b00d4</td><td>MAT_Car_Purple_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-10.png" alt="Red"> Red</td><td>10</td><td>#d40800</td><td>MAT_Car_Red_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-12.png" alt="White"> White</td><td>12</td><td>#a8b7c3</td><td>MAT_Car_White_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-14.png" alt="Yellow"> Yellow</td><td>14</td><td>#ffa900</td><td>MAT_Car_Yellow_2</td></tr><tr><td><img class="icon" src="Images/UI/car-color-17.png" alt="DarkBlue"> DarkBlue</td><td>17</td><td>#000c93</td><td>MAT_Car_DarkBlue_2</td></tr></tbody></table></div><footer>Dữ liệu nền từ APK 1.4.2; snapshot runtime 1.4.3 được đánh dấu trong từng mục. Giá trị local, mặc định code và dữ liệu đã nhận được ghi riêng. Báo cáo hoạt động offline; liên kết bằng chứng mở file trong cùng thư mục.</footer></main></body></html>

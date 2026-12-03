@@ -1,0 +1,39 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 36238786560
+  },
+  "m_Name": "UndoInfo",
+  "itemType": 4,
+  "itemName": "Undo",
+  "description": "Undo your last move",
+  "exchangePanelDescription": "Get extra Undo!",
+  "tooltipText": "Undo your last move",
+  "priority": 2,
+  "fallbacks": [],
+  "animationObjectType": 1051,
+  "effectValue": 1000,
+  "<Icons>k__BackingField": [
+    {
+      "iconType": 0,
+      "itemConsumeType": 0,
+      "icon": {
+        "m_FileID": 2,
+        "m_PathID": 1
+      }
+    },
+    {
+      "iconType": 0,
+      "itemConsumeType": 1,
+      "icon": {
+        "m_FileID": 2,
+        "m_PathID": 1
+      }
+    }
+  ]
+}

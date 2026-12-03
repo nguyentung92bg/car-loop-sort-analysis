@@ -1,0 +1,41 @@
+{
+  "events": [
+    {
+      "Type": 15,
+      "IsDurationIndependent": true,
+      "InactivityThresholdHours": 336,
+      "BoostedLevels": 10,
+      "MaxBoostedLevels": 10,
+      "BoostRewards": [
+        {
+          "amount": 2,
+          "Type": 1
+        }
+      ],
+      "Id": "comeback-boost-config-remote",
+      "Revision": 1,
+      "Version": {
+        "android": {
+          "min": "1.4.1",
+          "max": "5"
+        },
+        "iOS": {
+          "min": "1.4.1",
+          "max": "5"
+        }
+      },
+      "Period": {
+        "startDate": {
+          "dateTimeKind": 1,
+          "customRepeatProperties": {
+            "milestone": {}
+          }
+        },
+        "duration": -1
+      },
+      "MinActivationLevel": 16,
+      "name": "comeback-boost-config-remote"
+    }
+  ],
+  "name": "comeback-boost-calendar"
+}

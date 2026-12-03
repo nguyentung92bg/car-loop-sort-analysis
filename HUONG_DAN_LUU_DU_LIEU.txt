@@ -1,0 +1,88 @@
+LƯU DỮ LIỆU CAR SORT TRƯỚC / SAU KHI CHẠY GAME
+Package: com.duykanbakay.carconveyortransfer
+Mục tiêu: lấy config/cache/save thay đổi khi game tải event. Không cần mua hàng.
+
+1. CHUẨN BỊ
+- Giữ nguyên bản game, tài khoản và tiến trình trong cả hai lần chụp.
+- Không Clear data, gỡ/cài lại hoặc khôi phục snapshot emulator giữa before và after.
+- Nếu cần trạng thái trước lần mở game đầu tiên, dùng một cài đặt thử nghiệm riêng. Với máy đã chơi, before chỉ là trạng thái trước lần mở tiếp theo.
+- Dùng profile Android chủ sở hữu (user 0); helper dừng nếu đang ở profile khác.
+- Điện thoại: bật Developer options > USB debugging, cắm USB và chấp nhận hộp thoại RSA.
+- Emulator: bật ADB theo cài đặt emulator. Nếu cần adb connect, lấy đúng địa chỉ/cổng trong emulator, không đoán cổng.
+- Mở PowerShell trên PC và chạy:
+    & 'D:\AndroidSDK\platform-tools\adb.exe' devices -l
+  Cần một dòng serial có trạng thái device. unauthorized: xác nhận trên thiết bị. offline: kết nối lại. Danh sách trống: chưa kết nối.
+
+2. CHỌN CÁCH ĐỌC DỮ LIỆU RIÊNG
+- Emulator đã bật root: helper tự thử shell root, sau đó su. Chấp nhận quyền su trên emulator nếu được hỏi.
+- Emulator system image hỗ trợ adb root: có thể chạy adb root rồi adb wait-for-device trước khi capture. Helper không tự bật root hoặc thay cấu hình thiết bị.
+- Điện thoại đã root: helper dùng su -c; quyền phụ thuộc root manager.
+- Không root: run-as chỉ đọc được nếu ứng dụng được đánh dấu debuggable. USB debugging không tự biến APK release thành debuggable.
+- Nếu có lỗi "package not debuggable" và không có root: không lấy được /data/user/0/... bằng cách này. Có thể lấy bản PARTIAL bằng --mode external, nhưng thiếu shared_prefs/files/cache riêng nên có thể không đủ event config.
+- adb backup không phải phương án thay thế tin cậy: Android 12+ có hạn chế export app data; hệ thống backup cũng loại cache/no_backup trong nhiều luồng.
+
+3. THIẾT LẬP LỆNH POWERSHELL
+Chạy ba dòng sau trong cùng cửa sổ PowerShell:
+    $carPython = 'C:\Users\YOUR_USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe'
+    $carCapture = 'D:\APK Decompiler\IL2CPP Workbench\Analysis\Car Loop Sort\Scripts\capture_android.py'
+    $carAdb = 'D:\AndroidSDK\platform-tools\adb.exe'
+
+Nếu có nhiều thiết bị, thêm --serial 'SERIAL_THIET_BI' vào mỗi lệnh capture.
+
+4. LƯU BEFORE
+Không mở game ở bước này. Chạy:
+    & $carPython -X utf8 $carCapture capture before --adb $carAdb --note 'Before opening game; ghi level, phiên bản, mạng đang bật/tắt ở đây'
+
+Helper tự chọn root/su/run-as nếu khả dụng; đọc log theo PID nếu app đang chạy, force-stop đúng package để chụp dữ liệu ổn định, rồi lưu TAR. Với su trên LDPlayer, helper tạo TAR tạm tại /data/local/tmp rồi adb pull và xóa đúng file tạm; tránh PTY biến đổi byte nhị phân. App được giữ ở trạng thái dừng sau capture.
+Helper không xóa save, không cài lại, không tự mở game, không gửi dữ liệu lên mạng. Nó chỉ ghi/xóa file TAR tạm riêng ở /data/local/tmp khi cần tránh PTY của su.
+
+Kết quả mặc định:
+    D:\APK Decompiler\IL2CPP Workbench\Captures\Car Loop Sort\YYYYMMDD-HHMMSS-...-before\
+Ghi lại đường dẫn Snapshot mà lệnh in ra. snapshot.json phải có privateDataCaptured=true để xác nhận đã lấy dữ liệu riêng. Nếu privateDataCaptured=false thì chưa có bản chụp đầy đủ.
+
+5. MỞ GAME VÀ LƯU AFTER
+- Bật mạng trên thiết bị.
+- Mở game thủ công, chờ menu tải xong và biểu tượng event xuất hiện.
+- Chụp ảnh menu, tên event, thời gian còn lại, mốc thưởng và level hiện tại.
+- Mở Card Collection / Treasure Craze / các event khác đang có. Nếu event chưa xuất hiện thì ghi lại điều đó; không sửa save để ép mở.
+- Trở về menu để game có cơ hội ghi save. Đợi biểu tượng tải/lưu hoàn tất nếu có.
+- Chạy:
+    & $carPython -X utf8 $carCapture capture after --adb $carAdb --note 'After menu/config download; ghi event đã thấy và level ở đây'
+
+Nếu cần thêm trạng thái sau khi tương tác event: mở lại game, vào event, chơi một lượt hoặc mở một pack có sẵn, trở về menu rồi chạy:
+    & $carPython -X utf8 $carCapture capture after-event --adb $carAdb --note 'Ghi thao tác event đã thực hiện; không cần mua hàng'
+
+force-stop không đảm bảo dữ liệu chỉ nằm trong RAM đã được ghi ra đĩa. Vì vậy nên trở về menu trước khi capture; nếu config chỉ nằm RAM hoặc bị mã hóa, cần bước phân tích runtime riêng.
+
+6. SO SÁNH HAI BẢN
+Thay hai đường dẫn ví dụ bằng thư mục Snapshot thực tế:
+    & $carPython -X utf8 $carCapture diff 'D:\...\THU_MUC-before' 'D:\...\THU_MUC-after'
+
+diff.json nằm trong thư mục after, liệt kê file thêm/xóa/thay đổi theo SHA-256. Helper chỉ so sánh, không khôi phục hoặc ghi vào dữ liệu game.
+
+7. FILE CẦN GIỮ
+- private.tar: dữ liệu riêng, gồm shared_prefs, files, databases, cache/no_backup nếu có và đọc được.
+- external.tar: /sdcard/Android/data/<package> nếu đọc được.
+- manifest.json: tên file, kích thước, SHA-256 của từng archive.
+- snapshot.json: thời điểm UTC, thiết bị, mode, trạng thái thành công/thất bại từng phần.
+- package.txt: phiên bản và cấu hình package; device-clock.txt; android-version.txt.
+- app-logcat.txt: log của PID đang chạy trước lúc dừng app, nếu có. Logcat không đảm bảo chứa response config hoặc đủ log từ lần khởi động trước.
+- diff.json sau khi so sánh.
+- Ảnh màn hình và ghi chú level/event. Giữ các capture trong thư mục Captures để phân tích local; không đưa capture tài khoản vào ZIP báo cáo.
+
+8. KHÔNG ROOT / KHÔNG DEBUGGABLE
+Nếu chỉ cần lấy phần có thể truy cập:
+    & $carPython -X utf8 $carCapture capture before --adb $carAdb --mode external
+    (mở game và event thủ công)
+    & $carPython -X utf8 $carCapture capture after --adb $carAdb --mode external
+Đây là PARTIAL; external.tar cũng có thể thất bại do quyền/không có thư mục. Xem snapshot.json, không coi việc tạo được thư mục Snapshot là đã lấy đủ save.
+
+TÌNH TRẠNG KIỂM CHỨNG
+Đã kiểm chứng trên LDPlayer root: bản sau khi chơi có 298 file private và 21 file external. Đã phát hiện su PTY làm hỏng luồng TAR trực tiếp và sửa sang TAR trên thiết bị + adb pull. Bản BEFORE private đầu tiên bị lỗi được đánh dấu invalid; external BEFORE vẫn đọc được. Không coi đây là private baseline sạch trước lần mở đầu. Binary TAR phải có độ dài bội số512; manifest/diff được kiểm tra thêm bằng dữ liệu thử. Permission/su/tar có thể khác giữa emulator.
+
+TÀI LIỆU CHÍNH THỨC
+ADB và kết nối thiết bị: https://developer.android.com/tools/adb
+Device Explorer / giới hạn app không debuggable: https://developer.android.com/studio/debug/device-file-explorer
+Logcat: https://developer.android.com/tools/logcat
+Hạn chế adb backup Android 12: https://developer.android.com/about/versions/12/behavior-changes-12#adb-backup-restrictions
+Phạm vi Auto Backup / cache: https://developer.android.com/identity/data/autobackup

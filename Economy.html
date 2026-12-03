@@ -1,0 +1,111 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kinh tế · Car Loop Sort</title><link rel="stylesheet" href="report.css"></head><body><nav><img class="appicon" src="Images/icon.png" alt="Car Sort"><b>Car Loop Sort</b><small>APK 1.4.2 · Runtime 1.4.3</small><a class="" href="index.html">Tổng quan</a><a class="" href="Home.html">Home</a><a class="" href="IAP.html">Shop ở Home</a><a class="" href="Team.html">Team</a><a class="" href="Collection.html">Collection</a><a class="" href="Leaderboard.html">Leaderboard</a><a class="" href="Levels.html">Chi tiết level</a><a class="" href="Items.html">Vật thể & cơ chế</a><a class="" href="Boosters.html">Boosters</a><a class="active" href="Economy.html">Kinh tế</a><a class="" href="Ads.html">Quảng cáo</a><a class="" href="Events.html">Events</a><a class="" href="Daily.html">Daily & lịch</a><a class="" href="Analytics.html">Analytics</a><a class="" href="Progression.html">Khu vực & tiến trình</a></nav><main><header><div class="eyebrow">Phân tích từ APK · 03/12/2026</div><h1>Kinh tế</h1><p>com.duykanbakay.carconveyortransfer · Unity 2022.3.62f2 · ARM64 / IL2CPP</p></header><div class="gallery report-curated-gallery"><figure><img loading="lazy" src="Images/Items/0.png" alt="Coin"><figcaption>Coin</figcaption></figure><figure><img loading="lazy" src="Images/Items/1.png" alt="Life"><figcaption>Life</figcaption></figure><figure><img loading="lazy" src="Images/Items/1-time.png" alt="Life vô hạn"><figcaption>Life vô hạn</figcaption></figure><figure><img loading="lazy" src="Images/Items/2.png" alt="Shuffle"><figcaption>Shuffle</figcaption></figure><figure><img loading="lazy" src="Images/Items/6.png" alt="Remove Color"><figcaption>Remove Color</figcaption></figure></div><div class="stats"><article><b>480</b>Coin khởi tạo</article><article><b>5</b>Mạng tối đa local</article><article><b>30 phút</b>Hồi một mạng</article><article><b>40 coin</b>Thưởng fallback / rank</article></div><aside>40 coin là mặc định constructor của RemoteParameters cho cả Normal/Hard/VeryHard; server có thể thay qua LevelRewardConfig. Không dùng con số này làm giá trị live đã xác nhận. <a href="Evidence/Native/02a14ea4__GameCore_Scripts_Levels_RemoteParameters___ctor_2914ea4.c">.ctor @ 02a14ea4</a></aside><h2>Nguồn và nơi tiêu hao</h2><div class="tablewrap"><table><thead><tr><th>Hệ thống</th><th>Dữ liệu local / đường xử lý</th></tr></thead><tbody><tr><td>Inventory</td><td><div class="tablewrap"><table><thead><tr><th>Item</th><th>Ban đầu</th><th>Giới hạn</th><th>Mốc raw</th></tr></thead><tbody><tr><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">Coin</td><td>480</td><td>100000</td><td>0</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/1.png" alt="Life" loading="lazy">Life</td><td>5</td><td>5</td><td>0</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/2.png" alt="Shuffle" loading="lazy">Shuffle</td><td>2</td><td>10000</td><td>12</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/3.png" alt="ExtraCapacity" loading="lazy">ExtraCapacity</td><td>2</td><td>10000</td><td>15</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/4.png" alt="Undo" loading="lazy">Undo</td><td>2</td><td>10000</td><td>9</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/5.png" alt="ExtraHolder" loading="lazy">ExtraHolder</td><td>3</td><td>10000</td><td>-1</td></tr><tr><td><img class="report-inline-icon" src="Images/Items/6.png" alt="RemoveColor" loading="lazy">RemoveColor</td><td>2</td><td>10000</td><td>18</td></tr><tr><td>GrandLeagueToken</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div></td></tr><tr><td>Đổi booster / hồi phục</td><td><div class="tablewrap"><table><thead><tr><th>Exchange</th><th>Nhận</th><th>Trả</th><th>Nguồn</th></tr></thead><tbody><tr><td>UndoExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/4.png" alt="Undo" loading="lazy">3 × Undo</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">900 × Coin</td><td><a href="Evidence/Assets/0e3093d9ab8674253ad6eac0e6117f4b_1.json">Local asset</a></td></tr><tr><td>ShuffleExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/2.png" alt="Shuffle" loading="lazy">3 × Shuffle</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">1200 × Coin</td><td><a href="Evidence/Assets/1fe3da5370d884021b1c175fd6ef39e5_1.json">Local asset</a></td></tr><tr><td>ExtraCapacityExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/3.png" alt="ExtraCapacity" loading="lazy">2 × ExtraCapacity</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">1400 × Coin</td><td><a href="Evidence/Assets/6f8a55712f56a4d099bd759cbafd64e3_1.json">Local asset</a></td></tr><tr><td>ExtraLifeExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/1.png" alt="Life" loading="lazy">5 × Life</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">900 × Coin</td><td><a href="Evidence/Assets/a7954ed60fd1047f19113c1f3ce0e599_1.json">Local asset</a></td></tr><tr><td>ExtraHolderExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/5.png" alt="ExtraHolder" loading="lazy">3 × ExtraHolder</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">120 × Coin</td><td><a href="Evidence/Assets/bdd4e3288df55446f836c97eec18c257_1.json">Local asset</a></td></tr><tr><td>RemoveColorExchangeInfo</td><td><img class="report-inline-icon" src="Images/Items/6.png" alt="RemoveColor" loading="lazy">1 × RemoveColor</td><td><img class="report-inline-icon" src="Images/Items/0.png" alt="Coin" loading="lazy">1200 × Coin</td><td><a href="Evidence/Assets/c4047d824b96e4230ab751a8bc3a4a4a_1.json">Local asset</a></td></tr></tbody></table></div></td></tr><tr><td>Mạng</td><td>renewInterval=1800 giây; initialInfinityLifeDuration=0. Có CountBased, TimeBased, NonConsumable; phải giữ đơn vị của từng payload.</td></tr><tr><td>Trừ mạng</td><td>LifeSystem xử lý khi rời gameplay và lịch sử thua thỏa điều kiện; không thể diễn giải mọi lần mở level đều trừ một mạng. <a href="Evidence/Native/02cae394__GameCore_Modules_Economy_Scripts_Inventory_Life_LifeSystem__OnGameStatusChanged_2bae394.c">OnGameStatusChanged @ 02cae394</a></td></tr><tr><td>Thưởng theo rank</td><td>GetLevelRewards trả cặp coin và điểm; nhánh thường/hard/veryhard dùng hệ số điểm 1/3/5, nhánh Bonus coin0 và điểm1. <a href="Evidence/Native/02a14134__GameCore_Scripts_Levels_LevelSystem__GetLevelRewards_2914134.c">GetLevelRewards @ 02a14134</a></td></tr></tbody></table></div><h2>Quảng cáo đã tách riêng</h2><p><a href="Ads.html">Xem placement, gate thời gian, rewarded và các kịch bản quảng cáo</a>. Snapshot 1.4.3 nhận LevelRewardConfig: Normal/Hard/VeryHard đều 40 coin; không thay dữ liệu gốc 1.4.2 bằng giá trị runtime.</p><details><summary>InventoryLifeSystemConfig</summary><a href="Evidence/Assets/d6c6b461d099d4e409e9295266f156cd_1.json">JSON asset</a><pre>{
+  &quot;renewInterval&quot;: 1800,
+  &quot;initialInfinityLifeDuration&quot;: 0
+}</pre></details><details><summary>InventoryItemsConfig</summary><a href="Evidence/Assets/752d2a1a302f8459a99194ce0c93498b_1.json">JSON asset</a><pre>{
+  &quot;items&quot;: [
+    {
+      &quot;initialItem&quot;: {
+        &quot;itemType&quot;: 0,
+        &quot;itemConsumeType&quot;: 0,
+        &quot;amount&quot;: 480,
+        &quot;customDetails&quot;: {
+          &quot;m_FileID&quot;: 0,
+          &quot;m_PathID&quot;: 0
+        }
+      },
+      &quot;maxAmount&quot;: 100000,
+      &quot;unlockLevel&quot;: 0
+    },
+    {
+      &quot;initialItem&quot;: {
+        &quot;itemType&quot;: 1,
+        &quot;itemConsumeType&quot;: 0,
+        &quot;amount&quot;: 5,
+        &quot;customDetails&quot;: {
+          &quot;m_FileID&quot;: 0,
+          &quot;m_PathID&quot;: 0
+        }
+      },
+      &quot;maxAmount&quot;: 5,
+      &quot;unlockLevel&quot;: 0
+    },
+    {
+      &quot;initialItem&quot;: {
+        &quot;itemType&quot;: 2,
+        &quot;itemConsumeType&quot;: 0,
+        &quot;amount&quot;: 2,
+        &quot;customDetails&quot;: {
+          &quot;m_FileID&quot;: 0,
+          &quot;m_PathID&quot;: 0
+        }
+      },
+      &quot;maxAmount&quot;: 10000,
+      &quot;unlockLevel&quot;: 12
+    },
+    {
+      &quot;initialItem&quot;: {
+        &quot;itemType&quot;: 3,
+        &quot;itemConsumeType&quot;: 0,
+        &quot;amount&quot;: 2,
+        &quot;customDetails&quot;: {
+          &quot;m_FileID&quot;: 0,
+          &quot;m_PathID&quot;: 0
+        }
+      },
+      &quot;maxAmount&quot;: 10000,
+      &quot;unlockLevel&quot;: 15
+    },
+    {
+      &quot;initialItem&quot;: {
+        &quot;itemType&quot;: 4,
+        &quot;itemConsumeType&quot;: 0,
+        &quot;amount&quot;: 2,
+        &quot;customDetails&quot;: {
+          &quot;m_FileID&quot;: 0,
+          &quot;m_PathID&quot;: 0
+        }
+      },
+      &quot;maxAmount&quot;: 10000,
+      &quot;unlockLevel&quot;: 9
+    },
+    {
+      &quot;initialItem&quot;: {
+        &quot;itemType&quot;: 5,
+        &quot;itemConsumeType&quot;: 0,
+        &quot;amount&quot;: 3,
+        &quot;customDetails&quot;: {
+          &quot;m_FileID&quot;: 0,
+          &quot;m_PathID&quot;: 0
+        }
+      },
+      &quot;maxAmount&quot;: 10000,
+      &quot;unlockLevel&quot;: -1
+    },
+    {
+      &quot;initialItem&quot;: {
+        &quot;itemType&quot;: 6,
+        &quot;itemConsumeType&quot;: 0,
+        &quot;amount&quot;: 2,
+        &quot;customDetails&quot;: {
+          &quot;m_FileID&quot;: 0,
+          &quot;m_PathID&quot;: 0
+        }
+      },
+      &quot;maxAmount&quot;: 10000,
+      &quot;unlockLevel&quot;: 18
+    },
+    {
+      &quot;initialItem&quot;: {
+        &quot;itemType&quot;: 8,
+        &quot;itemConsumeType&quot;: 0,
+        &quot;amount&quot;: 0,
+        &quot;customDetails&quot;: {
+          &quot;m_FileID&quot;: 0,
+          &quot;m_PathID&quot;: 0
+        }
+      },
+      &quot;maxAmount&quot;: 0,
+      &quot;unlockLevel&quot;: 0
+    }
+  ]
+}</pre></details><footer>Dữ liệu nền từ APK 1.4.2; snapshot runtime 1.4.3 được đánh dấu trong từng mục. Giá trị local, mặc định code và dữ liệu đã nhận được ghi riêng. Báo cáo hoạt động offline; liên kết bằng chứng mở file trong cùng thư mục.</footer></main></body></html>

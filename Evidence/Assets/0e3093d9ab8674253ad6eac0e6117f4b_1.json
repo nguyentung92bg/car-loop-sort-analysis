@@ -1,0 +1,30 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 80178315264
+  },
+  "m_Name": "UndoExchangeInfo",
+  "receivedItem": {
+    "itemType": 4,
+    "itemConsumeType": 0,
+    "amount": 3,
+    "customDetails": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "cost": {
+    "itemType": 0,
+    "itemConsumeType": 0,
+    "amount": 900,
+    "customDetails": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "eventStatus": 0,
+  "assetTransferActive": true,
+  "transferSettings": {
+    "requestWindowMinutes": 1440,
+    "requestCooldownMinutes": 1440,
+    "dailySendLimit": 3
+  },
+  "dropSettings": {
+    "packs": [
+      {
+        "Type": 0,
+        "DropPoolInfoList": [
+          {
+            "minRarity": 1,
+            "dropCount": 2
+          }
+        ],
+        "PityInfo": {
+          "CardReplacementChances": [],
+          "SetCompletionChance": 0.0
+        }
+      },
+      {
+        "Type": 1,
+        "DropPoolInfoList": [
+          {
+            "minRarity": 1,
+            "dropCount": 3
+          }
+        ],
+        "PityInfo": {
+          "CardReplacementChances": [],
+          "SetCompletionChance": 0.0
+        }
+      },
+      {
+        "Type": 2,
+        "DropPoolInfoList": [
+          {
+            "minRarity": 1,
+            "dropCount": 4
+          }
+        ],
+        "PityInfo": {
+          "CardReplacementChances": [],
+          "SetCompletionChance": 0.0
+        }
+      },
+      {
+        "Type": 3,
+        "DropPoolInfoList": [
+          {
+            "minRarity": 3,
+            "dropCount": 1
+          },
+          {
+            "minRarity": 1,
+            "dropCount": 5
+          }
+        ],
+        "PityInfo": {
+          "CardReplacementChances": [
+            0.0,
+            0.333333343,
+            0.6666667,
+            1.0
+          ],
+          "SetCompletionChance": 0.8
+        }
+      },
+      {
+        "Type": 4,
+        "DropPoolInfoList": [
+          {
+            "minRarity": 3,
+            "dropCount": 1
+          },
+          {
+            "minRarity": 1,
+            "dropCount": 5
+          }
+        ],
+        "PityInfo": {
+          "CardReplacementChances": [
+            1.0
+          ],
+          "SetCompletionChance": 0.8
+        }
+      }
+    ],
+    "guaranteedNewCardsAtStart": 15,
+    "cardPools": [
+      {
+        "cards": [
+          {
+            "cardID": "Card_001",
+            "count": 6
+          },
+          {
+            "cardID": "Card_002",
+            "count": 6
+          },
+          {
+            "cardID": "Card_003",
+            "count": 6
+          },
+          {
+            "cardID": "Card_004",
+            "count": 6
+          },
+          {
+            "cardID": "Card_005",
+            "count": 6
+          },
+          {
+            "cardID": "Card_006",
+            "count": 6
+          },
+          {
+            "cardID": "Card_007",
+            "count": 4
+          },
+          {
+            "cardID": "Card_008",
+            "count": 4
+          },
+          {
+            "cardID": "Card_009",
+            "count": 4
+          },
+          {
+            "cardID": "Card_010",
+            "count": 6
+          },
+          {
+            "cardID": "Card_011",
+            "count": 6
+          },
+          {
+            "cardID": "Card_012",
+            "count": 6
+          },
+          {
+            "cardID": "Card_013",
+            "count": 6
+          },
+          {
+            "cardID": "Card_014",
+            "count": 6
+          },
+          {
+            "cardID": "Card_015",
+            "count": 4
+          },
+          {
+            "cardID": "Card_016",
+            "count": 4
+          },
+          {
+            "cardID": "Card_017",
+            "count": 4
+          },
+          {
+            "cardID": "Card_018",
+            "count": 4
+          },
+          {
+            "cardID": "Card_019",
+            "count": 6
+          },
+          {
+            "cardID": "Card_020",
+            "count": 6
+          },
+          {
+            "cardID": "Card_021",
+            "count": 6
+          },
+          {
+            "cardID": "Card_022",
+            "count": 6
+          },
+          {
+            "cardID": "Card_023",
+            "count": 4
+          },
+          {
+            "cardID": "Card_024",
+            "count": 4
+          },
+          {
+            "cardID": "Card_025",
+            "count": 4
+          },
+          {
+            "cardID": "Card_026",
+            "count": 4
+          },
+          {
+            "cardID": "Card_027",
+            "count": 4
+          },
+          {
+            "cardID": "Card_028",
+            "count": 6
+          },
+          {
+            "cardID": "Card_029",
+            "count": 6
+          },
+          {
+            "cardID": "Card_030",
+            "count": 6
+          },
+          {
+            "cardID": "Card_031",
+            "count": 4
+          },
+          {
+            "cardID": "Card_032",
+            "count": 4
+          },
+          {
+            "cardID": "Card_033",
+            "count": 4
+          },
+          {
+            "cardID": "Card_034",
+            "count": 4
+          },
+          {
+            "cardID": "Card_035",
+            "count": 3
+          },
+          {
+            "cardID": "Card_036",
+            "count": 3
+          },
+          {
+            "cardID": "Card_037",
+            "count": 6
+          },
+          {
+            "cardID": "Card_038",
+            "count": 6
+          },
+          {
+            "cardID": "Card_039",
+            "count": 4
+          },
+          {
+            "cardID": "Card_040",
+            "count": 4
+          },
+          {
+            "cardID": "Card_041",
+            "count": 4
+          },
+          {
+            "cardID": "Card_042",
+            "count": 4
+          },
+          {
+            "cardID": "Card_043",
+            "count": 3
+          },
+          {
+            "cardID": "Card_044",
+            "count": 3
+          },
+          {
+            "cardID": "Card_045",
+            "count": 1
+          },
+          {
+            "cardID": "Card_046",
+            "count": 6
+          },
+          {
+            "cardID": "Card_047",
+            "count": 6
+          },
+          {
+            "cardID": "Card_048",
+            "count": 4
+          },
+          {
+            "cardID": "Card_049",
+            "count": 4
+          },
+          {
+            "cardID": "Card_050",
+            "count": 4
+          },
+          {
+            "cardID": "Card_051",
+            "count": 4
+          },
+          {
+            "cardID": "Card_052",
+            "count": 3
+          },
+          {
+            "cardID": "Card_053",
+            "count": 3
+          },
+          {
+            "cardID": "Card_054",
+            "count": 1
+          },
+          {
+            "cardID": "Card_055",
+            "count": 6
+          },
+          {
+            "cardID": "Card_056",
+            "count": 4
+          },
+          {
+            "cardID": "Card_057",
+            "count": 4
+          },
+          {
+            "cardID": "Card_058",
+            "count": 4
+          },
+          {
+            "cardID": "Card_059",
+            "count": 4
+          },
+          {
+            "cardID": "Card_060",
+            "count": 4
+          },
+          {
+            "cardID": "Card_061",
+            "count": 3
+          },
+          {
+            "cardID": "Card_062",
+            "count": 3
+          },
+          {
+            "cardID": "Card_063",
+            "count": 1
+          },
+          {
+            "cardID": "Card_064",
+            "count": 4
+          },
+          {
+            "cardID": "Card_065",
+            "count": 4
+          },
+          {
+            "cardID": "Card_066",
+            "count": 4
+          },
+          {
+            "cardID": "Card_067",
+            "count": 4
+          },
+          {
+            "cardID": "Card_068",
+            "count": 3
+          },
+          {
+            "cardID": "Card_069",
+            "count": 3
+          },
+          {
+            "cardID": "Card_070",
+            "count": 3
+          },
+          {
+            "cardID": "Card_071",
+            "count": 1
+          },
+          {
+            "cardID": "Card_072",
+            "count": 1
+          },
+          {
+            "cardID": "Card_073",
+            "count": 4
+          },
+          {
+            "cardID": "Card_074",
+            "count": 4
+          },
+          {
+            "cardID": "Card_075",
+            "count": 3
+          },
+          {
+            "cardID": "Card_076",
+            "count": 3
+          },
+          {
+            "cardID": "Card_077",
+            "count": 3
+          },
+          {
+            "cardID": "Card_078",
+            "count": 3
+          },
+          {
+            "cardID": "Card_079",
+            "count": 3
+          },
+          {
+            "cardID": "Card_080",
+            "count": 1
+          },
+          {
+            "cardID": "Card_081",
+            "count": 1
+          },
+          {
+            "cardID": "Card_082",
+            "count": 4
+          },
+          {
+            "cardID": "Card_083",
+            "count": 3
+          },
+          {
+            "cardID": "Card_084",
+            "count": 3
+          },
+          {
+            "cardID": "Card_085",
+            "count": 3
+          },
+          {
+            "cardID": "Card_086",
+            "count": 3
+          },
+          {
+            "cardID": "Card_087",
+            "count": 3
+          },
+          {
+            "cardID": "Card_088",
+            "count": 3
+          },
+          {
+            "cardID": "Card_089",
+            "count": 1
+          },
+          {
+            "cardID": "Card_090",
+            "count": 1
+          },
+          {
+            "cardID": "Card_091",
+            "count": 3
+          },
+          {
+            "cardID": "Card_092",
+            "count": 3
+          },
+          {
+            "cardID": "Card_093",
+            "count": 3
+          },
+          {
+            "cardID": "Card_094",
+            "count": 3
+          },
+          {
+            "cardID": "Card_095",
+            "count": 3
+          },
+          {
+            "cardID": "Card_096",
+            "count": 3
+          },
+          {
+            "cardID": "Card_097",
+            "count": 1
+          },
+          {
+            "cardID": "Card_098",
+            "count": 1
+          },
+          {
+            "cardID": "Card_099",
+            "count": 1
+          },
+          {
+            "cardID": "Card_100",
+            "count": 3
+          },
+          {
+            "cardID": "Card_101",
+            "count": 3
+          },
+          {
+            "cardID": "Card_102",
+            "count": 3
+          },
+          {
+            "cardID": "Card_103",
+            "count": 3
+          },
+          {
+            "cardID": "Card_104",
+            "count": 3
+          },
+          {
+            "cardID": "Card_105",
+            "count": 3
+          },
+          {
+            "cardID": "Card_106",
+            "count": 1
+          },
+          {
+            "cardID": "Card_107",
+            "count": 1
+          },
+          {
+            "cardID": "Card_108",
+            "count": 1
+          }
+        ],
+        "TotalCardCount": 399,
+        "name": "DefaultCardPool",
+        "hideFlags": 0
+      }
+    ],
+    "name": "CardDropSettings",
+    "hideFlags": 0
+  },
+  "name": "Settings",
+  "hideFlags": 0
+}

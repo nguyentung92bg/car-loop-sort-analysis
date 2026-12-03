@@ -1,0 +1,1958 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Analytics · Car Loop Sort</title><link rel="stylesheet" href="report.css"></head><body><nav><img class="appicon" src="Images/icon.png" alt="Car Sort"><b>Car Loop Sort</b><small>APK 1.4.2 · Runtime 1.4.3</small><a class="" href="index.html">Tổng quan</a><a class="" href="Home.html">Home</a><a class="" href="IAP.html">Shop ở Home</a><a class="" href="Team.html">Team</a><a class="" href="Collection.html">Collection</a><a class="" href="Leaderboard.html">Leaderboard</a><a class="" href="Levels.html">Chi tiết level</a><a class="" href="Items.html">Vật thể & cơ chế</a><a class="" href="Boosters.html">Boosters</a><a class="" href="Economy.html">Kinh tế</a><a class="" href="Ads.html">Quảng cáo</a><a class="" href="Events.html">Events</a><a class="" href="Daily.html">Daily & lịch</a><a class="active" href="Analytics.html">Analytics</a><a class="" href="Progression.html">Khu vực & tiến trình</a></nav><main><header><div class="eyebrow">Phân tích từ APK · 03/12/2026</div><h1>Analytics</h1><p>com.duykanbakay.carconveyortransfer · Unity 2022.3.62f2 · ARM64 / IL2CPP</p></header><div class="gallery report-curated-gallery"><figure><img loading="lazy" src="Images/level6-corrected.png" alt="Bàn khởi tạo · minh họa ngữ cảnh board snapshot, không phải payload analytics"><figcaption>Bàn khởi tạo · minh họa ngữ cảnh board snapshot, không phải payload analytics</figcaption></figure></div><div class="stats"><article><b>226</b>Method logging đã đối chiếu</article><article><b>200</b>Board snapshots / level</article><article><b>20</b>Level / batch</article><article><b>OFF</b>Board logging runtime</article></div><aside><b>Hai lớp bằng chứng:</b> cấu hình và save thu trên <b>1.4.3/code178</b>; code/native đối chiếu từ <b>1.4.2/code165</b>. Chưa dump lại toàn bộ native 1.4.3. Lịch sử lưu trên client không chứng minh request đã tới server. Không coi các ví dụ payload là log mạng thực đã bắt.</aside><h2>Các luồng analytics</h2><div class="tablewrap"><table><thead><tr><th>Luồng</th><th>Vai trò</th><th>Mức độ xác nhận</th></tr></thead><tbody><tr><td>ElephantSDK.Params / Elephant APIs</td><td>Event gameplay, ad, IAP, inventory và live ops có context</td><td>Native 1.4.2 gọi API; không đồng nhất với payload thực gửi trên 1.4.3.</td></tr><tr><td>Firebase Analytics</td><td>Có nhánh FirebaseLog với tên/case và parameter riêng</td><td>Native + stringliteral; không gộp tên CamelCase và snake_case thành một event.</td></tr><tr><td>EventTrackingService</td><td>LogProgressionEvent và các model Parameter nội bộ</td><td>Có luồng code riêng; chưa bắt request để xác nhận retry/batch thực.</td></tr><tr><td>BoardStateLogger</td><td>Snapshot bàn chơi, booster và continuation theo level</td><td>Config runtime isEnabled=false; có schema nhưng chưa xác nhận upload đang bật.</td></tr><tr><td>Save / GameplayHistory</td><td>Level, attempts, state, duration và inventory gains đã lưu</td><td>Đã dump client; đây là bằng chứng trạng thái, không phải bằng chứng backend đã nhận analytics.</td></tr></tbody></table></div><h2>Danh mục event chính và field</h2><div class="tablewrap"><table><thead><tr><th>Method / trigger theo code</th><th>Tên / họ event</th><th>Field / context cần giữ</th><th>Nguồn</th></tr></thead><tbody><tr><td>LogLevelStarted<br>Bắt đầu lượt chơi</td><td>Elephant LevelStarted API; Firebase literal LevelStarted</td><td>level, originalLevel, coin, life, winStreak; Elephant thêm level_difficulty / level_try_count / last_fail_reason</td><td><a href="Evidence/AnnotatedNative/02a3a1c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelStarted_293a1c4.c">Native + string đã giải</a></td></tr><tr><td>LogLevelCompleted<br>Hoàn tất màn</td><td>LevelCompleted</td><td>level, originalLevel, life; maxCapacity / totalCapacity và các field context tùy nhánh</td><td><a href="Evidence/AnnotatedNative/02a3a8d8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelCompleted_293a8d8.c">Native + string đã giải</a></td></tr><tr><td>LogLevelFailed<br>Thất bại</td><td>LevelFailed</td><td>fail_reason / failReason, failCount, remaining_level_percentage / levelRemainingRatio, level_retry/go_home theo nhánh</td><td><a href="Evidence/AnnotatedNative/02a3aefc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelFailed_293aefc.c">Native + string đã giải</a></td></tr><tr><td>LogLevelPaused<br>Pause màn</td><td>Xem literal trong native</td><td>level / context theo handler</td><td><a href="Evidence/AnnotatedNative/02a3b850__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelPaused_293b850.c">Native + string đã giải</a></td></tr><tr><td>LogLevelResumed<br>Resume màn</td><td>Xem literal trong native</td><td>level / context theo handler</td><td><a href="Evidence/AnnotatedNative/02a3badc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelResumed_293badc.c">Native + string đã giải</a></td></tr><tr><td>LogBoosterUsed<br>Dùng booster</td><td>BoosterUsed / booster_used</td><td>booster_type, level, originalLevel, level_try_count, win_streak, remaining_level_percentage</td><td><a href="Evidence/AnnotatedNative/02a332ec__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterUsed_29332ec.c">Native + string đã giải</a></td></tr><tr><td>LogBoosterPurchased<br>Mua booster bằng luồng inventory</td><td>Xem native</td><td>type/source và context inventory; khác IAP tiền thật</td><td><a href="Evidence/AnnotatedNative/02a34020__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterPurchased_2934020.c">Native + string đã giải</a></td></tr><tr><td>Transaction<br>Thay đổi inventory / Life</td><td>heart_changed trong nhánh Life</td><td>change_source, change_count, final_count, is_inf_life, next_life_renew_time...</td><td><a href="Evidence/AnnotatedNative/02a32a70__GameCore_Scripts_EventTracking_EventLogger_EventLogger__Transaction_2932a70.c">Native + string đã giải</a></td></tr><tr><td>LogInAppPurchaseStart<br>Bắt đầu mua IAP</td><td>InAppPurchaseStart / iap_item_tapped</td><td>source, item_name, level, originalLevel</td><td><a href="Evidence/AnnotatedNative/02a38440__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseStart_2938440.c">Native + string đã giải</a></td></tr><tr><td>LogInAppPurchaseComplete<br>Mua IAP hoàn tất</td><td>InAppPurchaseComplete / iap_item_purchased</td><td>source, item_name, is_fallback và context product</td><td><a href="Evidence/AnnotatedNative/02a388b4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseComplete_29388b4.c">Native + string đã giải</a></td></tr><tr><td>LogInAppPurchaseFail<br>Mua IAP thất bại/hủy</td><td>InAppPurchaseFail / iap_item_failed</td><td>reason (có UserCancelled/Other), source, item_name</td><td><a href="Evidence/AnnotatedNative/02a38fd4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseFail_2938fd4.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdImpression<br>Rewarded impression</td><td>RewardedAdImpression / rw_ad_tapped</td><td>rewardedAdType, source, ecpm, counters session/day/allTime</td><td><a href="Evidence/AnnotatedNative/02a2f7fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdImpression_292f7fc.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdCompleted<br>Rewarded hoàn tất</td><td>RewardedAdCompleted / rw_ad_completed</td><td>rewardedAdReward, limits, completed counters, remaining_daily_limit</td><td><a href="Evidence/AnnotatedNative/02a30930__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdCompleted_2930930.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdNotCompleted<br>Rewarded không hoàn tất</td><td>RewardedAdNotCompleted / rw_ad_failed</td><td>source, rewardedAdType, level_difficulty</td><td><a href="Evidence/AnnotatedNative/02a31ae4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotCompleted_2931ae4.c">Native + string đã giải</a></td></tr><tr><td>LogRewardedAdNotFound<br>Rewarded thiếu fill</td><td>RewardedAdNotFound</td><td>rewardedAdType, displayed counters</td><td><a href="Evidence/AnnotatedNative/02a31e24__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotFound_2931e24.c">Native + string đã giải</a></td></tr><tr><td>LogInterstitialAdImpression<br>Interstitial impression</td><td>InterstitialAdImpression</td><td>ecpm, displayedAdCount</td><td><a href="Evidence/AnnotatedNative/02a2e8e4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdImpression_292e8e4.c">Native + string đã giải</a></td></tr><tr><td>LogInterstitialAdCompleted<br>Interstitial kết thúc</td><td>InterstitialAdCompleted</td><td>ecpm, completedAdCount, displayedAdCount</td><td><a href="Evidence/AnnotatedNative/02a2ebd8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdCompleted_292ebd8.c">Native + string đã giải</a></td></tr></tbody></table></div><aside>Một method có thể phát nhiều provider và nhiều tên event. Danh sách field phía trên là tổng hợp các nhánh trong method, không phải mọi provider đều có toàn bộ field đó. Nguồn annotated native hiển thị literal đã giải tại từng vị trí để đối chiếu tên/case chính xác.</aside><h2>Kịch bản analytics theo hành trình</h2><div class="tablewrap"><table><thead><tr><th>Kịch bản</th><th>Chuỗi cần kiểm tra</th><th>Điều kiện nghiệm thu / giới hạn</th></tr></thead><tbody><tr><td>AN-01 · thắng một màn</td><td>LevelStarted → tương tác/booster nếu có → LevelCompleted</td><td>Giữ ID nguồn, số level hiển thị và try count riêng; kiểm tra duration và inventory reward; không tự coi Save state=2 là một network event.</td></tr><tr><td>AN-02 · thua / retry</td><td>LevelStarted → LevelFailed → lựa chọn retry/quit → lượt mới</td><td>fail reason và remaining ratio phải có ngữ cảnh; không gộp lần thử vào một lượt.</td></tr><tr><td>AN-03 · rewarded</td><td>Offered/tapped → Impression → Completed hoặc NotCompleted/NotFound</td><td>Tách request, impression và grant; payout chỉ xác nhận bằng callback + inventory delta.</td></tr><tr><td>AN-04 · IAP</td><td>Start → Complete hoặc Fail/UserCancelled</td><td>Giữ platformID/product/source và cờ fallback; không thực hiện giao dịch để kiểm tra trong phiên này.</td></tr><tr><td>AN-05 · live ops</td><td>EventStarted → StageCompleted → RewardClaimed / EventFinished</td><td>Có method theo từng module. Config tải về không có nghĩa EventStarted đã được gọi trên tài khoản.</td></tr><tr><td>AN-06 · board snapshot</td><td>Collect snapshots → LevelInfoEntry → batch/upload nếu enabled</td><td>Config hiện false; không kết luận bug khi không có request /api/level-end.</td></tr></tbody></table></div><h2>Ví dụ payload để đọc schema</h2><pre>{
+  &quot;provider&quot;: &quot;Firebase (minh họa theo code, KHÔNG phải request đã bắt)&quot;,
+  &quot;event&quot;: &quot;LevelStarted&quot;,
+  &quot;parameters&quot;: {
+    &quot;level&quot;: 7,
+    &quot;originalLevel&quot;: 6,
+    &quot;coin&quot;: 640,
+    &quot;life&quot;: 5,
+    &quot;winStreak&quot;: 6
+  }
+}</pre><p>Các giá trị trong ví dụ là minh họa. Elephant gọi LevelStarted bằng các tham số/context riêng; không dùng wrapper minh họa này làm đặc tả wire format hoặc endpoint.</p><h2>BoardStateLogging · cấu hình thực nhận</h2><div class="tablewrap"><table><thead><tr><th>Trường</th><th>Giá trị runtime</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>isEnabled</td><td>False</td><td>False: không coi việc có lớp logger là đã bật gửi snapshot.</td></tr><tr><td>maxSnapshotsPerLevel</td><td>200</td><td>Ngưỡng config; không đảm bảo mỗi màn tạo đủ số snapshot này.</td></tr><tr><td>maxLevelInfoBatchSize</td><td>20</td><td>Kích thước batch level info tối đa.</td></tr><tr><td>maxStoredLevelLogFileCount</td><td>40</td><td>Giới hạn số file log level local.</td></tr><tr><td>apiURL</td><td>/api/level-end</td><td>Đường dẫn trong config; chưa gửi request thủ công hoặc kiểm chứng delivery.</td></tr></tbody></table></div><p><a href="Data/Runtime143/BoardStateLoggingConfig.json">JSON runtime</a></p><div class="tablewrap"><table><thead><tr><th>JSON key</th><th>Field code</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>LI</td><td>levelId</td><td>ID của level entry</td></tr><tr><td>OC</td><td>outcome</td><td>Kết quả</td></tr><tr><td>TS</td><td>startTimestamp</td><td>Timestamp bắt đầu</td></tr><tr><td>DUR</td><td>durationSeconds</td><td>Thời lượng</td></tr><tr><td>SNPS</td><td>snapshots</td><td>Snapshot được mã hóa/serialize thành chuỗi</td></tr><tr><td>UBN</td><td>usedBoosterName</td><td>Snapshot dùng booster</td></tr><tr><td>UOI</td><td>usedOfferItems</td><td>Danh sách item continuation đã dùng</td></tr></tbody></table></div><h2>Dữ liệu client quan sát được</h2><p>Snapshot 2026-12-03T07:28:11.379363+00:00 lưu LevelIndex=20, UniqueLevelID=21, LastCompletedUniqueLevelID=20. GameplayHistory dưới đây giữ trạng thái attempt/duration/gain nhưng không chứa ID tài khoản. Không suy một state code thành tên network event khi chưa đối chiếu enum/callback.</p><pre>[
+  {
+    &quot;visibleLevel&quot;: 1,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T06:58:40.009345Z&quot;
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 2,
+    &quot;originalLevelIndex&quot;: 1,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T06:59:07.756433Z&quot;,
+        &quot;duration&quot;: 46.19767
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 3,
+    &quot;originalLevelIndex&quot;: 2,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:00:20.502184Z&quot;,
+        &quot;duration&quot;: 9.195892,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 4,
+    &quot;originalLevelIndex&quot;: 3,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:01:06.675217Z&quot;,
+        &quot;duration&quot;: 5.08461,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 5,
+    &quot;originalLevelIndex&quot;: 4,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:01:53.882032Z&quot;,
+        &quot;duration&quot;: 26.5140076,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 6,
+    &quot;originalLevelIndex&quot;: 5,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:02:53.234749Z&quot;,
+        &quot;duration&quot;: 26.16156,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 7,
+    &quot;originalLevelIndex&quot;: 6,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:03:31.912556Z&quot;,
+        &quot;duration&quot;: 34.8204956,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 8,
+    &quot;originalLevelIndex&quot;: 7,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:04:39.910157Z&quot;,
+        &quot;duration&quot;: 29.1318665,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 9,
+    &quot;originalLevelIndex&quot;: 8,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:05:59.718519Z&quot;,
+        &quot;duration&quot;: 39.736908,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 10,
+    &quot;originalLevelIndex&quot;: 9,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:06:59.286644Z&quot;,
+        &quot;duration&quot;: 54.83844,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 11,
+    &quot;originalLevelIndex&quot;: 10,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:08:07.790778Z&quot;,
+        &quot;duration&quot;: 41.98871,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 12,
+    &quot;originalLevelIndex&quot;: 11,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:09:05.851189Z&quot;,
+        &quot;duration&quot;: 39.6064453,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 13,
+    &quot;originalLevelIndex&quot;: 12,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:09:57.05007Z&quot;,
+        &quot;duration&quot;: 44.4714355,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 14,
+    &quot;originalLevelIndex&quot;: 13,
+    &quot;levelRank&quot;: 1,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:10:59.991164Z&quot;,
+        &quot;duration&quot;: 41.2669067,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 15,
+    &quot;originalLevelIndex&quot;: 14,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:11:57.563254Z&quot;,
+        &quot;duration&quot;: 32.3599243,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 90
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 16,
+    &quot;originalLevelIndex&quot;: 15,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:21:56.057423Z&quot;,
+        &quot;duration&quot;: 58.026123,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 17,
+    &quot;originalLevelIndex&quot;: 16,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:23:06.311948Z&quot;,
+        &quot;duration&quot;: 54.5367432,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 18,
+    &quot;originalLevelIndex&quot;: 17,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:24:20.993793Z&quot;,
+        &quot;duration&quot;: 47.99414,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 19,
+    &quot;originalLevelIndex&quot;: 18,
+    &quot;levelRank&quot;: 2,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:25:22.945967Z&quot;,
+        &quot;duration&quot;: 84.7320557,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 20,
+    &quot;originalLevelIndex&quot;: 19,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 2,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:27:20.491903Z&quot;,
+        &quot;duration&quot;: 13.5380859,
+        &quot;inGameInventoryGains&quot;: {
+          &quot;Coin&quot;: 40
+        }
+      }
+    ]
+  },
+  {
+    &quot;visibleLevel&quot;: 21,
+    &quot;originalLevelIndex&quot;: 20,
+    &quot;attempts&quot;: [
+      {
+        &quot;state&quot;: 1,
+        &quot;attemptStartDate&quot;: &quot;2026-12-03T07:27:57.279892Z&quot;
+      }
+    ]
+  }
+]</pre><p><a href="Data/Runtime143/observations.json">Observations đã lọc định danh</a></p><h2>Tra cứu đầy đủ · Ads</h2><details><summary>LogRevenue</summary><a href="Evidence/AnnotatedNative/02a2e038__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRevenue_292e038.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;ad_unit_name&quot;,
+  &quot;ad_format&quot;,
+  &quot;AppLovin&quot;,
+  &quot;value&quot;,
+  &quot;ad_source&quot;,
+  &quot;currency&quot;,
+  &quot;USD&quot;,
+  &quot;ad_impression&quot;,
+  &quot;ad_platform&quot;
+]</pre></details><details><summary>LogBannerAdImpression</summary><a href="Evidence/AnnotatedNative/02a2e2fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBannerAdImpression_292e2fc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;position&quot;,
+  &quot;displayedAdCountInLevel&quot;,
+  &quot;displayedAdCount&quot;,
+  &quot;BannerAdImpression&quot;
+]</pre></details><details><summary>LogInterstitialAdImpression</summary><a href="Evidence/AnnotatedNative/02a2e8e4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdImpression_292e8e4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;displayedAdCount&quot;,
+  &quot;InterstitialAdImpression&quot;,
+  &quot;ecpm&quot;
+]</pre></details><details><summary>LogInterstitialAdCompleted</summary><a href="Evidence/AnnotatedNative/02a2ebd8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdCompleted_292ebd8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;displayedAdCount&quot;,
+  &quot;ecpm&quot;,
+  &quot;InterstitialAdCompleted&quot;,
+  &quot;completedAdCount&quot;
+]</pre></details><details><summary>LogInterstitialAdNotFound</summary><a href="Evidence/AnnotatedNative/02a2efb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdNotFound_292efb8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;displayedAdCount&quot;,
+  &quot;InterstitialAdNotFound&quot;
+]</pre></details><details><summary>LogInterstitialAdFound</summary><a href="Evidence/AnnotatedNative/02a2f1d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInterstitialAdFound_292f1d4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;ecpm&quot;,
+  &quot;isFirst&quot;,
+  &quot;dspName&quot;,
+  &quot;networkPlacement&quot;,
+  &quot;InterstitialAdFound&quot;,
+  &quot;networkName&quot;,
+  &quot;placement&quot;
+]</pre></details><details><summary>LogRewardedAdOffered</summary><a href="Evidence/AnnotatedNative/02a2f758__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdOffered_292f758.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[]</pre></details><details><summary>LogRewardedAdImpression</summary><a href="Evidence/AnnotatedNative/02a2f7fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdImpression_292f7fc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;ecpm&quot;,
+  &quot;displayedRewardedAdCountInSession&quot;,
+  &quot;source&quot;,
+  &quot;displayedRewardedAdCountAllTime&quot;,
+  &quot;level_difficulty&quot;,
+  &quot;rw_ad_tapped&quot;,
+  &quot;rewardedAdType&quot;,
+  &quot;RewardedAdImpression&quot;,
+  &quot;displayedRewardedAdCountInDay&quot;
+]</pre></details><details><summary>LogRewardedAdCompleted</summary><a href="Evidence/AnnotatedNative/02a30930__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdCompleted_2930930.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;ecpm&quot;,
+  &quot;displayedRewardedAdCountInSession&quot;,
+  &quot;source&quot;,
+  &quot;displayedRewardedAdCountAllTime&quot;,
+  &quot;level_difficulty&quot;,
+  &quot;rewardedAdType&quot;,
+  &quot;displayedRewardedAdCountInDay&quot;,
+  &quot;rewardedAdLimitInSession&quot;,
+  &quot;completedRewardedAdCountAllTime&quot;,
+  &quot;completedRewardedAdCountInSession&quot;,
+  &quot;rewardedAdReward&quot;,
+  &quot;RewardedAdCompleted&quot;,
+  &quot;remaining_daily_limit&quot;,
+  &quot;rw_ad_completed&quot;,
+  &quot;rewardedAdLimitInDay&quot;,
+  &quot;completedRewardedAdCountInDay&quot;
+]</pre></details><details><summary>LogRewardedAdNotCompleted</summary><a href="Evidence/AnnotatedNative/02a31ae4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotCompleted_2931ae4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;level_difficulty&quot;,
+  &quot;rewardedAdType&quot;,
+  &quot;RewardedAdNotCompleted&quot;,
+  &quot;rw_ad_failed&quot;
+]</pre></details><details><summary>LogRewardedAdNotFound</summary><a href="Evidence/AnnotatedNative/02a31e24__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdNotFound_2931e24.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;displayedRewardedAdCountInSession&quot;,
+  &quot;displayedRewardedAdCountAllTime&quot;,
+  &quot;rewardedAdType&quot;,
+  &quot;displayedRewardedAdCountInDay&quot;,
+  &quot;RewardedAdNotFound&quot;
+]</pre></details><details><summary>LogRewardedAdFound</summary><a href="Evidence/AnnotatedNative/02a322c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRewardedAdFound_29322c4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;ecpm&quot;,
+  &quot;isFirst&quot;,
+  &quot;dspName&quot;,
+  &quot;networkPlacement&quot;,
+  &quot;networkName&quot;,
+  &quot;placement&quot;,
+  &quot;RewardedAdFound&quot;
+]</pre></details><details><summary>LogNoAdsOfferShown</summary><a href="Evidence/AnnotatedNative/02a481d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogNoAdsOfferShown_29481d4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;offer_shown&quot;,
+  &quot;type&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogNoAdsOfferAccepted</summary><a href="Evidence/AnnotatedNative/02a4832c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogNoAdsOfferAccepted_294832c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;item_name&quot;,
+  &quot;type&quot;,
+  &quot;offer_accepted&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogNoAdsOfferRejected</summary><a href="Evidence/AnnotatedNative/02a484f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogNoAdsOfferRejected_29484f8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;type&quot;,
+  &quot;offer_rejected&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><h2>Tra cứu đầy đủ · Live ops & khác</h2><details><summary>Transaction</summary><a href="Evidence/AnnotatedNative/02a32a70__GameCore_Scripts_EventTracking_EventLogger_EventLogger__Transaction_2932a70.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;free_heart_amount&quot;,
+  &quot;max_count&quot;,
+  &quot;life_refill_time&quot;,
+  &quot;change_source&quot;,
+  &quot;final_count&quot;,
+  &quot; - originalLevelId&quot;,
+  &quot;inf_life_finish_time&quot;,
+  &quot; - &quot;,
+  &quot;next_life_renew_time&quot;,
+  &quot;is_inf_life&quot;,
+  &quot;heart_changed&quot;,
+  &quot;change_count&quot;,
+  &quot;heart_changed &gt; &quot;
+]</pre></details><details><summary>LogExtraLivesClicked</summary><a href="Evidence/AnnotatedNative/02a35244__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogExtraLivesClicked_2935244.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;free_heart_amount&quot;,
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;ExtraLivesClicked&quot;,
+  &quot;heartrefill_clicked&quot;,
+  &quot;heart_count&quot;
+]</pre></details><details><summary>LogExtraLivesCantAfford</summary><a href="Evidence/AnnotatedNative/02a35e80__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogExtraLivesCantAfford_2935e80.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;free_heart_amount&quot;,
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;heart_count&quot;,
+  &quot;heartrefill_cantafford&quot;,
+  &quot;ExtraLivesCantAfford&quot;
+]</pre></details><details><summary>LogWithInventoryParams</summary><a href="Evidence/AnnotatedNative/02a38e8c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogWithInventoryParams_2938e8c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogJourneyEvent</summary><a href="Evidence/AnnotatedNative/02a3980c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyEvent_293980c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogJourneyUnlocked</summary><a href="Evidence/AnnotatedNative/02a39928__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyUnlocked_2939928.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;journey_unlocked&quot;,
+  &quot;journey_id&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogJourneyRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a399e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyRewardClaimed_29399e8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;journey_id&quot;,
+  &quot;journey_reward_claimed&quot;,
+  &quot;reward_step&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogJourneyOldUserRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a39bd0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyOldUserRewardClaimed_2939bd0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;journey_id&quot;,
+  &quot;journey_reward_claimed&quot;,
+  &quot;reward_step&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogJourneySelected</summary><a href="Evidence/AnnotatedNative/02a39cb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneySelected_2939cb8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;journey_id&quot;,
+  &quot;journey_selected&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogJourneyPanelInteraction</summary><a href="Evidence/AnnotatedNative/02a39d78__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogJourneyPanelInteraction_2939d78.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;journey_id&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCardCollection</summary><a href="Evidence/AnnotatedNative/02a3c278__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollection_293c278.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;
+]</pre></details><details><summary>LogCardCollectionStarted</summary><a href="Evidence/AnnotatedNative/02a3c474__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarted_293c474.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_started&quot;
+]</pre></details><details><summary>LogCardCollectionFinished</summary><a href="Evidence/AnnotatedNative/02a3c4c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionFinished_293c4c0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_finished&quot;
+]</pre></details><details><summary>LogCardCollectionCompleted</summary><a href="Evidence/AnnotatedNative/02a3c650__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCompleted_293c650.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_completed&quot;
+]</pre></details><details><summary>LogCardCollectionRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a3c69c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionRewardClaimed_293c69c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_reward_claimed&quot;
+]</pre></details><details><summary>LogCardCollectionSetCompleted</summary><a href="Evidence/AnnotatedNative/02a3c6e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionSetCompleted_293c6e8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_set_completed&quot;
+]</pre></details><details><summary>LogCardCollectionSetRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a3c7dc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionSetRewardClaimed_293c7dc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_set_reward_claimed&quot;
+]</pre></details><details><summary>LogCardCollectionPackOpened</summary><a href="Evidence/AnnotatedNative/02a3c8d0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionPackOpened_293c8d0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_card_pack_opened&quot;
+]</pre></details><details><summary>LogCardCollectionCardCollected</summary><a href="Evidence/AnnotatedNative/02a3c9cc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardCollected_293c9cc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_duplicate_card_found&quot;,
+  &quot;collection_unique_card_found&quot;
+]</pre></details><details><summary>LogCardCollectionCardRequested</summary><a href="Evidence/AnnotatedNative/02a3caf0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardRequested_293caf0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_card_requested&quot;
+]</pre></details><details><summary>LogCardCollectionCardReceived</summary><a href="Evidence/AnnotatedNative/02a3cbf8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardReceived_293cbf8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_card_received&quot;
+]</pre></details><details><summary>LogCardCollectionCardSent</summary><a href="Evidence/AnnotatedNative/02a3cd00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionCardSent_293cd00.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_card_sent&quot;
+]</pre></details><details><summary>LogCardCollectionStarShopPanelOpened</summary><a href="Evidence/AnnotatedNative/02a3ce08__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarShopPanelOpened_293ce08.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_starchest_panel_opened&quot;
+]</pre></details><details><summary>LogCardCollectionStarShopPanelClosed</summary><a href="Evidence/AnnotatedNative/02a3cea0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarShopPanelClosed_293cea0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_starchest_panel_closed&quot;
+]</pre></details><details><summary>LogCardCollectionStarChestClaimed</summary><a href="Evidence/AnnotatedNative/02a3cf38__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionStarChestClaimed_293cf38.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_starchest_claimed&quot;
+]</pre></details><details><summary>LogCardCollectionScreenOpened</summary><a href="Evidence/AnnotatedNative/02a3d020__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionScreenOpened_293d020.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_screen_opened&quot;
+]</pre></details><details><summary>LogCardCollectionScreenClosed</summary><a href="Evidence/AnnotatedNative/02a3d06c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionScreenClosed_293d06c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_id&quot;,
+  &quot;collection_type&quot;,
+  &quot;grand&quot;,
+  &quot;normal&quot;,
+  &quot;collection_screen_closed&quot;
+]</pre></details><details><summary>LogCardCollectionSetViewed</summary><a href="Evidence/AnnotatedNative/02a3d0b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCardCollectionSetViewed_293d0b8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;collection_set_viewed&quot;,
+  &quot;card-&quot;
+]</pre></details><details><summary>LogCoinRushEventStarted</summary><a href="Evidence/AnnotatedNative/02a3d3d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushEventStarted_293d3d4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;treasure_craze_id&quot;,
+  &quot;segment_name&quot;,
+  &quot;treasure_craze_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCoinRushEventFinished</summary><a href="Evidence/AnnotatedNative/02a3d53c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushEventFinished_293d53c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;treasure_craze_id&quot;,
+  &quot;segment_name&quot;,
+  &quot;treasure_craze_finished&quot;,
+  &quot;last_unlocked_step&quot;
+]</pre></details><details><summary>LogCoinRushStageCompleted</summary><a href="Evidence/AnnotatedNative/02a3d798__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushStageCompleted_293d798.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;treasure_craze_id&quot;,
+  &quot;segment_name&quot;,
+  &quot;treasure_craze_step_unlocked&quot;,
+  &quot;step&quot;
+]</pre></details><details><summary>LogCoinRushRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a3db18__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushRewardClaimed_293db18.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;treasure_craze_id&quot;,
+  &quot;segment_name&quot;,
+  &quot;step&quot;,
+  &quot;treasure_craze_reward_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCoinRushMultipleRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a3dcb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushMultipleRewardClaimed_293dcb8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;treasure_craze_id&quot;,
+  &quot;segment_name&quot;,
+  &quot;step&quot;,
+  &quot;treasure_craze_reward_claimed_all&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCoinRushPanelOpened</summary><a href="Evidence/AnnotatedNative/02a3de74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushPanelOpened_293de74.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;treasure_craze_id&quot;,
+  &quot;segment_name&quot;,
+  &quot;last_unlocked_step&quot;,
+  &quot;treasure_craze_popup_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCoinRushPanelClosed</summary><a href="Evidence/AnnotatedNative/02a3e0a0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushPanelClosed_293e0a0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;treasure_craze_id&quot;,
+  &quot;segment_name&quot;,
+  &quot;last_unlocked_step&quot;,
+  &quot;treasure_craze_popup_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinEvent</summary><a href="Evidence/AnnotatedNative/02a3e510__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinEvent_293e510.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinEventStarted</summary><a href="Evidence/AnnotatedNative/02a3e62c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinEventStarted_293e62c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;drive_in_cinema_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinFinished</summary><a href="Evidence/AnnotatedNative/02a3e6fc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinFinished_293e6fc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;last_step&quot;,
+  &quot;drive_in_cinema_finished&quot;,
+  &quot;time_out&quot;,
+  &quot;finish_reason&quot;,
+  &quot;completed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinStreakChanged</summary><a href="Evidence/AnnotatedNative/02a3e998__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinStreakChanged_293e998.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;previous_multiplier&quot;,
+  &quot;level_fail_count&quot;,
+  &quot;drive_in_cinema_event_streak_changed&quot;,
+  &quot;level_win_count&quot;,
+  &quot;current_multiplier&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinProgressChanged</summary><a href="Evidence/AnnotatedNative/02a3ebdc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinProgressChanged_293ebdc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;final_amount&quot;,
+  &quot;amount&quot;,
+  &quot;drive_in_cinema_progress&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinCoinSpend</summary><a href="Evidence/AnnotatedNative/02a3ee04__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinCoinSpend_293ee04.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;stage_no&quot;,
+  &quot;drive_in_cinema_id&quot;,
+  &quot;streak_no&quot;,
+  &quot;fail_no&quot;,
+  &quot;start_date&quot;,
+  &quot;win_no&quot;,
+  &quot;remaining_time&quot;,
+  &quot;consecutive_win_count&quot;,
+  &quot;drive_in_cinema_coin_spend&quot;,
+  &quot;event_time&quot;,
+  &quot;spend_source&quot;,
+  &quot;max_consecutive_win_count&quot;
+]</pre></details><details><summary>LogCollectAndWinStageRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a3f1f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinStageRewardClaimed_293f1f0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;drive_in_cinema_reward_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinStageCompleted</summary><a href="Evidence/AnnotatedNative/02a3f2f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinStageCompleted_293f2f8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;level_win_count&quot;,
+  &quot;drive_in_cinema_step_completed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinKeepPlaying</summary><a href="Evidence/AnnotatedNative/02a3f44c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinKeepPlaying_293f44c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;stage_no&quot;,
+  &quot;drive_in_cinema_id&quot;,
+  &quot;streak_no&quot;,
+  &quot;fail_no&quot;,
+  &quot;start_date&quot;,
+  &quot;win_no&quot;,
+  &quot;remaining_time&quot;,
+  &quot;consecutive_win_count&quot;,
+  &quot;event_time&quot;,
+  &quot;max_consecutive_win_count&quot;,
+  &quot;drive_in_cinema_keep_playing&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinTutorialStarted</summary><a href="Evidence/AnnotatedNative/02a3f7c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinTutorialStarted_293f7c8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;drive_in_cinema_tutorial_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinTutorialFinished</summary><a href="Evidence/AnnotatedNative/02a3f898__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinTutorialFinished_293f898.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;drive_in_cinema_tutorial_finished&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinPanelOpened</summary><a href="Evidence/AnnotatedNative/02a3f968__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinPanelOpened_293f968.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;drive_in_cinema_event_screen_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinInfoPanelShowed</summary><a href="Evidence/AnnotatedNative/02a3fa88__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinInfoPanelShowed_293fa88.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;drive_in_cinema_event_info_showed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogCollectAndWinPanelClosed</summary><a href="Evidence/AnnotatedNative/02a3fba8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCollectAndWinPanelClosed_293fba8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;drive_in_cinema_popup_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogEndgameTournamentStarted</summary><a href="Evidence/AnnotatedNative/02a3fda0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndgameTournamentStarted_293fda0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;start_date&quot;,
+  &quot;remaining_time&quot;,
+  &quot;end_game_started&quot;,
+  &quot;egt_id&quot;,
+  &quot;egt_index&quot;,
+  &quot;is_first&quot;,
+  &quot;last_egt_index&quot;,
+  &quot;first_egt_index&quot;,
+  &quot;participation&quot;
+]</pre></details><details><summary>LogEgtStarted</summary><a href="Evidence/AnnotatedNative/02a400f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtStarted_29400f8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;egt_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogEndgameTournamentFinished</summary><a href="Evidence/AnnotatedNative/02a40160__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndgameTournamentFinished_2940160.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;egt_id&quot;,
+  &quot;rewardDetails&quot;,
+  &quot;round&quot;,
+  &quot;end_game_finished&quot;,
+  &quot;place&quot;,
+  &quot;rewardClaimDateUnixMilliseconds&quot;,
+  &quot;finish_date&quot;,
+  &quot;score&quot;,
+  &quot;rewardClaimRankDetails&quot;,
+  &quot;first_round&quot;,
+  &quot;first_start_date&quot;
+]</pre></details><details><summary>LogEgtFinished</summary><a href="Evidence/AnnotatedNative/02a4067c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtFinished_294067c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;{&quot;,
+  &quot;}&quot;,
+  &quot;,&quot;,
+  &quot;egt_finished&quot;,
+  &quot;rank&quot;,
+  &quot;bucket_id&quot;,
+  &quot;bucket_scores&quot;
+]</pre></details><details><summary>LogEgtProgress</summary><a href="Evidence/AnnotatedNative/02a40d28__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtProgress_2940d28.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;final_amount&quot;,
+  &quot;amount&quot;,
+  &quot;egt_progress&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogEgtRankChanged</summary><a href="Evidence/AnnotatedNative/02a40e2c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtRankChanged_2940e2c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;prev_rank&quot;,
+  &quot;egt_rank_changed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogEgtRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a40f30__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtRewardClaimed_2940f30.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;egt_reward_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogEgtPanelOpened</summary><a href="Evidence/AnnotatedNative/02a41008__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtPanelOpened_2941008.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;egt_panel_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogEgtPanelClosed</summary><a href="Evidence/AnnotatedNative/02a412b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtPanelClosed_29412b8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;egt_panel_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogEgtInfoShowed</summary><a href="Evidence/AnnotatedNative/02a41388__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtInfoShowed_2941388.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;egt_info_showed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogEgtTutorialPopupShowed</summary><a href="Evidence/AnnotatedNative/02a41458__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEgtTutorialPopupShowed_2941458.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;egt_tutorial_popup_showed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRaceEvent</summary><a href="Evidence/AnnotatedNative/02a414f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEvent_29414f0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;tournament_id&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRaceEventStarted</summary><a href="Evidence/AnnotatedNative/02a41694__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventStarted_2941694.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;tournament_id&quot;,
+  &quot;_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRaceEventFinished</summary><a href="Evidence/AnnotatedNative/02a417d0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventFinished_29417d0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;tournament_id&quot;,
+  &quot;_finished&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRaceEventTutorialStarted</summary><a href="Evidence/AnnotatedNative/02a41970__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventTutorialStarted_2941970.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;tournament_id&quot;,
+  &quot;_tutorial_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRaceEventTutorialFinished</summary><a href="Evidence/AnnotatedNative/02a41aac__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventTutorialFinished_2941aac.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;tournament_id&quot;,
+  &quot;_tutorial_finished&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRaceEventPanelOpened</summary><a href="Evidence/AnnotatedNative/02a41be8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventPanelOpened_2941be8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;tournament_id&quot;,
+  &quot;_panel_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRaceEventPanelClosed</summary><a href="Evidence/AnnotatedNative/02a41d68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventPanelClosed_2941d68.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;tournament_id&quot;,
+  &quot;_panel_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRaceEventRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a41ee8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventRewardClaimed_2941ee8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;tournament_id&quot;,
+  &quot;_reward_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRaceEventRankChanged</summary><a href="Evidence/AnnotatedNative/02a42068__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRaceEventRankChanged_2942068.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;rank&quot;,
+  &quot;prev_rank&quot;,
+  &quot;tournament_id&quot;,
+  &quot;_rank_changed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassActivated</summary><a href="Evidence/AnnotatedNative/02a4227c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassActivated_294227c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;battle_pass_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassDeactivated</summary><a href="Evidence/AnnotatedNative/02a42350__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassDeactivated_2942350.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;final_step&quot;,
+  &quot;battle_pass_finished&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassProgress</summary><a href="Evidence/AnnotatedNative/02a424a0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassProgress_29424a0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;final_amount&quot;,
+  &quot;amount&quot;,
+  &quot;battle_pass_progress&quot;
+]</pre></details><details><summary>LogSeasonalPassStageUnlocked</summary><a href="Evidence/AnnotatedNative/02a4261c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassStageUnlocked_294261c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;battle_pass_step_unlocked&quot;
+]</pre></details><details><summary>LogSeasonalPassRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a42790__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassRewardClaimed_2942790.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;reward_type&quot;,
+  &quot;battle_pass_reward_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassScreenOpened</summary><a href="Evidence/AnnotatedNative/02a42aa0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassScreenOpened_2942aa0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;battle_pass_screen_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassScreenClosed</summary><a href="Evidence/AnnotatedNative/02a42bf0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassScreenClosed_2942bf0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;battle_pass_screen_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassInfoShowed</summary><a href="Evidence/AnnotatedNative/02a42d40__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassInfoShowed_2942d40.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;battle_pass_info_showed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassBankProgress</summary><a href="Evidence/AnnotatedNative/02a42e90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassBankProgress_2942e90.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;final_amount&quot;,
+  &quot;amount&quot;,
+  &quot;battle_pass_bank_progress&quot;
+]</pre></details><details><summary>LogSeasonalPassBankClaimed</summary><a href="Evidence/AnnotatedNative/02a430ac__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassBankClaimed_29430ac.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;amount&quot;,
+  &quot;battle_pass_bank_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassBankCompleted</summary><a href="Evidence/AnnotatedNative/02a431b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassBankCompleted_29431b8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;battle_pass_bank_completed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassLastChanceRejected</summary><a href="Evidence/AnnotatedNative/02a43614__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassLastChanceRejected_2943614.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;battle_pass_last_chance_rejected&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassUnclaimedRewardsClaimed</summary><a href="Evidence/AnnotatedNative/02a436e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassUnclaimedRewardsClaimed_29436e8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;final_step&quot;,
+  &quot;battle_pass_unclaimed_rewards_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassTutorialStarted</summary><a href="Evidence/AnnotatedNative/02a438f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassTutorialStarted_29438f0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;battle_pass_tutorial_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassTutorialFinished</summary><a href="Evidence/AnnotatedNative/02a439c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassTutorialFinished_29439c0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;battle_pass_tutorial_finished&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedRace</summary><a href="Evidence/AnnotatedNative/02a43ba0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedRace_2943ba0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupStarted</summary><a href="Evidence/AnnotatedNative/02a43c44__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStarted_2943c44.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupFinished</summary><a href="Evidence/AnnotatedNative/02a43c90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupFinished_2943c90.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;time_out&quot;,
+  &quot;completed&quot;,
+  &quot;speed_cup_finished&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupTutorialStarted</summary><a href="Evidence/AnnotatedNative/02a44078__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupTutorialStarted_2944078.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_tutorial_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupTutorialFinished</summary><a href="Evidence/AnnotatedNative/02a440c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupTutorialFinished_29440c4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_tutorial_finished&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupScreenOpened</summary><a href="Evidence/AnnotatedNative/02a44110__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupScreenOpened_2944110.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_screen_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupScreenClosed</summary><a href="Evidence/AnnotatedNative/02a4415c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupScreenClosed_294415c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_screen_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupInfoShowed</summary><a href="Evidence/AnnotatedNative/02a441a8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupInfoShowed_29441a8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_info_showed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupMapOpened</summary><a href="Evidence/AnnotatedNative/02a441f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupMapOpened_29441f4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_map_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupMapClosed</summary><a href="Evidence/AnnotatedNative/02a4428c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupMapClosed_294428c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_map_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupStageStarted</summary><a href="Evidence/AnnotatedNative/02a44324__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStageStarted_2944324.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_stage_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSpeedCupStageCompleted</summary><a href="Evidence/AnnotatedNative/02a44420__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStageCompleted_2944420.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_stage_completed&quot;
+]</pre></details><details><summary>LogSpeedCupStageEliminated</summary><a href="Evidence/AnnotatedNative/02a44638__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupStageEliminated_2944638.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_stage_eliminated&quot;
+]</pre></details><details><summary>LogSpeedCupRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a44850__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSpeedCupRewardClaimed_2944850.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;speed_cup_reward_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPathEventStarted</summary><a href="Evidence/AnnotatedNative/02a44bc4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathEventStarted_2944bc4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;step_count&quot;,
+  &quot;segment&quot;,
+  &quot;streak_tower_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPathEventFinished</summary><a href="Evidence/AnnotatedNative/02a44d9c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathEventFinished_2944d9c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;last_step&quot;,
+  &quot;time_out&quot;,
+  &quot;finish_reason&quot;,
+  &quot;completed&quot;,
+  &quot;last_segment&quot;,
+  &quot;event_completion_rate&quot;,
+  &quot;streak_tower_finished&quot;,
+  &quot;last_stage&quot;
+]</pre></details><details><summary>LogStreakPathScoreChanged</summary><a href="Evidence/AnnotatedNative/02a451e8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathScoreChanged_29451e8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;streak_tower_step_changed&quot;,
+  &quot;final_step_no&quot;,
+  &quot;stage&quot;,
+  &quot;step_change_amount&quot;
+]</pre></details><details><summary>LogStreakPathStageCompleted</summary><a href="Evidence/AnnotatedNative/02a45490__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathStageCompleted_2945490.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;level_win_count&quot;,
+  &quot;segment&quot;,
+  &quot;stage&quot;,
+  &quot;streak_tower_stage_completed&quot;
+]</pre></details><details><summary>LogStreakPathCoinSpend</summary><a href="Evidence/AnnotatedNative/02a4565c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathCoinSpend_294565c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;segment_no&quot;,
+  &quot;stage_no&quot;,
+  &quot;step_no&quot;,
+  &quot;start_date&quot;,
+  &quot;remaining_time&quot;,
+  &quot;consecutive_win_count&quot;,
+  &quot;spend_source&quot;,
+  &quot;event_type&quot;,
+  &quot;streak_tower_id&quot;,
+  &quot;streak_tower_coin_spend&quot;
+]</pre></details><details><summary>LogStreakPathStageRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a459c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathStageRewardClaimed_29459c8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;stage&quot;,
+  &quot;streak_tower_reward_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPathKeepPlaying</summary><a href="Evidence/AnnotatedNative/02a45bdc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathKeepPlaying_2945bdc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;segment_no&quot;,
+  &quot;stage_no&quot;,
+  &quot;step_no&quot;,
+  &quot;start_date&quot;,
+  &quot;remaining_time&quot;,
+  &quot;consecutive_win_count&quot;,
+  &quot;event_type&quot;,
+  &quot;streak_tower_id&quot;,
+  &quot;streak_tower_keep_playing&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPathTutorialStarted</summary><a href="Evidence/AnnotatedNative/02a45ed8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathTutorialStarted_2945ed8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;streak_tower_tutorial_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPathTutorialFinished</summary><a href="Evidence/AnnotatedNative/02a45fb0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathTutorialFinished_2945fb0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;streak_tower_tutorial_finished&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPathPanelOpened</summary><a href="Evidence/AnnotatedNative/02a46088__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathPanelOpened_2946088.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;streak_tower_screen_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPathPanelClosed</summary><a href="Evidence/AnnotatedNative/02a46160__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathPanelClosed_2946160.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;streak_tower_screen_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPathInfoPanelShowed</summary><a href="Evidence/AnnotatedNative/02a46238__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPathInfoPanelShowed_2946238.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;streak_tower_info_showed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPowerStepChanged</summary><a href="Evidence/AnnotatedNative/02a46310__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerStepChanged_2946310.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;superbooster_step_changed&quot;,
+  &quot;previous_step&quot;
+]</pre></details><details><summary>LogStreakPowerActivated</summary><a href="Evidence/AnnotatedNative/02a4643c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerActivated_294643c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;superbooster_activated&quot;
+]</pre></details><details><summary>LogStreakPowerLost</summary><a href="Evidence/AnnotatedNative/02a464f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerLost_29464f4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;superbooster_lost&quot;
+]</pre></details><details><summary>LogStreakPowerTutorialStarted</summary><a href="Evidence/AnnotatedNative/02a465ac__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerTutorialStarted_29465ac.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;superbooster_tutorial_started&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPowerTutorialFinished</summary><a href="Evidence/AnnotatedNative/02a46634__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerTutorialFinished_2946634.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;superbooster_tutorial_finished&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPowerPanelOpened</summary><a href="Evidence/AnnotatedNative/02a466bc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerPanelOpened_29466bc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;superbooster_popup_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPowerPanelClosed</summary><a href="Evidence/AnnotatedNative/02a4678c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerPanelClosed_294678c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;superbooster_popup_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogStreakPowerInfoPanelShowed</summary><a href="Evidence/AnnotatedNative/02a4685c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStreakPowerInfoPanelShowed_294685c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;superbooster_info_showed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogGoldenHolderUsed</summary><a href="Evidence/AnnotatedNative/02a4692c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGoldenHolderUsed_294692c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;goldenholder_used&quot;,
+  &quot;holder_capacity&quot;,
+  &quot;car_amount&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogGoldenHolderCapacityDropped</summary><a href="Evidence/AnnotatedNative/02a46a50__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGoldenHolderCapacityDropped_2946a50.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;previous_capacity&quot;,
+  &quot;final_capacity&quot;,
+  &quot;goldenholder_capacity_drop&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogGoldenHolderClosed</summary><a href="Evidence/AnnotatedNative/02a46b74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGoldenHolderClosed_2946b74.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;previous_capacity&quot;,
+  &quot;goldenholder_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoop</summary><a href="Evidence/AnnotatedNative/02a46d08__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoop_2946d08.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopStarted</summary><a href="Evidence/AnnotatedNative/02a46f74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopStarted_2946f74.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;_started&quot;,
+  &quot;segment&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopJoined</summary><a href="Evidence/AnnotatedNative/02a46fc4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopJoined_2946fc4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_joined&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopProgressCompleted</summary><a href="Evidence/AnnotatedNative/02a472c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopProgressCompleted_29472c8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_progress_completed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopFinished</summary><a href="Evidence/AnnotatedNative/02a47364__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopFinished_2947364.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;_finished&quot;,
+  &quot;Chest&quot;
+]</pre></details><details><summary>LogTeamCoopForcedClaim</summary><a href="Evidence/AnnotatedNative/02a47770__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopForcedClaim_2947770.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;_forced_claim&quot;
+]</pre></details><details><summary>LogTeamCoopProgress</summary><a href="Evidence/AnnotatedNative/02a47a40__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopProgress_2947a40.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_progress&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopChestClaimed</summary><a href="Evidence/AnnotatedNative/02a47b28__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopChestClaimed_2947b28.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_chest_claimed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopChestUnlocked</summary><a href="Evidence/AnnotatedNative/02a47c14__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopChestUnlocked_2947c14.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_chest_unlocked&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopRewardClaimed</summary><a href="Evidence/AnnotatedNative/02a47d00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopRewardClaimed_2947d00.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;_reward_claimed&quot;,
+  &quot;segment&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopPopupOpened</summary><a href="Evidence/AnnotatedNative/02a47e00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopPopupOpened_2947e00.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_popup_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopPopupClosed</summary><a href="Evidence/AnnotatedNative/02a47e50__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopPopupClosed_2947e50.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_popup_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopJoinTapped</summary><a href="Evidence/AnnotatedNative/02a47ea0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopJoinTapped_2947ea0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_join_tapped&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopTutorialStarted</summary><a href="Evidence/AnnotatedNative/02a47ef0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopTutorialStarted_2947ef0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;_tutorial_started&quot;,
+  &quot;segment&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopTutorialFinished</summary><a href="Evidence/AnnotatedNative/02a47f40__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopTutorialFinished_2947f40.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;_tutorial_finished&quot;,
+  &quot;segment&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopScreen</summary><a href="Evidence/AnnotatedNative/02a47f90__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopScreen_2947f90.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopEventScreenOpened</summary><a href="Evidence/AnnotatedNative/02a48090__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopEventScreenOpened_2948090.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_event_screen_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopEventScreenClosed</summary><a href="Evidence/AnnotatedNative/02a480d8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopEventScreenClosed_29480d8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_event_screen_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCoopInfoShowed</summary><a href="Evidence/AnnotatedNative/02a48120__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCoopInfoShowed_2948120.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;event_id&quot;,
+  &quot;segment&quot;,
+  &quot;_info_showed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogRemoteDataRequest</summary><a href="Evidence/AnnotatedNative/02a48650__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRemoteDataRequest_2948650.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;RemoteDataRequested&quot;
+]</pre></details><details><summary>LogRemoteDataReceived</summary><a href="Evidence/AnnotatedNative/02a4872c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRemoteDataReceived_294872c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;duration&quot;,
+  &quot;RemoteDataReceived&quot;,
+  &quot;occuredIssue&quot;
+]</pre></details><details><summary>LogProfileOpened</summary><a href="Evidence/AnnotatedNative/02a488f0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileOpened_29488f0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;profile_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogProfileClosed</summary><a href="Evidence/AnnotatedNative/02a48978__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileClosed_2948978.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;profile_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogProfileViewed</summary><a href="Evidence/AnnotatedNative/02a48a00__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileViewed_2948a00.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;profile_viewed&quot;,
+  &quot;Unknown&quot;,
+  &quot;viewed_social_id&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogProfileAvatarChanged</summary><a href="Evidence/AnnotatedNative/02a48b0c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileAvatarChanged_2948b0c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;new_avatar_id&quot;,
+  &quot;old_avatar_id&quot;,
+  &quot;profile_avatar_changed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogProfileNameChanged</summary><a href="Evidence/AnnotatedNative/02a48bfc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileNameChanged_2948bfc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;old_username&quot;,
+  &quot;new_username&quot;,
+  &quot;profile_name_changed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogProfileFrameChanged</summary><a href="Evidence/AnnotatedNative/02a48cec__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogProfileFrameChanged_2948cec.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;old_frame_id&quot;,
+  &quot;profile_frame_changed&quot;,
+  &quot;new_frame_id&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogFirstSession</summary><a href="Evidence/AnnotatedNative/02a48ddc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogFirstSession_2948ddc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;FirstSession&quot;
+]</pre></details><details><summary>LogFirstOpen</summary><a href="Evidence/AnnotatedNative/02a48eb8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogFirstOpen_2948eb8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;FirstOpen&quot;
+]</pre></details><details><summary>LogSessionInfoAsync</summary><a href="Evidence/AnnotatedNative/02a48f94__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSessionInfoAsync_2948f94.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[]</pre></details><details><summary>LogSessionActive</summary><a href="Evidence/AnnotatedNative/02a49034__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSessionActive_2949034.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[]</pre></details><details><summary>LogLoadingSceneStarted</summary><a href="Evidence/AnnotatedNative/02a491b0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLoadingSceneStarted_29491b0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;LoadingSceneStarted&quot;
+]</pre></details><details><summary>LogLoadingSceneCompleted</summary><a href="Evidence/AnnotatedNative/02a4928c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLoadingSceneCompleted_294928c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;duration&quot;,
+  &quot;LoadingSceneCompleted&quot;
+]</pre></details><details><summary>LogWinAnimationStarted</summary><a href="Evidence/AnnotatedNative/02a493b0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogWinAnimationStarted_29493b0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;LevelWinAnimationStarted&quot;
+]</pre></details><details><summary>LogWinAnimationCompleted</summary><a href="Evidence/AnnotatedNative/02a4948c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogWinAnimationCompleted_294948c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;step&quot;,
+  &quot;duration&quot;,
+  &quot;LevelWinAnimationFinished&quot;
+]</pre></details><details><summary>LogStoreOpened</summary><a href="Evidence/AnnotatedNative/02a49618__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStoreOpened_2949618.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;coin&quot;,
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;home&quot;,
+  &quot;StoreOpened&quot;,
+  &quot;iap_store_opened&quot;
+]</pre></details><details><summary>LogStoreClosed</summary><a href="Evidence/AnnotatedNative/02a49a18__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogStoreClosed_2949a18.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;duration&quot;,
+  &quot;StoreClosed&quot;
+]</pre></details><details><summary>LogTeamScreenOpened</summary><a href="Evidence/AnnotatedNative/02a49c68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamScreenOpened_2949c68.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;team_screen_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamListShowed</summary><a href="Evidence/AnnotatedNative/02a49cf0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamListShowed_2949cf0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;team_list_showed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamSearchPopupOpened</summary><a href="Evidence/AnnotatedNative/02a49db4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamSearchPopupOpened_2949db4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;team_search_popup_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamSearchPopupClosed</summary><a href="Evidence/AnnotatedNative/02a49e3c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamSearchPopupClosed_2949e3c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;team_search_popup_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamSearched</summary><a href="Evidence/AnnotatedNative/02a49ec4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamSearched_2949ec4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;keyword&quot;,
+  &quot;team_searched&quot;,
+  &quot;search_source&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamCreated</summary><a href="Evidence/AnnotatedNative/02a49fb4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamCreated_2949fb4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;team_frame_id&quot;,
+  &quot;required_level&quot;,
+  &quot;team_created&quot;,
+  &quot;team_avatar_id&quot;,
+  &quot;Public&quot;,
+  &quot;team_name&quot;,
+  &quot;team_description&quot;,
+  &quot;Private&quot;,
+  &quot;team_type&quot;,
+  &quot;capacity_fill_rate&quot;
+]</pre></details><details><summary>LogTeamColeaderPromoted</summary><a href="Evidence/AnnotatedNative/02a4a260__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamColeaderPromoted_294a260.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;promoted_social_id&quot;,
+  &quot;team_coleader_promoted&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamColeaderDemoted</summary><a href="Evidence/AnnotatedNative/02a4a354__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamColeaderDemoted_294a354.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;demoted_social_id&quot;,
+  &quot;team_coleader_demoted&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamUserKicked</summary><a href="Evidence/AnnotatedNative/02a4a448__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamUserKicked_294a448.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_user_kicked&quot;,
+  &quot;kicked_social_id&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamMessageSent</summary><a href="Evidence/AnnotatedNative/02a4a53c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamMessageSent_294a53c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_message_sent&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamLeft</summary><a href="Evidence/AnnotatedNative/02a4a5f8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamLeft_294a5f8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_left&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamJoinRequested</summary><a href="Evidence/AnnotatedNative/02a4a6f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoinRequested_294a6f4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_join_requested&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamJoined</summary><a href="Evidence/AnnotatedNative/02a4a7b8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoined_294a7b8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_joined&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamMemberListOpened</summary><a href="Evidence/AnnotatedNative/02a4a874__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamMemberListOpened_294a874.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_member_list_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamInfoOpened</summary><a href="Evidence/AnnotatedNative/02a4a930__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamInfoOpened_294a930.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;Unknown&quot;,
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_info_opened&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamInfoClosed</summary><a href="Evidence/AnnotatedNative/02a4aa48__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamInfoClosed_294aa48.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;Unknown&quot;,
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_info_closed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamJoinRequestAccepted</summary><a href="Evidence/AnnotatedNative/02a4ab60__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoinRequestAccepted_294ab60.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;accepted_social_id&quot;,
+  &quot;accepted_score&quot;,
+  &quot;team_join_request_accepted&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamJoinRequestDeclined</summary><a href="Evidence/AnnotatedNative/02a4ac80__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamJoinRequestDeclined_294ac80.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;declined_social_id&quot;,
+  &quot;team_join_request_declined&quot;,
+  &quot;declined_score&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamAvatarChanged</summary><a href="Evidence/AnnotatedNative/02a4ada0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamAvatarChanged_294ada0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;new_avatar_id&quot;,
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_avatar_changed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamFrameChanged</summary><a href="Evidence/AnnotatedNative/02a4ae94__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamFrameChanged_294ae94.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;new_frame_id&quot;,
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_frame_changed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamDescriptionChanged</summary><a href="Evidence/AnnotatedNative/02a4af88__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamDescriptionChanged_294af88.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;new_description&quot;,
+  &quot;team_description_changed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamRequirementsChanged</summary><a href="Evidence/AnnotatedNative/02a4b0a0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamRequirementsChanged_294b0a0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;new_required_level&quot;,
+  &quot;team_requirements_changed&quot;,
+  &quot;old_required_level&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamTypeChanged</summary><a href="Evidence/AnnotatedNative/02a4b1c0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamTypeChanged_294b1c0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;team_type_changed&quot;,
+  &quot;new_type&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamHeartRefillRequested</summary><a href="Evidence/AnnotatedNative/02a4b2b4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamHeartRefillRequested_294b2b4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;free_heart_amount&quot;,
+  &quot;capacity_fill_rate&quot;,
+  &quot;heart_amount&quot;,
+  &quot;max_heart_amount&quot;,
+  &quot;team_heartrefill_requested&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamHeartRefillHelped</summary><a href="Evidence/AnnotatedNative/02a4b43c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamHeartRefillHelped_294b43c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;helped_social_id&quot;,
+  &quot;team_heartrefill_helped&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTeamChatStatusChanged</summary><a href="Evidence/AnnotatedNative/02a4b530__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTeamChatStatusChanged_294b530.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;capacity_fill_rate&quot;,
+  &quot;On&quot;,
+  &quot;new_status&quot;,
+  &quot;Off&quot;,
+  &quot;team_chat_status_changed&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogTutorialStepStarted</summary><a href="Evidence/AnnotatedNative/02a4b654__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialStepStarted_294b654.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;_&quot;,
+  &quot;step&quot;,
+  &quot;stepIndex&quot;,
+  &quot;stepName&quot;,
+  &quot;TutorialStepStarted&quot;,
+  &quot;tutorialName&quot;,
+  &quot;StepStarted&quot;
+]</pre></details><details><summary>LogTutorialCompleted</summary><a href="Evidence/AnnotatedNative/02a4ba74__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialCompleted_294ba74.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;_&quot;,
+  &quot;tutorialName&quot;,
+  &quot;TutorialCompleted&quot;,
+  &quot;Completed&quot;
+]</pre></details><details><summary>LogTutorialActivatedManually</summary><a href="Evidence/AnnotatedNative/02a4bd48__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogTutorialActivatedManually_294bd48.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;_&quot;,
+  &quot;tutorialName&quot;,
+  &quot;TutorialActivatedManually&quot;,
+  &quot;ActivatedManually&quot;
+]</pre></details><h2>Tra cứu đầy đủ · Level & gameplay</h2><details><summary>LogLifeChanged</summary><a href="Evidence/AnnotatedNative/02a32bb0__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLifeChanged_2932bb0.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;free_heart_amount&quot;,
+  &quot;max_count&quot;,
+  &quot;life_refill_time&quot;,
+  &quot;change_source&quot;,
+  &quot;final_count&quot;,
+  &quot; - originalLevelId&quot;,
+  &quot;inf_life_finish_time&quot;,
+  &quot; - &quot;,
+  &quot;next_life_renew_time&quot;,
+  &quot;is_inf_life&quot;,
+  &quot;heart_changed&quot;,
+  &quot;change_count&quot;,
+  &quot;heart_changed &gt; &quot;
+]</pre></details><details><summary>LogBoosterUsed</summary><a href="Evidence/AnnotatedNative/02a332ec__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterUsed_29332ec.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;originalLevel&quot;,
+  &quot;win_streak&quot;,
+  &quot;BoosterUsed&quot;,
+  &quot;booster_type&quot;,
+  &quot;level&quot;,
+  &quot;level_try_count&quot;,
+  &quot;booster_used&quot;,
+  &quot;remaining_level_percentage&quot;
+]</pre></details><details><summary>LogBoosterCantAfford</summary><a href="Evidence/AnnotatedNative/02a3496c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterCantAfford_293496c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;originalLevel&quot;,
+  &quot;win_streak&quot;,
+  &quot;booster_type&quot;,
+  &quot;level&quot;,
+  &quot;level_try_count&quot;,
+  &quot;remaining_level_percentage&quot;,
+  &quot;BoosterCantAfford&quot;,
+  &quot;booster_cantafford&quot;
+]</pre></details><details><summary>LogEndGameOfferClicked</summary><a href="Evidence/AnnotatedNative/02a3633c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferClicked_293633c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;coin&quot;,
+  &quot;heart&quot;,
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;EndGameOfferClicked&quot;,
+  &quot;keep_playing_clicked&quot;,
+  &quot;level_type&quot;
+]</pre></details><details><summary>LogEndGameOfferCantAfford</summary><a href="Evidence/AnnotatedNative/02a36e54__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferCantAfford_2936e54.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;originalLevel&quot;,
+  &quot;win_streak&quot;,
+  &quot;level&quot;,
+  &quot;level_try_count&quot;,
+  &quot;remaining_level_percentage&quot;,
+  &quot;offer_stage&quot;,
+  &quot;no_possible_move&quot;,
+  &quot;fail_reason&quot;,
+  &quot;keep_playing_cantafford&quot;,
+  &quot;EndGameOfferCantAfford&quot;
+]</pre></details><details><summary>LogEndGameOfferRejected</summary><a href="Evidence/AnnotatedNative/02a3732c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferRejected_293732c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot; - originalLevelId&quot;,
+  &quot; - &quot;,
+  &quot;originalLevel&quot;,
+  &quot;win_streak&quot;,
+  &quot;level&quot;,
+  &quot;level_try_count&quot;,
+  &quot;remaining_level_percentage&quot;,
+  &quot;offer_stage&quot;,
+  &quot;no_possible_move&quot;,
+  &quot;fail_reason&quot;,
+  &quot;keep_playing_rejected &gt; &quot;,
+  &quot;keep_playing_rejected&quot;,
+  &quot;EndGameOfferRejected&quot;
+]</pre></details><details><summary>LogIncompleteGameQuit</summary><a href="Evidence/AnnotatedNative/02a37a34__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogIncompleteGameQuit_2937a34.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;coin&quot;,
+  &quot;heart&quot;,
+  &quot; - originalLevelId&quot;,
+  &quot; - &quot;,
+  &quot;level_type&quot;,
+  &quot;ingame_quit&quot;,
+  &quot;ingame_quit &gt; &quot;
+]</pre></details><details><summary>LogLevelStarted</summary><a href="Evidence/AnnotatedNative/02a3a1c4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelStarted_293a1c4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;coin&quot;,
+  &quot;originalLevel&quot;,
+  &quot;win_streak&quot;,
+  &quot;level&quot;,
+  &quot;level_try_count&quot;,
+  &quot;last_fail_reason&quot;,
+  &quot;winStreak&quot;,
+  &quot;LevelStarted&quot;,
+  &quot;life&quot;
+]</pre></details><details><summary>LogLevelCompleted</summary><a href="Evidence/AnnotatedNative/02a3a8d8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelCompleted_293a8d8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;originalLevel&quot;,
+  &quot;win_streak&quot;,
+  &quot;level&quot;,
+  &quot;level_try_count&quot;,
+  &quot;last_fail_reason&quot;,
+  &quot;life&quot;,
+  &quot;maxCapacity&quot;,
+  &quot;LevelCompleted&quot;,
+  &quot;totalCapacity&quot;
+]</pre></details><details><summary>LogLevelFailed</summary><a href="Evidence/AnnotatedNative/02a3aefc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelFailed_293aefc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;coin&quot;,
+  &quot;originalLevel&quot;,
+  &quot;win_streak&quot;,
+  &quot;level&quot;,
+  &quot;level_try_count&quot;,
+  &quot;remaining_level_percentage&quot;,
+  &quot;levelRemainingRatio&quot;,
+  &quot;no_possible_move&quot;,
+  &quot;fail_reason&quot;,
+  &quot;winStreak&quot;,
+  &quot;life&quot;,
+  &quot;level_retry&quot;,
+  &quot;go_home&quot;,
+  &quot;failCount&quot;,
+  &quot;LevelFailed&quot;,
+  &quot;failReason&quot;
+]</pre></details><details><summary>LogLevelPaused</summary><a href="Evidence/AnnotatedNative/02a3b850__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelPaused_293b850.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;GamePaused&quot;
+]</pre></details><details><summary>LogLevelResumed</summary><a href="Evidence/AnnotatedNative/02a3badc__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogLevelResumed_293badc.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;GameResumed&quot;
+]</pre></details><details><summary>LogGiveUpClicked</summary><a href="Evidence/AnnotatedNative/02a3bd68__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogGiveUpClicked_293bd68.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;win_streak&quot;,
+  &quot;level_try_count&quot;,
+  &quot;remaining_level_percentage&quot;,
+  &quot;fail_reason&quot;,
+  &quot;level_retry&quot;,
+  &quot;go_home&quot;,
+  &quot;giveup_clicked&quot;
+]</pre></details><details><summary>LogFirstLevelOpened</summary><a href="Evidence/AnnotatedNative/02a490d4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogFirstLevelOpened_29490d4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;FirstLevelOpened&quot;
+]</pre></details><h2>Tra cứu đầy đủ · IAP</h2><details><summary>LogBoosterPurchased</summary><a href="Evidence/AnnotatedNative/02a34020__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogBoosterPurchased_2934020.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;originalLevel&quot;,
+  &quot;win_streak&quot;,
+  &quot;booster_type&quot;,
+  &quot;level&quot;,
+  &quot;level_try_count&quot;,
+  &quot;remaining_level_percentage&quot;,
+  &quot;booster_purchased&quot;,
+  &quot;BoosterPurchased&quot;,
+  &quot;grant_type&quot;
+]</pre></details><details><summary>LogExtraLivesPurchased</summary><a href="Evidence/AnnotatedNative/02a357f4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogExtraLivesPurchased_29357f4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;coin&quot;,
+  &quot;free_heart_amount&quot;,
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;grant_type&quot;,
+  &quot;rewarded&quot;,
+  &quot;final_heart_count&quot;,
+  &quot;heartrefill_purchased&quot;,
+  &quot;prev_heart_count&quot;,
+  &quot;ExtraLivesPurchased&quot;
+]</pre></details><details><summary>LogEndGameOfferPurchased</summary><a href="Evidence/AnnotatedNative/02a36784__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogEndGameOfferPurchased_2936784.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;level_difficulty&quot;,
+  &quot;coin&quot;,
+  &quot;originalLevel&quot;,
+  &quot;win_streak&quot;,
+  &quot;level&quot;,
+  &quot;level_try_count&quot;,
+  &quot;remaining_level_percentage&quot;,
+  &quot;grant_type&quot;,
+  &quot;rewarded&quot;,
+  &quot;EndGameOfferPurchased&quot;,
+  &quot;offer_stage&quot;,
+  &quot;keep_playing_reason&quot;,
+  &quot;levelRemainingRatio&quot;,
+  &quot;no_possible_move&quot;,
+  &quot;fail_reason&quot;,
+  &quot;iap&quot;,
+  &quot;keep_playing_purchased&quot;
+]</pre></details><details><summary>LogInAppPurchaseStart</summary><a href="Evidence/AnnotatedNative/02a38440__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseStart_2938440.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;Purchase&quot;,
+  &quot;InAppPurchaseStart&quot;,
+  &quot;item_name&quot;,
+  &quot;Pack&quot;,
+  &quot;iap_item_tapped&quot;
+]</pre></details><details><summary>LogInAppPurchaseComplete</summary><a href="Evidence/AnnotatedNative/02a388b4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseComplete_29388b4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;Purchase&quot;,
+  &quot;item_name&quot;,
+  &quot;Pack&quot;,
+  &quot;iap_item_purchased&quot;,
+  &quot;InAppPurchaseComplete&quot;,
+  &quot;is_fallback&quot;,
+  &quot;FALSE&quot;,
+  &quot;TRUE&quot;
+]</pre></details><details><summary>LogRestoredPurchases</summary><a href="Evidence/AnnotatedNative/02a38d98__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogRestoredPurchases_2938d98.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;FALSE&quot;,
+  &quot;TRUE&quot;,
+  &quot;is_restored&quot;,
+  &quot;restored_purchases&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogInAppPurchaseFail</summary><a href="Evidence/AnnotatedNative/02a38fd4__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogInAppPurchaseFail_2938fd4.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;originalLevel&quot;,
+  &quot;level&quot;,
+  &quot;Purchase&quot;,
+  &quot;item_name&quot;,
+  &quot;Pack&quot;,
+  &quot;reason&quot;,
+  &quot;Other&quot;,
+  &quot;UserCancelled&quot;,
+  &quot;iap_item_failed&quot;,
+  &quot;InAppPurchaseFail&quot;
+]</pre></details><details><summary>LogCoinRushPurchased</summary><a href="Evidence/AnnotatedNative/02a3d95c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogCoinRushPurchased_293d95c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;treasure_craze_id&quot;,
+  &quot;segment_name&quot;,
+  &quot;step&quot;,
+  &quot;treasure_craze_activated&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassPurchased</summary><a href="Evidence/AnnotatedNative/02a428c8__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassPurchased_29428c8.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;source&quot;,
+  &quot;step&quot;,
+  &quot;event_id&quot;,
+  &quot;battle_pass_premium_activated&quot;,
+  &quot;consecutive_purchase&quot;,
+  &quot;Elephant SDK isn&#x27;t working correctly, make sure you put Elephant prefab into your first scene..&quot;,
+  &quot;Event: {0}, Level: {1}, Parameters: {2}&quot;,
+  &quot;EVENT&quot;,
+  &quot;https://newapi.rollic.gs/v3/event&quot;
+]</pre></details><details><summary>LogSeasonalPassLastChancePurchased</summary><a href="Evidence/AnnotatedNative/02a4328c__GameCore_Scripts_EventTracking_EventLogger_EventLogger__LogSeasonalPassLastChancePurchased_294328c.c">Native annotated</a><p><b>Literal tham chiếu</b> (gồm cả tên event, field và giá trị; không coi tất cả là field):</p><pre>[
+  &quot;coin&quot;,
+  &quot;infinite_heart&quot;,
+  &quot;event_id&quot;,
+  &quot;battle_pass_last_chance_purchased&quot;,
+  &quot;shuffle_booster&quot;,
+  &quot;removecolor_booster&quot;,
+  &quot;extraslot_booster&quot;,
+  &quot;undo_booster&quot;
+]</pre></details><h2>Phương pháp đối chiếu literal</h2><p>Giải PTR_DAT qua ELF relocation R_AARCH64_RELATIVE, hiệu chỉnh Ghidra base +0x100000, rồi tra stringliteral.json. Đã kiểm tra ánh xạ level_difficulty và LevelStarted. Đây là bằng chứng code 1.4.2, chưa thay thế việc bắt payload thật trên 1.4.3.</p><a href="Data/telemetry-evidence.json">Chỉ mục method / literal / bằng chứng</a><footer>Dữ liệu nền từ APK 1.4.2; snapshot runtime 1.4.3 được đánh dấu trong từng mục. Giá trị local, mặc định code và dữ liệu đã nhận được ghi riêng. Báo cáo hoạt động offline; liên kết bằng chứng mở file trong cùng thư mục.</footer></main></body></html>

@@ -1,0 +1,1558 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Collection · Car Loop Sort</title><link rel="stylesheet" href="report.css"></head><body><nav><img class="appicon" src="Images/icon.png" alt="Car Sort"><b>Car Loop Sort</b><small>APK 1.4.2 · Runtime 1.4.3</small><a class="" href="index.html">Tổng quan</a><a class="" href="Home.html">Home</a><a class="" href="IAP.html">Shop ở Home</a><a class="" href="Team.html">Team</a><a class="active" href="Collection.html">Collection</a><a class="" href="Leaderboard.html">Leaderboard</a><a class="" href="Levels.html">Chi tiết level</a><a class="" href="Items.html">Vật thể & cơ chế</a><a class="" href="Boosters.html">Boosters</a><a class="" href="Economy.html">Kinh tế</a><a class="" href="Ads.html">Quảng cáo</a><a class="" href="Events.html">Events</a><a class="" href="Daily.html">Daily & lịch</a><a class="" href="Analytics.html">Analytics</a><a class="" href="Progression.html">Khu vực & tiến trình</a></nav><main><header><div class="eyebrow">Phân tích từ APK · 03/12/2026</div><h1>Collection</h1><p>com.duykanbakay.carconveyortransfer · Unity 2022.3.62f2 · ARM64 / IL2CPP</p></header><div class="stats"><article><b>101</b>Level mở UI</article><article><b>2</b>Collection local</article><article><b>108</b>Thẻ / bộ</article><article><b>12</b>Set / bộ</article></div><aside>Phân tích kết hợp <b>config runtime 1.4.3</b>, ảnh UI đã chụp và <b>code/native 1.4.2</b>. Chức năng còn khóa chưa được thao tác trên UI. Các luồng mô tả từ code không được coi là giao dịch/chat/backend đã kiểm chứng.</aside><figure class="phone-evidence"><a href="Images/Collection/collection-locked-level101-runtime143.png" target="_blank"><img loading="lazy" src="Images/Collection/collection-locked-level101-runtime143.png" alt="Collection ở Home · màn khóa level101 đã quan sát"></a><figcaption>Collection ở Home · màn khóa level101 đã quan sát</figcaption></figure><h2>Collection là một tab chính</h2><p>Home → Collection hiển thị yêu cầu level101, khớp MinActivationLevel=101 trong CardCollectionCalendar đã nhận. MinIntroduceLevel=1 không đồng nghĩa được dùng album ngay từ level1. Tách tab này khỏi Events để đọc luồng sưu tầm, còn lịch/season vẫn đối chiếu ở Events.</p><h2>Các chức năng trong Collection</h2><div class="tablewrap"><table><thead><tr><th>Chức năng</th><th>Cấu trúc / quy tắc đã có</th><th>Trạng thái</th></tr></thead><tbody><tr><td>Album và set</td><td>2 nội dung local Car/Retro, mỗi bộ 12 set ×9 thẻ. Runtime có 2 stage với rarity/Type từng ID.</td><td>Có dữ liệu + ảnh; chưa xem album sau unlock.</td></tr><tr><td>Mở pack</td><td>Medium/Large/XL/Special/Legendary; dropCount/minRarity/pity riêng</td><td>Config local và runtime; chưa mở pack trên UI trong phiên này.</td></tr><tr><td>Thẻ mới / thẻ trùng</td><td>CardCollected(Card,isUnique), duplicate/star logic và pool counts</td><td>Code + config; không coi count của pool là xác suất cuối cùng.</td></tr><tr><td>Thưởng set / album</td><td>Runtime có Reward mỗi set, CurrencyPack và StarterReward mỗi stage</td><td>Bảng đầy đủ bên dưới; chưa claim.</td></tr><tr><td>Star Shop / StarChest</td><td>Có PanelOpened/Closed, StarChestClaimed và reward config</td><td>Có code StarChest; snapshot hiện chưa có bảng tier/reward StarChest riêng để gán.</td></tr><tr><td>Xin / gửi thẻ trong Team</td><td>Request/send/receive và requestId; dailySendLimit=3; request window/cooldown=1440 phút</td><td>Cần Team + điều kiện Collection; chưa gửi yêu cầu.</td></tr><tr><td>Avatar / badge</td><td>Stage reward có UserBadge UB001/UB002 và NonConsumable</td><td>Quyền sở hữu và trạng thái nhận cần save/runtime sau unlock.</td></tr></tbody></table></div><aside><b>Snapshot runtime 1.4.3 / code 178 · 2026-12-03T07:28:11.379363+00:00</b>. Thu từ CACHED_OPEN_RESPONSE trên LDPlayer, khác APK local 1.4.2/code165. Đây là config đã nhận, chưa chứng minh mọi event đã mở trên UI. Tài khoản đang ở các level đầu; báo cáo không chứa ID tài khoản hoặc raw response cá nhân.</aside><p><a href="Data/Runtime143/CardCollectionCalendar.json">JSON runtime CardCollectionCalendar</a> · <a href="Data/Runtime143/CardCollectionSettings.json">JSON runtime CardCollectionSettings</a></p><div class="tablewrap"><table><thead><tr><th>Trường</th><th>Giá trị nhận được</th></tr></thead><tbody><tr><td>name</td><td>card-collection-config-remote-default-v1</td></tr><tr><td>MinIntroduceLevel</td><td>1</td></tr><tr><td>MinActivationLevel</td><td>101</td></tr><tr><td>RequiredTimeToStart</td><td>86400</td></tr><tr><td>ConnectionRequiredForCompletion</td><td>True</td></tr></tbody></table></div><details><summary>Period / Version raw</summary><pre>{
+  &quot;Period&quot;: {
+    &quot;periodType&quot;: 3,
+    &quot;startDate&quot;: {
+      &quot;dateTimeKind&quot;: 1,
+      &quot;customRepeatProperties&quot;: {
+        &quot;milestone&quot;: {}
+      },
+      &quot;day&quot;: 288,
+      &quot;hours&quot;: 8
+    },
+    &quot;duration&quot;: 5270400
+  },
+  &quot;Version&quot;: {
+    &quot;android&quot;: {
+      &quot;min&quot;: &quot;1.3.6&quot;,
+      &quot;max&quot;: &quot;5&quot;
+    },
+    &quot;iOS&quot;: {
+      &quot;min&quot;: &quot;1.3.6&quot;,
+      &quot;max&quot;: &quot;5&quot;
+    }
+  }
+}</pre></details><p>MinActivationLevel=101; lịch Annually (periodType=3), day=288, 08:00 UTC, duration=5.270.400 giây (61 ngày), RequiredTimeToStart=86.400 giây. Giữ day raw; chưa xác nhận season đang active. StylizedContentID rỗng, chưa gán chắc chắn bộ Car/Retro cho snapshot này.</p><h2>Collection stage 1</h2><p>Score=108</p><h3>Thưởng hoàn tất</h3><div class="event-reward-item"><span>UserBadge · UB001: 0 · NonConsumable (amount raw/default)</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 10,000</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/2.png" alt="Shuffle"><span>Shuffle: 5</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/4.png" alt="Undo"><span>Undo: 5</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/6.png" alt="RemoveColor"><span>RemoveColor: 5</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/3.png" alt="ExtraCapacity"><span>ExtraCapacity: 5</span></div><h3>StarterReward</h3><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/10.png" alt="CardPack · Large"><span>CardPack · Large: 1</span></div><div class="tablewrap"><table><thead><tr><th>Set</th><th>Số thẻ</th><th>Số thẻ theo Rarity</th><th>Thưởng hoàn tất set</th></tr></thead><tbody><tr><td>Set_01</td><td>9</td><td>{1: 6, 2: 3}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/4.png" alt="Undo"><span>Undo: 1</span></div></td></tr><tr><td>Set_02</td><td>9</td><td>{1: 5, 2: 3, 3: 1}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/2.png" alt="Shuffle"><span>Shuffle: 1</span></div></td></tr><tr><td>Set_03</td><td>9</td><td>{1: 4, 2: 3, 3: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 100</span></div></td></tr><tr><td>Set_04</td><td>9</td><td>{1: 3, 2: 2, 3: 2, 4: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/4.png" alt="Undo"><span>Undo: 1</span></div></td></tr><tr><td>Set_05</td><td>9</td><td>{1: 2, 2: 2, 3: 2, 4: 1, 5: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/3.png" alt="ExtraCapacity"><span>ExtraCapacity: 1</span></div></td></tr><tr><td>Set_06</td><td>9</td><td>{1: 2, 2: 2, 3: 2, 4: 1, 5: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 150</span></div></td></tr><tr><td>Set_07</td><td>9</td><td>{1: 1, 2: 2, 3: 3, 4: 1, 5: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/2.png" alt="Shuffle"><span>Shuffle: 1</span></div></td></tr><tr><td>Set_08</td><td>9</td><td>{2: 1, 3: 3, 4: 1, 5: 4}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/3.png" alt="ExtraCapacity"><span>ExtraCapacity: 1</span></div></td></tr><tr><td>Set_09</td><td>9</td><td>{3: 2, 4: 2, 5: 5}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 250</span></div></td></tr><tr><td>Set_10</td><td>9</td><td>{3: 1, 4: 3, 5: 5}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/3.png" alt="ExtraCapacity"><span>ExtraCapacity: 1</span></div></td></tr><tr><td>Set_11</td><td>9</td><td>{4: 3, 5: 6}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/6.png" alt="RemoveColor"><span>RemoveColor: 1</span></div></td></tr><tr><td>Set_12</td><td>9</td><td>{4: 3, 5: 6}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 500</span></div></td></tr></tbody></table></div><details><summary>Rarity / Type của từng Card ID</summary><div class="tablewrap"><table><thead><tr><th>Set</th><th>Card ID</th><th>Rarity</th><th>Type raw/default</th></tr></thead><tbody><tr><td>Set_01</td><td>Card_001</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_002</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_003</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_004</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_005</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_006</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_007</td><td>2</td><td>0</td></tr><tr><td>Set_01</td><td>Card_008</td><td>2</td><td>0</td></tr><tr><td>Set_01</td><td>Card_009</td><td>2</td><td>0</td></tr><tr><td>Set_02</td><td>Card_010</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_011</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_012</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_013</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_014</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_015</td><td>2</td><td>0</td></tr><tr><td>Set_02</td><td>Card_016</td><td>2</td><td>0</td></tr><tr><td>Set_02</td><td>Card_017</td><td>2</td><td>0</td></tr><tr><td>Set_02</td><td>Card_018</td><td>3</td><td>0</td></tr><tr><td>Set_03</td><td>Card_019</td><td>1</td><td>0</td></tr><tr><td>Set_03</td><td>Card_020</td><td>1</td><td>0</td></tr><tr><td>Set_03</td><td>Card_021</td><td>1</td><td>0</td></tr><tr><td>Set_03</td><td>Card_022</td><td>1</td><td>0</td></tr><tr><td>Set_03</td><td>Card_023</td><td>2</td><td>0</td></tr><tr><td>Set_03</td><td>Card_024</td><td>2</td><td>0</td></tr><tr><td>Set_03</td><td>Card_025</td><td>2</td><td>0</td></tr><tr><td>Set_03</td><td>Card_026</td><td>3</td><td>0</td></tr><tr><td>Set_03</td><td>Card_027</td><td>3</td><td>0</td></tr><tr><td>Set_04</td><td>Card_028</td><td>1</td><td>0</td></tr><tr><td>Set_04</td><td>Card_029</td><td>1</td><td>0</td></tr><tr><td>Set_04</td><td>Card_030</td><td>1</td><td>0</td></tr><tr><td>Set_04</td><td>Card_031</td><td>2</td><td>0</td></tr><tr><td>Set_04</td><td>Card_032</td><td>2</td><td>0</td></tr><tr><td>Set_04</td><td>Card_033</td><td>3</td><td>0</td></tr><tr><td>Set_04</td><td>Card_034</td><td>3</td><td>0</td></tr><tr><td>Set_04</td><td>Card_035</td><td>4</td><td>0</td></tr><tr><td>Set_04</td><td>Card_036</td><td>4</td><td>0</td></tr><tr><td>Set_05</td><td>Card_037</td><td>1</td><td>0</td></tr><tr><td>Set_05</td><td>Card_038</td><td>1</td><td>0</td></tr><tr><td>Set_05</td><td>Card_039</td><td>2</td><td>0</td></tr><tr><td>Set_05</td><td>Card_040</td><td>2</td><td>0</td></tr><tr><td>Set_05</td><td>Card_041</td><td>3</td><td>0</td></tr><tr><td>Set_05</td><td>Card_042</td><td>3</td><td>0</td></tr><tr><td>Set_05</td><td>Card_043</td><td>4</td><td>0</td></tr><tr><td>Set_05</td><td>Card_044</td><td>5</td><td>0</td></tr><tr><td>Set_05</td><td>Card_045</td><td>5</td><td>1</td></tr><tr><td>Set_06</td><td>Card_046</td><td>1</td><td>0</td></tr><tr><td>Set_06</td><td>Card_047</td><td>1</td><td>0</td></tr><tr><td>Set_06</td><td>Card_048</td><td>2</td><td>0</td></tr><tr><td>Set_06</td><td>Card_049</td><td>2</td><td>0</td></tr><tr><td>Set_06</td><td>Card_050</td><td>3</td><td>0</td></tr><tr><td>Set_06</td><td>Card_051</td><td>3</td><td>0</td></tr><tr><td>Set_06</td><td>Card_052</td><td>4</td><td>0</td></tr><tr><td>Set_06</td><td>Card_053</td><td>5</td><td>0</td></tr><tr><td>Set_06</td><td>Card_054</td><td>5</td><td>1</td></tr><tr><td>Set_07</td><td>Card_055</td><td>1</td><td>0</td></tr><tr><td>Set_07</td><td>Card_056</td><td>2</td><td>0</td></tr><tr><td>Set_07</td><td>Card_057</td><td>2</td><td>0</td></tr><tr><td>Set_07</td><td>Card_058</td><td>3</td><td>0</td></tr><tr><td>Set_07</td><td>Card_059</td><td>3</td><td>0</td></tr><tr><td>Set_07</td><td>Card_060</td><td>3</td><td>0</td></tr><tr><td>Set_07</td><td>Card_061</td><td>4</td><td>0</td></tr><tr><td>Set_07</td><td>Card_062</td><td>5</td><td>0</td></tr><tr><td>Set_07</td><td>Card_063</td><td>5</td><td>1</td></tr><tr><td>Set_08</td><td>Card_064</td><td>2</td><td>0</td></tr><tr><td>Set_08</td><td>Card_065</td><td>3</td><td>0</td></tr><tr><td>Set_08</td><td>Card_066</td><td>3</td><td>0</td></tr><tr><td>Set_08</td><td>Card_067</td><td>3</td><td>0</td></tr><tr><td>Set_08</td><td>Card_068</td><td>4</td><td>0</td></tr><tr><td>Set_08</td><td>Card_069</td><td>5</td><td>0</td></tr><tr><td>Set_08</td><td>Card_070</td><td>5</td><td>0</td></tr><tr><td>Set_08</td><td>Card_071</td><td>5</td><td>1</td></tr><tr><td>Set_08</td><td>Card_072</td><td>5</td><td>1</td></tr><tr><td>Set_09</td><td>Card_073</td><td>3</td><td>0</td></tr><tr><td>Set_09</td><td>Card_074</td><td>3</td><td>0</td></tr><tr><td>Set_09</td><td>Card_075</td><td>4</td><td>0</td></tr><tr><td>Set_09</td><td>Card_076</td><td>4</td><td>0</td></tr><tr><td>Set_09</td><td>Card_077</td><td>5</td><td>0</td></tr><tr><td>Set_09</td><td>Card_078</td><td>5</td><td>0</td></tr><tr><td>Set_09</td><td>Card_079</td><td>5</td><td>0</td></tr><tr><td>Set_09</td><td>Card_080</td><td>5</td><td>1</td></tr><tr><td>Set_09</td><td>Card_081</td><td>5</td><td>1</td></tr><tr><td>Set_10</td><td>Card_082</td><td>3</td><td>0</td></tr><tr><td>Set_10</td><td>Card_083</td><td>4</td><td>0</td></tr><tr><td>Set_10</td><td>Card_084</td><td>4</td><td>0</td></tr><tr><td>Set_10</td><td>Card_085</td><td>4</td><td>0</td></tr><tr><td>Set_10</td><td>Card_086</td><td>5</td><td>0</td></tr><tr><td>Set_10</td><td>Card_087</td><td>5</td><td>0</td></tr><tr><td>Set_10</td><td>Card_088</td><td>5</td><td>0</td></tr><tr><td>Set_10</td><td>Card_089</td><td>5</td><td>1</td></tr><tr><td>Set_10</td><td>Card_090</td><td>5</td><td>1</td></tr><tr><td>Set_11</td><td>Card_091</td><td>4</td><td>0</td></tr><tr><td>Set_11</td><td>Card_092</td><td>4</td><td>0</td></tr><tr><td>Set_11</td><td>Card_093</td><td>4</td><td>0</td></tr><tr><td>Set_11</td><td>Card_094</td><td>5</td><td>0</td></tr><tr><td>Set_11</td><td>Card_095</td><td>5</td><td>0</td></tr><tr><td>Set_11</td><td>Card_096</td><td>5</td><td>0</td></tr><tr><td>Set_11</td><td>Card_097</td><td>5</td><td>1</td></tr><tr><td>Set_11</td><td>Card_098</td><td>5</td><td>1</td></tr><tr><td>Set_11</td><td>Card_099</td><td>5</td><td>1</td></tr><tr><td>Set_12</td><td>Card_100</td><td>4</td><td>0</td></tr><tr><td>Set_12</td><td>Card_101</td><td>4</td><td>0</td></tr><tr><td>Set_12</td><td>Card_102</td><td>4</td><td>0</td></tr><tr><td>Set_12</td><td>Card_103</td><td>5</td><td>0</td></tr><tr><td>Set_12</td><td>Card_104</td><td>5</td><td>0</td></tr><tr><td>Set_12</td><td>Card_105</td><td>5</td><td>0</td></tr><tr><td>Set_12</td><td>Card_106</td><td>5</td><td>1</td></tr><tr><td>Set_12</td><td>Card_107</td><td>5</td><td>1</td></tr><tr><td>Set_12</td><td>Card_108</td><td>5</td><td>1</td></tr></tbody></table></div></details><h2>Collection stage 2</h2><p>Score=108</p><h3>Thưởng hoàn tất</h3><div class="event-reward-item"><span>UserBadge · UB002: 0 · NonConsumable (amount raw/default)</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 15,000</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/2.png" alt="Shuffle"><span>Shuffle: 10</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/4.png" alt="Undo"><span>Undo: 10</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/6.png" alt="RemoveColor"><span>RemoveColor: 10</span></div><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/3.png" alt="ExtraCapacity"><span>ExtraCapacity: 10</span></div><h3>StarterReward</h3><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/10.png" alt="CardPack · Large"><span>CardPack · Large: 1</span></div><div class="tablewrap"><table><thead><tr><th>Set</th><th>Số thẻ</th><th>Số thẻ theo Rarity</th><th>Thưởng hoàn tất set</th></tr></thead><tbody><tr><td>Set_01</td><td>9</td><td>{1: 6, 2: 3}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/4.png" alt="Undo"><span>Undo: 2</span></div></td></tr><tr><td>Set_02</td><td>9</td><td>{1: 5, 2: 3, 3: 1}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/2.png" alt="Shuffle"><span>Shuffle: 2</span></div></td></tr><tr><td>Set_03</td><td>9</td><td>{1: 4, 2: 3, 3: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 150</span></div></td></tr><tr><td>Set_04</td><td>9</td><td>{1: 3, 2: 2, 3: 2, 4: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/4.png" alt="Undo"><span>Undo: 2</span></div></td></tr><tr><td>Set_05</td><td>9</td><td>{1: 2, 2: 2, 3: 2, 4: 1, 5: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/3.png" alt="ExtraCapacity"><span>ExtraCapacity: 2</span></div></td></tr><tr><td>Set_06</td><td>9</td><td>{1: 2, 2: 2, 3: 2, 4: 1, 5: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 250</span></div></td></tr><tr><td>Set_07</td><td>9</td><td>{1: 1, 2: 2, 3: 3, 4: 1, 5: 2}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/2.png" alt="Shuffle"><span>Shuffle: 2</span></div></td></tr><tr><td>Set_08</td><td>9</td><td>{2: 1, 3: 3, 4: 1, 5: 4}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/3.png" alt="ExtraCapacity"><span>ExtraCapacity: 2</span></div></td></tr><tr><td>Set_09</td><td>9</td><td>{3: 2, 4: 2, 5: 5}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 300</span></div></td></tr><tr><td>Set_10</td><td>9</td><td>{3: 1, 4: 3, 5: 5}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/3.png" alt="ExtraCapacity"><span>ExtraCapacity: 2</span></div></td></tr><tr><td>Set_11</td><td>9</td><td>{4: 3, 5: 6}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/6.png" alt="RemoveColor"><span>RemoveColor: 2</span></div></td></tr><tr><td>Set_12</td><td>9</td><td>{4: 3, 5: 6}</td><td><div class="event-reward-item"><img class="event-item-icon" src="Images/Items/0.png" alt="Coin"><span>Coin: 750</span></div></td></tr></tbody></table></div><details><summary>Rarity / Type của từng Card ID</summary><div class="tablewrap"><table><thead><tr><th>Set</th><th>Card ID</th><th>Rarity</th><th>Type raw/default</th></tr></thead><tbody><tr><td>Set_01</td><td>Card_001</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_002</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_003</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_004</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_005</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_006</td><td>1</td><td>0</td></tr><tr><td>Set_01</td><td>Card_007</td><td>2</td><td>0</td></tr><tr><td>Set_01</td><td>Card_008</td><td>2</td><td>0</td></tr><tr><td>Set_01</td><td>Card_009</td><td>2</td><td>0</td></tr><tr><td>Set_02</td><td>Card_010</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_011</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_012</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_013</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_014</td><td>1</td><td>0</td></tr><tr><td>Set_02</td><td>Card_015</td><td>2</td><td>0</td></tr><tr><td>Set_02</td><td>Card_016</td><td>2</td><td>0</td></tr><tr><td>Set_02</td><td>Card_017</td><td>2</td><td>0</td></tr><tr><td>Set_02</td><td>Card_018</td><td>3</td><td>0</td></tr><tr><td>Set_03</td><td>Card_019</td><td>1</td><td>0</td></tr><tr><td>Set_03</td><td>Card_020</td><td>1</td><td>0</td></tr><tr><td>Set_03</td><td>Card_021</td><td>1</td><td>0</td></tr><tr><td>Set_03</td><td>Card_022</td><td>1</td><td>0</td></tr><tr><td>Set_03</td><td>Card_023</td><td>2</td><td>0</td></tr><tr><td>Set_03</td><td>Card_024</td><td>2</td><td>0</td></tr><tr><td>Set_03</td><td>Card_025</td><td>2</td><td>0</td></tr><tr><td>Set_03</td><td>Card_026</td><td>3</td><td>0</td></tr><tr><td>Set_03</td><td>Card_027</td><td>3</td><td>0</td></tr><tr><td>Set_04</td><td>Card_028</td><td>1</td><td>0</td></tr><tr><td>Set_04</td><td>Card_029</td><td>1</td><td>0</td></tr><tr><td>Set_04</td><td>Card_030</td><td>1</td><td>0</td></tr><tr><td>Set_04</td><td>Card_031</td><td>2</td><td>0</td></tr><tr><td>Set_04</td><td>Card_032</td><td>2</td><td>0</td></tr><tr><td>Set_04</td><td>Card_033</td><td>3</td><td>0</td></tr><tr><td>Set_04</td><td>Card_034</td><td>3</td><td>0</td></tr><tr><td>Set_04</td><td>Card_035</td><td>4</td><td>0</td></tr><tr><td>Set_04</td><td>Card_036</td><td>4</td><td>0</td></tr><tr><td>Set_05</td><td>Card_037</td><td>1</td><td>0</td></tr><tr><td>Set_05</td><td>Card_038</td><td>1</td><td>0</td></tr><tr><td>Set_05</td><td>Card_039</td><td>2</td><td>0</td></tr><tr><td>Set_05</td><td>Card_040</td><td>2</td><td>0</td></tr><tr><td>Set_05</td><td>Card_041</td><td>3</td><td>0</td></tr><tr><td>Set_05</td><td>Card_042</td><td>3</td><td>0</td></tr><tr><td>Set_05</td><td>Card_043</td><td>4</td><td>0</td></tr><tr><td>Set_05</td><td>Card_044</td><td>5</td><td>0</td></tr><tr><td>Set_05</td><td>Card_045</td><td>5</td><td>1</td></tr><tr><td>Set_06</td><td>Card_046</td><td>1</td><td>0</td></tr><tr><td>Set_06</td><td>Card_047</td><td>1</td><td>0</td></tr><tr><td>Set_06</td><td>Card_048</td><td>2</td><td>0</td></tr><tr><td>Set_06</td><td>Card_049</td><td>2</td><td>0</td></tr><tr><td>Set_06</td><td>Card_050</td><td>3</td><td>0</td></tr><tr><td>Set_06</td><td>Card_051</td><td>3</td><td>0</td></tr><tr><td>Set_06</td><td>Card_052</td><td>4</td><td>0</td></tr><tr><td>Set_06</td><td>Card_053</td><td>5</td><td>0</td></tr><tr><td>Set_06</td><td>Card_054</td><td>5</td><td>1</td></tr><tr><td>Set_07</td><td>Card_055</td><td>1</td><td>0</td></tr><tr><td>Set_07</td><td>Card_056</td><td>2</td><td>0</td></tr><tr><td>Set_07</td><td>Card_057</td><td>2</td><td>0</td></tr><tr><td>Set_07</td><td>Card_058</td><td>3</td><td>0</td></tr><tr><td>Set_07</td><td>Card_059</td><td>3</td><td>0</td></tr><tr><td>Set_07</td><td>Card_060</td><td>3</td><td>0</td></tr><tr><td>Set_07</td><td>Card_061</td><td>4</td><td>0</td></tr><tr><td>Set_07</td><td>Card_062</td><td>5</td><td>0</td></tr><tr><td>Set_07</td><td>Card_063</td><td>5</td><td>1</td></tr><tr><td>Set_08</td><td>Card_064</td><td>2</td><td>0</td></tr><tr><td>Set_08</td><td>Card_065</td><td>3</td><td>0</td></tr><tr><td>Set_08</td><td>Card_066</td><td>3</td><td>0</td></tr><tr><td>Set_08</td><td>Card_067</td><td>3</td><td>0</td></tr><tr><td>Set_08</td><td>Card_068</td><td>4</td><td>0</td></tr><tr><td>Set_08</td><td>Card_069</td><td>5</td><td>0</td></tr><tr><td>Set_08</td><td>Card_070</td><td>5</td><td>0</td></tr><tr><td>Set_08</td><td>Card_071</td><td>5</td><td>1</td></tr><tr><td>Set_08</td><td>Card_072</td><td>5</td><td>1</td></tr><tr><td>Set_09</td><td>Card_073</td><td>3</td><td>0</td></tr><tr><td>Set_09</td><td>Card_074</td><td>3</td><td>0</td></tr><tr><td>Set_09</td><td>Card_075</td><td>4</td><td>0</td></tr><tr><td>Set_09</td><td>Card_076</td><td>4</td><td>0</td></tr><tr><td>Set_09</td><td>Card_077</td><td>5</td><td>0</td></tr><tr><td>Set_09</td><td>Card_078</td><td>5</td><td>0</td></tr><tr><td>Set_09</td><td>Card_079</td><td>5</td><td>0</td></tr><tr><td>Set_09</td><td>Card_080</td><td>5</td><td>1</td></tr><tr><td>Set_09</td><td>Card_081</td><td>5</td><td>1</td></tr><tr><td>Set_10</td><td>Card_082</td><td>3</td><td>0</td></tr><tr><td>Set_10</td><td>Card_083</td><td>4</td><td>0</td></tr><tr><td>Set_10</td><td>Card_084</td><td>4</td><td>0</td></tr><tr><td>Set_10</td><td>Card_085</td><td>4</td><td>0</td></tr><tr><td>Set_10</td><td>Card_086</td><td>5</td><td>0</td></tr><tr><td>Set_10</td><td>Card_087</td><td>5</td><td>0</td></tr><tr><td>Set_10</td><td>Card_088</td><td>5</td><td>0</td></tr><tr><td>Set_10</td><td>Card_089</td><td>5</td><td>1</td></tr><tr><td>Set_10</td><td>Card_090</td><td>5</td><td>1</td></tr><tr><td>Set_11</td><td>Card_091</td><td>4</td><td>0</td></tr><tr><td>Set_11</td><td>Card_092</td><td>4</td><td>0</td></tr><tr><td>Set_11</td><td>Card_093</td><td>4</td><td>0</td></tr><tr><td>Set_11</td><td>Card_094</td><td>5</td><td>0</td></tr><tr><td>Set_11</td><td>Card_095</td><td>5</td><td>0</td></tr><tr><td>Set_11</td><td>Card_096</td><td>5</td><td>0</td></tr><tr><td>Set_11</td><td>Card_097</td><td>5</td><td>1</td></tr><tr><td>Set_11</td><td>Card_098</td><td>5</td><td>1</td></tr><tr><td>Set_11</td><td>Card_099</td><td>5</td><td>1</td></tr><tr><td>Set_12</td><td>Card_100</td><td>4</td><td>0</td></tr><tr><td>Set_12</td><td>Card_101</td><td>4</td><td>0</td></tr><tr><td>Set_12</td><td>Card_102</td><td>4</td><td>0</td></tr><tr><td>Set_12</td><td>Card_103</td><td>5</td><td>0</td></tr><tr><td>Set_12</td><td>Card_104</td><td>5</td><td>0</td></tr><tr><td>Set_12</td><td>Card_105</td><td>5</td><td>0</td></tr><tr><td>Set_12</td><td>Card_106</td><td>5</td><td>1</td></tr><tr><td>Set_12</td><td>Card_107</td><td>5</td><td>1</td></tr><tr><td>Set_12</td><td>Card_108</td><td>5</td><td>1</td></tr></tbody></table></div></details><details><summary>StarChest và toàn bộ config runtime</summary><pre>{
+  &quot;MinIntroduceLevel&quot;: 1,
+  &quot;Stages&quot;: [
+    {
+      &quot;Score&quot;: 108,
+      &quot;Sets&quot;: [
+        {
+          &quot;ID&quot;: &quot;Set_01&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_001&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_002&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_003&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_004&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_005&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_006&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_007&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_008&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_009&quot;,
+              &quot;Rarity&quot;: 2
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 4,
+                &quot;amount&quot;: 1
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_02&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_010&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_011&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_012&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_013&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_014&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_015&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_016&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_017&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_018&quot;,
+              &quot;Rarity&quot;: 3
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 2,
+                &quot;amount&quot;: 1
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_03&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_019&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_020&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_021&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_022&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_023&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_024&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_025&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_026&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_027&quot;,
+              &quot;Rarity&quot;: 3
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;amount&quot;: 100
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_04&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_028&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_029&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_030&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_031&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_032&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_033&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_034&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_035&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_036&quot;,
+              &quot;Rarity&quot;: 4
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 4,
+                &quot;amount&quot;: 1
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_05&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_037&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_038&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_039&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_040&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_041&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_042&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_043&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_044&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_045&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 3,
+                &quot;amount&quot;: 1
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_06&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_046&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_047&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_048&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_049&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_050&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_051&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_052&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_053&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_054&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;amount&quot;: 150
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_07&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_055&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_056&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_057&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_058&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_059&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_060&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_061&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_062&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_063&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 2,
+                &quot;amount&quot;: 1
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_08&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_064&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_065&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_066&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_067&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_068&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_069&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_070&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_071&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_072&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 3,
+                &quot;amount&quot;: 1
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_09&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_073&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_074&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_075&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_076&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_077&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_078&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_079&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_080&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_081&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;amount&quot;: 250
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_10&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_082&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_083&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_084&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_085&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_086&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_087&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_088&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_089&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_090&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 3,
+                &quot;amount&quot;: 1
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_11&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_091&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_092&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_093&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_094&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_095&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_096&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_097&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_098&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_099&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 6,
+                &quot;amount&quot;: 1
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_12&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_100&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_101&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_102&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_103&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_104&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_105&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_106&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_107&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_108&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;amount&quot;: 500
+              }
+            ]
+          }
+        }
+      ],
+      &quot;CurrencyPack&quot;: {
+        &quot;collectionInfo&quot;: {
+          &quot;chestMaterial&quot;: 1,
+          &quot;source&quot;: 2,
+          &quot;name&quot;: &quot;GoldChestInfo&quot;
+        },
+        &quot;items&quot;: [
+          {
+            &quot;itemType&quot;: 11,
+            &quot;itemConsumeType&quot;: 2,
+            &quot;customDetails&quot;: {
+              &quot;id&quot;: &quot;UB001&quot;,
+              &quot;type&quot;: 11,
+              &quot;name&quot;: &quot;user-badge-UB001&quot;
+            }
+          },
+          {
+            &quot;amount&quot;: 10000
+          },
+          {
+            &quot;itemType&quot;: 2,
+            &quot;amount&quot;: 5
+          },
+          {
+            &quot;itemType&quot;: 4,
+            &quot;amount&quot;: 5
+          },
+          {
+            &quot;itemType&quot;: 6,
+            &quot;amount&quot;: 5
+          },
+          {
+            &quot;itemType&quot;: 3,
+            &quot;amount&quot;: 5
+          }
+        ]
+      },
+      &quot;StarterReward&quot;: {
+        &quot;collectionInfo&quot;: {
+          &quot;name&quot;: &quot;UnpackedInfo&quot;
+        },
+        &quot;items&quot;: [
+          {
+            &quot;itemType&quot;: 10,
+            &quot;amount&quot;: 1,
+            &quot;customDetails&quot;: {
+              &quot;packType&quot;: 1,
+              &quot;type&quot;: 10,
+              &quot;name&quot;: &quot;LargeCardPackDetails&quot;
+            }
+          }
+        ]
+      }
+    },
+    {
+      &quot;Score&quot;: 108,
+      &quot;Sets&quot;: [
+        {
+          &quot;ID&quot;: &quot;Set_01&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_001&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_002&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_003&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_004&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_005&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_006&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_007&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_008&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_009&quot;,
+              &quot;Rarity&quot;: 2
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 4,
+                &quot;amount&quot;: 2
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_02&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_010&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_011&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_012&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_013&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_014&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_015&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_016&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_017&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_018&quot;,
+              &quot;Rarity&quot;: 3
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 2,
+                &quot;amount&quot;: 2
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_03&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_019&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_020&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_021&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_022&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_023&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_024&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_025&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_026&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_027&quot;,
+              &quot;Rarity&quot;: 3
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;amount&quot;: 150
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_04&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_028&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_029&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_030&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_031&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_032&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_033&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_034&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_035&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_036&quot;,
+              &quot;Rarity&quot;: 4
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 4,
+                &quot;amount&quot;: 2
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_05&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_037&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_038&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_039&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_040&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_041&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_042&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_043&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_044&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_045&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 3,
+                &quot;amount&quot;: 2
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_06&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_046&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_047&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_048&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_049&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_050&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_051&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_052&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_053&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_054&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;amount&quot;: 250
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_07&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_055&quot;,
+              &quot;Rarity&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_056&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_057&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_058&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_059&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_060&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_061&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_062&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_063&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 2,
+                &quot;amount&quot;: 2
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_08&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_064&quot;,
+              &quot;Rarity&quot;: 2
+            },
+            {
+              &quot;ID&quot;: &quot;Card_065&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_066&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_067&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_068&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_069&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_070&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_071&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_072&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 3,
+                &quot;amount&quot;: 2
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_09&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_073&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_074&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_075&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_076&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_077&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_078&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_079&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_080&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_081&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;amount&quot;: 300
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_10&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_082&quot;,
+              &quot;Rarity&quot;: 3
+            },
+            {
+              &quot;ID&quot;: &quot;Card_083&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_084&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_085&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_086&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_087&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_088&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_089&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_090&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 3,
+                &quot;amount&quot;: 2
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_11&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_091&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_092&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_093&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_094&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_095&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_096&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_097&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_098&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_099&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;itemType&quot;: 6,
+                &quot;amount&quot;: 2
+              }
+            ]
+          }
+        },
+        {
+          &quot;ID&quot;: &quot;Set_12&quot;,
+          &quot;Cards&quot;: [
+            {
+              &quot;ID&quot;: &quot;Card_100&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_101&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_102&quot;,
+              &quot;Rarity&quot;: 4
+            },
+            {
+              &quot;ID&quot;: &quot;Card_103&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_104&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_105&quot;,
+              &quot;Rarity&quot;: 5
+            },
+            {
+              &quot;ID&quot;: &quot;Card_106&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_107&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            },
+            {
+              &quot;ID&quot;: &quot;Card_108&quot;,
+              &quot;Rarity&quot;: 5,
+              &quot;Type&quot;: 1
+            }
+          ],
+          &quot;Reward&quot;: {
+            &quot;collectionInfo&quot;: {
+              &quot;name&quot;: &quot;UnpackedInfo&quot;
+            },
+            &quot;items&quot;: [
+              {
+                &quot;amount&quot;: 750
+              }
+            ]
+          }
+        }
+      ],
+      &quot;CurrencyPack&quot;: {
+        &quot;collectionInfo&quot;: {
+          &quot;chestMaterial&quot;: 1,
+          &quot;source&quot;: 2,
+          &quot;name&quot;: &quot;GoldChestInfo&quot;
+        },
+        &quot;items&quot;: [
+          {
+            &quot;itemType&quot;: 11,
+            &quot;itemConsumeType&quot;: 2,
+            &quot;customDetails&quot;: {
+              &quot;id&quot;: &quot;UB002&quot;,
+              &quot;type&quot;: 11,
+              &quot;name&quot;: &quot;user-badge-UB002&quot;
+            }
+          },
+          {
+            &quot;amount&quot;: 15000
+          },
+          {
+            &quot;itemType&quot;: 2,
+            &quot;amount&quot;: 10
+          },
+          {
+            &quot;itemType&quot;: 4,
+            &quot;amount&quot;: 10
+          },
+          {
+            &quot;itemType&quot;: 6,
+            &quot;amount&quot;: 10
+          },
+          {
+            &quot;itemType&quot;: 3,
+            &quot;amount&quot;: 10
+          }
+        ]
+      },
+      &quot;StarterReward&quot;: {
+        &quot;collectionInfo&quot;: {
+          &quot;name&quot;: &quot;UnpackedInfo&quot;
+        },
+        &quot;items&quot;: [
+          {
+            &quot;itemType&quot;: 10,
+            &quot;amount&quot;: 1,
+            &quot;customDetails&quot;: {
+              &quot;packType&quot;: 1,
+              &quot;type&quot;: 10,
+              &quot;name&quot;: &quot;LargeCardPackDetails&quot;
+            }
+          }
+        ]
+      }
+    }
+  ],
+  &quot;ConnectionRequiredForCompletion&quot;: true,
+  &quot;Type&quot;: 12,
+  &quot;StylizedContentID&quot;: &quot;&quot;,
+  &quot;StarChests&quot;: [
+    {
+      &quot;reward&quot;: {
+        &quot;collectionInfo&quot;: {
+          &quot;chestMaterial&quot;: 5,
+          &quot;source&quot;: 2,
+          &quot;name&quot;: &quot;StarChest1Info&quot;
+        },
+        &quot;items&quot;: [
+          {
+            &quot;itemType&quot;: 10,
+            &quot;amount&quot;: 1,
+            &quot;customDetails&quot;: {
+              &quot;packType&quot;: 1,
+              &quot;type&quot;: 10,
+              &quot;name&quot;: &quot;LargeCardPackDetails&quot;
+            }
+          },
+          {
+            &quot;itemType&quot;: 2,
+            &quot;amount&quot;: 1
+          }
+        ]
+      },
+      &quot;cost&quot;: 100
+    },
+    {
+      &quot;reward&quot;: {
+        &quot;collectionInfo&quot;: {
+          &quot;chestMaterial&quot;: 6,
+          &quot;source&quot;: 2,
+          &quot;name&quot;: &quot;StarChest2Info&quot;
+        },
+        &quot;items&quot;: [
+          {
+            &quot;itemType&quot;: 10,
+            &quot;amount&quot;: 1,
+            &quot;customDetails&quot;: {
+              &quot;packType&quot;: 2,
+              &quot;type&quot;: 10,
+              &quot;name&quot;: &quot;ExtraLargeCardPackDetails&quot;
+            }
+          },
+          {
+            &quot;itemType&quot;: 10,
+            &quot;amount&quot;: 1,
+            &quot;customDetails&quot;: {
+              &quot;packType&quot;: 1,
+              &quot;type&quot;: 10,
+              &quot;name&quot;: &quot;LargeCardPackDetails&quot;
+            }
+          },
+          {
+            &quot;itemType&quot;: 2,
+            &quot;amount&quot;: 1
+          },
+          {
+            &quot;itemType&quot;: 4,
+            &quot;amount&quot;: 1
+          }
+        ]
+      },
+      &quot;cost&quot;: 200
+    },
+    {
+      &quot;reward&quot;: {
+        &quot;collectionInfo&quot;: {
+          &quot;chestMaterial&quot;: 7,
+          &quot;source&quot;: 2,
+          &quot;name&quot;: &quot;StarChest3Info&quot;
+        },
+        &quot;items&quot;: [
+          {
+            &quot;itemType&quot;: 10,
+            &quot;amount&quot;: 1,
+            &quot;customDetails&quot;: {
+              &quot;packType&quot;: 4,
+              &quot;type&quot;: 10,
+              &quot;name&quot;: &quot;LegendaryCardPackDetails&quot;
+            }
+          },
+          {
+            &quot;itemType&quot;: 10,
+            &quot;amount&quot;: 1,
+            &quot;customDetails&quot;: {
+              &quot;packType&quot;: 2,
+              &quot;type&quot;: 10,
+              &quot;name&quot;: &quot;ExtraLargeCardPackDetails&quot;
+            }
+          },
+          {
+            &quot;itemType&quot;: 10,
+            &quot;amount&quot;: 1,
+            &quot;customDetails&quot;: {
+              &quot;packType&quot;: 1,
+              &quot;type&quot;: 10,
+              &quot;name&quot;: &quot;LargeCardPackDetails&quot;
+            }
+          },
+          {
+            &quot;itemType&quot;: 2,
+            &quot;amount&quot;: 1
+          },
+          {
+            &quot;itemType&quot;: 4,
+            &quot;amount&quot;: 1
+          },
+          {
+            &quot;itemType&quot;: 3,
+            &quot;amount&quot;: 1
+          }
+        ]
+      },
+      &quot;cost&quot;: 400
+    }
+  ],
+  &quot;Version&quot;: {
+    &quot;android&quot;: {
+      &quot;min&quot;: &quot;1.3.6&quot;,
+      &quot;max&quot;: &quot;5&quot;
+    },
+    &quot;iOS&quot;: {
+      &quot;min&quot;: &quot;1.3.6&quot;,
+      &quot;max&quot;: &quot;5&quot;
+    }
+  },
+  &quot;Period&quot;: {
+    &quot;periodType&quot;: 3,
+    &quot;startDate&quot;: {
+      &quot;dateTimeKind&quot;: 1,
+      &quot;customRepeatProperties&quot;: {
+        &quot;milestone&quot;: {}
+      },
+      &quot;day&quot;: 288,
+      &quot;hours&quot;: 8
+    },
+    &quot;duration&quot;: 5270400
+  },
+  &quot;RequiredTimeToStart&quot;: 86400,
+  &quot;MinActivationLevel&quot;: 101,
+  &quot;name&quot;: &quot;card-collection-config-remote-default-v1&quot;
+}</pre></details><h2>Ảnh thẻ và nội dung local 1.4.2</h2><aside>Khôi phục local: <b>2 collection × 108 thẻ, 12 set mỗi collection</b>; 5 loại pack; pool 108 ID với tổng count=399. Đây là nội dung đóng gói và Settings local, chưa phải season/config active. Chưa có bảng thưởng hoàn tất album/set hoặc rarity của từng thẻ đã xác minh.</aside><p><a href="Data/deep-events.json">JSON nội dung, pack, pool và audit</a> · Hai CardCatalog được đọc lại theo schema nhị phân và kiểm tra hết đúng toàn bộ byte, gồm FeaturedCardIDs. 216 ảnh được giải từ prefab thẻ, không ghép tên theo thứ tự file.</p><h2>CardPack · số lượng và tham số local</h2><div class="tablewrap"><table><thead><tr><th>Pack</th><th>Tổng thẻ</th><th>Các nhóm drop trong asset</th><th>CardReplacementChances raw</th><th>SetCompletionChance raw</th></tr></thead><tbody><tr><td>Medium</td><td>2</td><td>2 thẻ có minRarity=1</td><td>[]</td><td>0.0</td></tr><tr><td>Large</td><td>3</td><td>3 thẻ có minRarity=1</td><td>[]</td><td>0.0</td></tr><tr><td>Extra Large</td><td>4</td><td>4 thẻ có minRarity=1</td><td>[]</td><td>0.0</td></tr><tr><td>Special</td><td>6</td><td>1 thẻ có minRarity=3 + 5 thẻ có minRarity=1</td><td>[0.0, 0.3333, 0.6667, 1.0]</td><td>0.8</td></tr><tr><td>Legendary</td><td>6</td><td>1 thẻ có minRarity=3 + 5 thẻ có minRarity=1</td><td>[1.0]</td><td>0.8</td></tr></tbody></table></div><p>guaranteedNewCardsAtStart=15. Special và Legendary đều có 6 thẻ theo cấu trúc drop, nhưng tham số thay thế khác nhau. Các giá trị pity 0–1 là tham số đầu vào; chưa diễn giải thành xác suất rơi của từng thẻ hoặc “80% hoàn thành set” nếu chưa đối chiếu đầy đủ DropController và trạng thái collection.</p><h2>Pool mặc định</h2><div class="tablewrap"><table><thead><tr><th>count / ID</th><th>Số ID</th><th>Tổng count</th></tr></thead><tbody><tr><td>1</td><td>15</td><td>15</td></tr><tr><td>3</td><td>34</td><td>102</td></tr><tr><td>4</td><td>36</td><td>144</td></tr><tr><td>6</td><td>23</td><td>138</td></tr></tbody></table></div><p>count là số lượng trong pool, không gán trực tiếp thành rarity hoặc xác suất cuối cùng. Còn bộ lọc minRarity, pity, thẻ đã sở hữu và pool theo stage. <a href="Evidence/Native/02c79574__GameCore_Modules_LiveEvents_CardCollection_Scripts_Settings_DropSettings__GetCardPool_2b79574.c">GetCardPool @ 02c79574</a></p><h2>Car Collection · DefaultCollectionV1</h2><p>Content pathID 8446; CardCatalog 8430; SetCatalog 8433. Binary 5064/5064 byte. FeaturedCardIDs: Card_012, Card_098, Card_003.</p><details class="card-set"><summary>Set_01 · Car Parts · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_001.png" alt="Steering"><figcaption><b>Steering</b><br>Card_001</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_002.png" alt="Spark Plug"><figcaption><b>Spark Plug</b><br>Card_002</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_003.png" alt="Headlight"><figcaption><b>Headlight</b><br>Card_003 · Featured</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_004.png" alt="Tire"><figcaption><b>Tire</b><br>Card_004</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_005.png" alt="Engine"><figcaption><b>Engine</b><br>Card_005</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_006.png" alt="Exhaust"><figcaption><b>Exhaust</b><br>Card_006</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_007.png" alt="Gear Stick"><figcaption><b>Gear Stick</b><br>Card_007</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_008.png" alt="Battery"><figcaption><b>Battery</b><br>Card_008</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_009.png" alt="Brake Disc"><figcaption><b>Brake Disc</b><br>Card_009</figcaption></figure></div></details><details class="card-set"><summary>Set_02 · Road Signs · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_010.png" alt="Stop Sign"><figcaption><b>Stop Sign</b><br>Card_010</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_011.png" alt="No Entry"><figcaption><b>No Entry</b><br>Card_011</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_012.png" alt="Parking Sign"><figcaption><b>Parking Sign</b><br>Card_012 · Featured</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_013.png" alt="U-Turn Sign"><figcaption><b>U-Turn Sign</b><br>Card_013</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_014.png" alt="Road Work"><figcaption><b>Road Work</b><br>Card_014</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_015.png" alt="Slippery Road"><figcaption><b>Slippery Road</b><br>Card_015</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_016.png" alt="Speed Limit"><figcaption><b>Speed Limit</b><br>Card_016</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_017.png" alt="Crossing Sign"><figcaption><b>Crossing Sign</b><br>Card_017</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_018.png" alt="Yield Sign"><figcaption><b>Yield Sign</b><br>Card_018</figcaption></figure></div></details><details class="card-set"><summary>Set_03 · Your Ride · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_019.png" alt="Hatchback"><figcaption><b>Hatchback</b><br>Card_019</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_020.png" alt="Sedan"><figcaption><b>Sedan</b><br>Card_020</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_021.png" alt="SUV"><figcaption><b>SUV</b><br>Card_021</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_022.png" alt="Pickup"><figcaption><b>Pickup</b><br>Card_022</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_023.png" alt="Convertible"><figcaption><b>Convertible</b><br>Card_023</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_024.png" alt="Van"><figcaption><b>Van</b><br>Card_024</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_025.png" alt="Coupe"><figcaption><b>Coupe</b><br>Card_025</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_026.png" alt="Mini Car"><figcaption><b>Mini Car</b><br>Card_026</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_027.png" alt="Sports Car"><figcaption><b>Sports Car</b><br>Card_027</figcaption></figure></div></details><details class="card-set"><summary>Set_04 · Garage Chaos · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_028.png" alt="Wrench"><figcaption><b>Wrench</b><br>Card_028</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_029.png" alt="Jack"><figcaption><b>Jack</b><br>Card_029</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_030.png" alt="Toolbox"><figcaption><b>Toolbox</b><br>Card_030</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_031.png" alt="Oil Can"><figcaption><b>Oil Can</b><br>Card_031</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_032.png" alt="Drill"><figcaption><b>Drill</b><br>Card_032</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_033.png" alt="Tire Pump"><figcaption><b>Tire Pump</b><br>Card_033</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_034.png" alt="Gloves"><figcaption><b>Gloves</b><br>Card_034</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_035.png" alt="Jumper Cables"><figcaption><b>Jumper Cables</b><br>Card_035</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_036.png" alt="Creeper"><figcaption><b>Creeper</b><br>Card_036</figcaption></figure></div></details><details class="card-set"><summary>Set_05 · Road Tales · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_037.png" alt="Traffic Cone"><figcaption><b>Traffic Cone</b><br>Card_037</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_038.png" alt="Barrier"><figcaption><b>Barrier</b><br>Card_038</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_039.png" alt="Toll Booth"><figcaption><b>Toll Booth</b><br>Card_039</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_040.png" alt="Street Light"><figcaption><b>Street Light</b><br>Card_040</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_041.png" alt="Hydrant"><figcaption><b>Hydrant</b><br>Card_041</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_042.png" alt="Bench"><figcaption><b>Bench</b><br>Card_042</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_043.png" alt="Bus Stop"><figcaption><b>Bus Stop</b><br>Card_043</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_044.png" alt="Billboard"><figcaption><b>Billboard</b><br>Card_044</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_045.png" alt="Road Phone"><figcaption><b>Road Phone</b><br>Card_045</figcaption></figure></div></details><details class="card-set"><summary>Set_06 · Dash Finds · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_046.png" alt="Fuzzy Dice"><figcaption><b>Fuzzy Dice</b><br>Card_046</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_047.png" alt="Dashcam"><figcaption><b>Dashcam</b><br>Card_047</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_048.png" alt="Bobblehead"><figcaption><b>Bobblehead</b><br>Card_048</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_049.png" alt="Sunglasses"><figcaption><b>Sunglasses</b><br>Card_049</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_050.png" alt="Phone Holder"><figcaption><b>Phone Holder</b><br>Card_050</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_051.png" alt="Coffee Cup"><figcaption><b>Coffee Cup</b><br>Card_051</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_052.png" alt="Keychain"><figcaption><b>Keychain</b><br>Card_052</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_053.png" alt="Mini Flag"><figcaption><b>Mini Flag</b><br>Card_053</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_054.png" alt="Dash Duck"><figcaption><b>Dash Duck</b><br>Card_054</figcaption></figure></div></details><details class="card-set"><summary>Set_07 · Road Trip · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_055.png" alt="Suitcase"><figcaption><b>Suitcase</b><br>Card_055</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_056.png" alt="Map"><figcaption><b>Map</b><br>Card_056</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_057.png" alt="Cooler"><figcaption><b>Cooler</b><br>Card_057</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_058.png" alt="Camera"><figcaption><b>Camera</b><br>Card_058</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_059.png" alt="Travel Pillow"><figcaption><b>Travel Pillow</b><br>Card_059</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_060.png" alt="Thermos"><figcaption><b>Thermos</b><br>Card_060</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_061.png" alt="Radio"><figcaption><b>Radio</b><br>Card_061</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_062.png" alt="Snacks"><figcaption><b>Snacks</b><br>Card_062</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_063.png" alt="Motel Key"><figcaption><b>Motel Key</b><br>Card_063</figcaption></figure></div></details><details class="card-set"><summary>Set_08 · Pit Stop · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_064.png" alt="Fuel Pump"><figcaption><b>Fuel Pump</b><br>Card_064</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_065.png" alt="Gas Can"><figcaption><b>Gas Can</b><br>Card_065</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_066.png" alt="Squeegee"><figcaption><b>Squeegee</b><br>Card_066</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_067.png" alt="Air Pump"><figcaption><b>Air Pump</b><br>Card_067</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_068.png" alt="Sandwich"><figcaption><b>Sandwich</b><br>Card_068</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_069.png" alt="Snack Shelf"><figcaption><b>Snack Shelf</b><br>Card_069</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_070.png" alt="Wash Token"><figcaption><b>Wash Token</b><br>Card_070</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_071.png" alt="Price Sign"><figcaption><b>Price Sign</b><br>Card_071</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_072.png" alt="Receipt"><figcaption><b>Receipt</b><br>Card_072</figcaption></figure></div></details><details class="card-set"><summary>Set_09 · Squeaky Clean · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_073.png" alt="Sponge"><figcaption><b>Sponge</b><br>Card_073</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_074.png" alt="Bucket"><figcaption><b>Bucket</b><br>Card_074</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_075.png" alt="Foam Gun"><figcaption><b>Foam Gun</b><br>Card_075</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_076.png" alt="Wax"><figcaption><b>Wax</b><br>Card_076</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_077.png" alt="Brush"><figcaption><b>Brush</b><br>Card_077</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_078.png" alt="Micro Cloth"><figcaption><b>Micro Cloth</b><br>Card_078</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_079.png" alt="Hose"><figcaption><b>Hose</b><br>Card_079</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_080.png" alt="Vacuum"><figcaption><b>Vacuum</b><br>Card_080</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_081.png" alt="Polisher"><figcaption><b>Polisher</b><br>Card_081</figcaption></figure></div></details><details class="card-set"><summary>Set_10 · Race Day · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_082.png" alt="Helmet"><figcaption><b>Helmet</b><br>Card_082</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_083.png" alt="Trophy"><figcaption><b>Trophy</b><br>Card_083</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_084.png" alt="Race Flag"><figcaption><b>Race Flag</b><br>Card_084</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_085.png" alt="Racing Gloves"><figcaption><b>Racing Gloves</b><br>Card_085</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_086.png" alt="Stopwatch"><figcaption><b>Stopwatch</b><br>Card_086</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_087.png" alt="Pit Board"><figcaption><b>Pit Board</b><br>Card_087</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_088.png" alt="Tire Stack"><figcaption><b>Tire Stack</b><br>Card_088</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_089.png" alt="Racing Suit"><figcaption><b>Racing Suit</b><br>Card_089</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_090.png" alt="Podium"><figcaption><b>Podium</b><br>Card_090</figcaption></figure></div></details><details class="card-set"><summary>Set_11 · Trunk Items · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_091.png" alt="Umbrella"><figcaption><b>Umbrella</b><br>Card_091</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_092.png" alt="Shopping Bag"><figcaption><b>Shopping Bag</b><br>Card_092</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_093.png" alt="Spare Tire"><figcaption><b>Spare Tire</b><br>Card_093</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_094.png" alt="Football"><figcaption><b>Football</b><br>Card_094</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_095.png" alt="Picnic Basket"><figcaption><b>Picnic Basket</b><br>Card_095</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_096.png" alt="Skateboard"><figcaption><b>Skateboard</b><br>Card_096</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_097.png" alt="Extinguisher"><figcaption><b>Extinguisher</b><br>Card_097</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_098.png" alt="Old Sneaker"><figcaption><b>Old Sneaker</b><br>Card_098 · Featured</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_099.png" alt="Mystery Box"><figcaption><b>Mystery Box</b><br>Card_099</figcaption></figure></div></details><details class="card-set"><summary>Set_12 · Dream Garage · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_100.png" alt="Golden Key"><figcaption><b>Golden Key</b><br>Card_100</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_101.png" alt="Luxury Car"><figcaption><b>Luxury Car</b><br>Card_101</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_102.png" alt="Luxury Wheel"><figcaption><b>Luxury Wheel</b><br>Card_102</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_103.png" alt="Trophy Shelf"><figcaption><b>Trophy Shelf</b><br>Card_103</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_104.png" alt="Classic Car"><figcaption><b>Classic Car</b><br>Card_104</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_105.png" alt="Supercar"><figcaption><b>Supercar</b><br>Card_105</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_106.png" alt="Custom Plate"><figcaption><b>Custom Plate</b><br>Card_106</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_107.png" alt="Garage Door"><figcaption><b>Garage Door</b><br>Card_107</figcaption></figure><figure><img loading="lazy" src="Images/Cards/DefaultCollectionV1/Card_108.png" alt="Covered Car"><figcaption><b>Covered Car</b><br>Card_108</figcaption></figure></div></details><h2>Retro Collection · RetroCollectionV1</h2><p>Content pathID 8464; CardCatalog 8448; SetCatalog 8451. Binary 5188/5188 byte. FeaturedCardIDs: Card_012, Card_098, Card_003.</p><details class="card-set"><summary>Set_01 · Diner Days · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_001.png" alt="Jukebox"><figcaption><b>Jukebox</b><br>Card_001</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_002.png" alt="Milkshake"><figcaption><b>Milkshake</b><br>Card_002</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_003.png" alt="Burger"><figcaption><b>Burger</b><br>Card_003 · Featured</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_004.png" alt="Fries"><figcaption><b>Fries</b><br>Card_004</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_005.png" alt="Diner Sign"><figcaption><b>Diner Sign</b><br>Card_005</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_006.png" alt="Coffee Pot"><figcaption><b>Coffee Pot</b><br>Card_006</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_007.png" alt="Pie Slice"><figcaption><b>Pie Slice</b><br>Card_007</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_008.png" alt="Roller Skates"><figcaption><b>Roller Skates</b><br>Card_008</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_009.png" alt="Counter Stool"><figcaption><b>Counter Stool</b><br>Card_009</figcaption></figure></div></details><details class="card-set"><summary>Set_02 · Vinyl Vibes · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_010.png" alt="Vinyl Record"><figcaption><b>Vinyl Record</b><br>Card_010</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_011.png" alt="Pickup"><figcaption><b>Pickup</b><br>Card_011</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_012.png" alt="Cassette Tape"><figcaption><b>Cassette Tape</b><br>Card_012 · Featured</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_013.png" alt="Boombox"><figcaption><b>Boombox</b><br>Card_013</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_014.png" alt="Microphone"><figcaption><b>Microphone</b><br>Card_014</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_015.png" alt="Headphones"><figcaption><b>Headphones</b><br>Card_015</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_016.png" alt="Record Crate"><figcaption><b>Record Crate</b><br>Card_016</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_017.png" alt="Radio"><figcaption><b>Radio</b><br>Card_017</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_018.png" alt="Guitar"><figcaption><b>Guitar</b><br>Card_018</figcaption></figure></div></details><details class="card-set"><summary>Set_03 · Classic Rides · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_019.png" alt="Convertible"><figcaption><b>Convertible</b><br>Card_019</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_020.png" alt="Muscle Car"><figcaption><b>Muscle Car</b><br>Card_020</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_021.png" alt="Classic Sedan"><figcaption><b>Classic Sedan</b><br>Card_021</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_022.png" alt="Pickup Truck"><figcaption><b>Pickup Truck</b><br>Card_022</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_023.png" alt="Camper Van"><figcaption><b>Camper Van</b><br>Card_023</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_024.png" alt="Scooter"><figcaption><b>Scooter</b><br>Card_024</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_025.png" alt="Vintage Taxi"><figcaption><b>Vintage Taxi</b><br>Card_025</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_026.png" alt="Roadster"><figcaption><b>Roadster</b><br>Card_026</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_027.png" alt="Station Wagon"><figcaption><b>Station Wagon</b><br>Card_027</figcaption></figure></div></details><details class="card-set"><summary>Set_04 · Drive-In Fun · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_028.png" alt="Movie Screen"><figcaption><b>Movie Screen</b><br>Card_028</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_029.png" alt="Popcorn"><figcaption><b>Popcorn</b><br>Card_029</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_030.png" alt="Soda Cup"><figcaption><b>Soda Cup</b><br>Card_030</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_031.png" alt="Movie Ticket"><figcaption><b>Movie Ticket</b><br>Card_031</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_032.png" alt="Speaker Box"><figcaption><b>Speaker Box</b><br>Card_032</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_033.png" alt="Neon Sign"><figcaption><b>Neon Sign</b><br>Card_033</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_034.png" alt="Film Reel"><figcaption><b>Film Reel</b><br>Card_034</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_035.png" alt="Convertible"><figcaption><b>Convertible</b><br>Card_035</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_036.png" alt="Starry Sky"><figcaption><b>Starry Sky</b><br>Card_036</figcaption></figure></div></details><details class="card-set"><summary>Set_05 · Disco Fever · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_037.png" alt="Disco Ball"><figcaption><b>Disco Ball</b><br>Card_037</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_038.png" alt="Platforms"><figcaption><b>Platforms</b><br>Card_038</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_039.png" alt="Funky Glasses"><figcaption><b>Funky Glasses</b><br>Card_039</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_040.png" alt="Dance Floor"><figcaption><b>Dance Floor</b><br>Card_040</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_041.png" alt="Glitter Coat"><figcaption><b>Glitter Coat</b><br>Card_041</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_042.png" alt="Vinyl Single"><figcaption><b>Vinyl Single</b><br>Card_042</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_043.png" alt="Lava Lamp"><figcaption><b>Lava Lamp</b><br>Card_043</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_044.png" alt="Gold Chain"><figcaption><b>Gold Chain</b><br>Card_044</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_045.png" alt="Disco Lights"><figcaption><b>Disco Lights</b><br>Card_045</figcaption></figure></div></details><details class="card-set"><summary>Set_06 · Arcade Days · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_046.png" alt="Arcade Game"><figcaption><b>Arcade Game</b><br>Card_046</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_047.png" alt="Joystick"><figcaption><b>Joystick</b><br>Card_047</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_048.png" alt="Pinball Game"><figcaption><b>Pinball Game</b><br>Card_048</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_049.png" alt="Game Token"><figcaption><b>Game Token</b><br>Card_049</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_050.png" alt="Pixel Alien"><figcaption><b>Pixel Alien</b><br>Card_050</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_051.png" alt="Racing Game"><figcaption><b>Racing Game</b><br>Card_051</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_052.png" alt="Claw Machine"><figcaption><b>Claw Machine</b><br>Card_052</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_053.png" alt="High Score"><figcaption><b>High Score</b><br>Card_053</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_054.png" alt="Handheld Game"><figcaption><b>Handheld Game</b><br>Card_054</figcaption></figure></div></details><details class="card-set"><summary>Set_07 · Retro Trip · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_055.png" alt="Paper Map"><figcaption><b>Paper Map</b><br>Card_055</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_056.png" alt="Motel Sign"><figcaption><b>Motel Sign</b><br>Card_056</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_057.png" alt="Suitcase"><figcaption><b>Suitcase</b><br>Card_057</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_058.png" alt="Postcard"><figcaption><b>Postcard</b><br>Card_058</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_059.png" alt="Gas Pump"><figcaption><b>Gas Pump</b><br>Card_059</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_060.png" alt="Cooler Box"><figcaption><b>Cooler Box</b><br>Card_060</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_061.png" alt="Compass"><figcaption><b>Compass</b><br>Card_061</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_062.png" alt="Road Camera"><figcaption><b>Road Camera</b><br>Card_062</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_063.png" alt="Trip Thermos"><figcaption><b>Trip Thermos</b><br>Card_063</figcaption></figure></div></details><details class="card-set"><summary>Set_08 · Technology · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_064.png" alt="Rotary Phone"><figcaption><b>Rotary Phone</b><br>Card_064</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_065.png" alt="CRT TV"><figcaption><b>CRT TV</b><br>Card_065</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_066.png" alt="VHS Tape"><figcaption><b>VHS Tape</b><br>Card_066</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_067.png" alt="Floppy Disk"><figcaption><b>Floppy Disk</b><br>Card_067</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_068.png" alt="Typewriter"><figcaption><b>Typewriter</b><br>Card_068</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_069.png" alt="Instant Cam"><figcaption><b>Instant Cam</b><br>Card_069</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_070.png" alt="Pager"><figcaption><b>Pager</b><br>Card_070</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_071.png" alt="Walkman"><figcaption><b>Walkman</b><br>Card_071</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_072.png" alt="Desk Fan"><figcaption><b>Desk Fan</b><br>Card_072</figcaption></figure></div></details><details class="card-set"><summary>Set_09 · Fashion · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_073.png" alt="Biker Jacket"><figcaption><b>Biker Jacket</b><br>Card_073</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_074.png" alt="Bell Bottoms"><figcaption><b>Bell Bottoms</b><br>Card_074</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_075.png" alt="Aviators"><figcaption><b>Aviators</b><br>Card_075</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_076.png" alt="Headband"><figcaption><b>Headband</b><br>Card_076</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_077.png" alt="Sneakers"><figcaption><b>Sneakers</b><br>Card_077</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_078.png" alt="Pattern Shirt"><figcaption><b>Pattern Shirt</b><br>Card_078</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_079.png" alt="Denim Vest"><figcaption><b>Denim Vest</b><br>Card_079</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_080.png" alt="Wristwatch"><figcaption><b>Wristwatch</b><br>Card_080</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_081.png" alt="Bucket Hat"><figcaption><b>Bucket Hat</b><br>Card_081</figcaption></figure></div></details><details class="card-set"><summary>Set_10 · Neon Nights · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_082.png" alt="Neon Palm"><figcaption><b>Neon Palm</b><br>Card_082</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_083.png" alt="Sunset Sign"><figcaption><b>Sunset Sign</b><br>Card_083</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_084.png" alt="Neon Skates"><figcaption><b>Neon Skates</b><br>Card_084</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_085.png" alt="Tape Player"><figcaption><b>Tape Player</b><br>Card_085</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_086.png" alt="Sports Coupe"><figcaption><b>Sports Coupe</b><br>Card_086</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_087.png" alt="Neon Shades"><figcaption><b>Neon Shades</b><br>Card_087</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_088.png" alt="Flamingo Sign"><figcaption><b>Flamingo Sign</b><br>Card_088</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_089.png" alt="Street Lamp"><figcaption><b>Street Lamp</b><br>Card_089</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_090.png" alt="Motel Key"><figcaption><b>Motel Key</b><br>Card_090</figcaption></figure></div></details><details class="card-set"><summary>Set_11 · Garage Icons · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_091.png" alt="Toolbox"><figcaption><b>Toolbox</b><br>Card_091</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_092.png" alt="Wrench"><figcaption><b>Wrench</b><br>Card_092</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_093.png" alt="Oil Can"><figcaption><b>Oil Can</b><br>Card_093</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_094.png" alt="Tire"><figcaption><b>Tire</b><br>Card_094</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_095.png" alt="License Plate"><figcaption><b>License Plate</b><br>Card_095</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_096.png" alt="Racing Helmet"><figcaption><b>Racing Helmet</b><br>Card_096</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_097.png" alt="Car Jack"><figcaption><b>Car Jack</b><br>Card_097</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_098.png" alt="Fuel Can"><figcaption><b>Fuel Can</b><br>Card_098 · Featured</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_099.png" alt="Work Gloves"><figcaption><b>Work Gloves</b><br>Card_099</figcaption></figure></div></details><details class="card-set"><summary>Set_12 · Grand Hotel · 9 thẻ</summary><div class="collection-cards"><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_100.png" alt="Limousine"><figcaption><b>Limousine</b><br>Card_100</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_101.png" alt="Grand Piano"><figcaption><b>Grand Piano</b><br>Card_101</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_102.png" alt="Chandelier"><figcaption><b>Chandelier</b><br>Card_102</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_103.png" alt="Gold Bell"><figcaption><b>Gold Bell</b><br>Card_103</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_104.png" alt="Velvet Rope"><figcaption><b>Velvet Rope</b><br>Card_104</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_105.png" alt="Room Key"><figcaption><b>Room Key</b><br>Card_105</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_106.png" alt="Crystal Vase"><figcaption><b>Crystal Vase</b><br>Card_106</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_107.png" alt="Luggage Cart"><figcaption><b>Luggage Cart</b><br>Card_107</figcaption></figure><figure><img loading="lazy" src="Images/Cards/RetroCollectionV1/Card_108.png" alt="Penthouse"><figcaption><b>Penthouse</b><br>Card_108</figcaption></figure></div></details><h2>Cần lấy thêm từ runtime</h2><div class="tablewrap"><table><thead><tr><th>Dữ liệu thiếu</th><th>Nơi cần kiểm tra</th></tr></thead><tbody><tr><td>Lịch/season, level mở, rarity từng ID, reward set/album, StarChest</td><td>Config event remote + save/cache trước/sau kích hoạt</td></tr><tr><td>Collection nào được chọn và pool/pity áp dụng</td><td>ContentID, Settings/config revision và dữ liệu collection của tài khoản</td></tr><tr><td>Thẻ mới/thẻ trùng thực nhận</td><td>Log mở pack và snapshot trước/sau, giữ cùng tài khoản</td></tr></tbody></table></div><footer>Dữ liệu nền từ APK 1.4.2; snapshot runtime 1.4.3 được đánh dấu trong từng mục. Giá trị local, mặc định code và dữ liệu đã nhận được ghi riêng. Báo cáo hoạt động offline; liên kết bằng chứng mở file trong cùng thư mục.</footer></main></body></html>

@@ -1,0 +1,20 @@
+/* IL2CPP: _GameCore.Modules.GrandMode.Scripts.UI.StreakMultiplier.StreakMultiplierBadge$$get_IsInThePool
+bool _GameCore_Modules_GrandMode_Scripts_UI_StreakMultiplier_StreakMultiplierBadge__get_IsInThePool (_GameCore_Modules_GrandMode_Scripts_UI_StreakMultiplier_StreakMultiplierBadge_o* __this, const MethodInfo* method);
+Native pseudo-C; inferred types require review. */
+
+
+/* IL2CPP:
+   _GameCore.Modules.GrandMode.Scripts.UI.StreakMultiplier.StreakMultiplierBadge$$get_IsInThePool
+   bool 
+   _GameCore_Modules_GrandMode_Scripts_UI_StreakMultiplier_StreakMultiplierBadge__get_IsInThePool
+   (_GameCore_Modules_GrandMode_Scripts_UI_StreakMultiplier_StreakMultiplierBadge_o* __this, const
+   MethodInfo* method); */
+
+undefined1
+_GameCore_Modules_GrandMode_Scripts_UI_StreakMultiplier_StreakMultiplierBadge__get_IsInThePool_2b7c580
+          (long param_1)
+
+{
+  return *(undefined1 *)(param_1 + 0x2c);
+}
+

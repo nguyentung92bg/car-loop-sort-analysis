@@ -1,0 +1,15 @@
+/* IL2CPP: _GameCore.Modules.LiveEvents.StreakPath.Scripts.Stage$$get_Score
+int32_t _GameCore_Modules_LiveEvents_StreakPath_Scripts_Stage__get_Score (_GameCore_Modules_LiveEvents_StreakPath_Scripts_Stage_o* __this, const MethodInfo* method);
+Native pseudo-C; inferred types require review. */
+
+
+/* IL2CPP: _GameCore.Modules.LiveEvents.StreakPath.Scripts.Stage$$get_Score
+   int32_t _GameCore_Modules_LiveEvents_StreakPath_Scripts_Stage__get_Score
+   (_GameCore_Modules_LiveEvents_StreakPath_Scripts_Stage_o* __this, const MethodInfo* method); */
+
+undefined4 _GameCore_Modules_LiveEvents_StreakPath_Scripts_Stage__get_Score_2a79a44(long param_1)
+
+{
+  return *(undefined4 *)(param_1 + 0x14);
+}
+

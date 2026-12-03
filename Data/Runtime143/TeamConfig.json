@@ -1,0 +1,20 @@
+{
+  "isActive": true,
+  "minimumRequiredLevel": 30,
+  "privateTeamsActive": true,
+  "lifeRequestExpirationMinutes": 360,
+  "lifeRequestCoinRewardAmount": 5,
+  "passPurchaseCoinRewardAmount": 20,
+  "teamCreationCost": 200,
+  "chatEnabled": true,
+  "helpRequestsEnabled": true,
+  "passPurchaseRewardsEnabled": true,
+  "teamEditEnabled": true,
+  "notificationExpirationDays": 7,
+  "blockedNotificationTypes": [
+    2,
+    3,
+    5,
+    6
+  ]
+}
