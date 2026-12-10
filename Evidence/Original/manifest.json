@@ -1,0 +1,24 @@
+{
+  "game": "Car Sort",
+  "version": "1.4.2",
+  "versionCode": 165,
+  "architecture": "ARM64",
+  "note": "Original extraction inputs and complete IL2CPP declaration dump. Runtime studies elsewhere use1.4.3; these files are1.4.2.",
+  "files": [
+    {
+      "file": "libil2cpp.so",
+      "bytes": 104208864,
+      "sha256": "2aa537d95c5483cfc0f59d8eac8df5081dea9cd0be488fbf77d7e8efd0c745fd"
+    },
+    {
+      "file": "global-metadata.dat",
+      "bytes": 16924364,
+      "sha256": "cb2aed0a1d045f30839a81e7afb66acca1367bf476ed30c4967751f1d9859f0c"
+    },
+    {
+      "file": "dump.cs",
+      "bytes": 42513108,
+      "sha256": "229e6add4204b9bf3f35f3901918ce5ab032eae1b952c82d1ad681b84ef7717c"
+    }
+  ]
+}
